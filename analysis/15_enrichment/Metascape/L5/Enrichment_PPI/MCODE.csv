@@ -1,0 +1,17 @@
+Cluster,Score,Type,Gene,Symbol,Network
+1,4.0,Clustered,3013,H2AC7,hits_SUB1
+1,4.0,Clustered,7417,VDAC2,hits_SUB1
+1,4.0,Clustered,8365,H4C8,hits_SUB1
+1,4.0,Seed,8334,H2AC6,hits_SUB1
+1,4.0,Clustered,8970,H2BC11,hits_SUB1
+1,4.0,Clustered,8351,H3C4,hits_SUB1
+1,4.0,Clustered,85236,H2BC12,hits_SUB1
+1,4.0,Clustered,3017,H2BC5,hits_SUB1
+1,4.0,Clustered,5576,PRKAR2A,hits_SUB1
+2,1.5,Seed,26032,SUSD5,hits_SUB1
+2,1.5,Clustered,4728,NDUFS8,hits_SUB1
+2,1.5,Clustered,91942,NDUFAF2,hits_SUB1
+2,1.5,Clustered,4729,NDUFV2,hits_SUB1
+3,1.0,Clustered,25853,DCAF12,hits_SUB4
+3,1.0,Seed,1161,ERCC8,hits_SUB4
+3,1.0,Clustered,8816,DCAF5,hits_SUB4

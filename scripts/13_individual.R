@@ -1,3 +1,4 @@
+# 当前文稿请在加载 00_run.R 后运行 run_step("13_paper")，跳过 MRI。
 # 仅脑影像 run_step("13_mri")，仅重画 MRI 图 run_step("13_mri_plots")。
 # UKB 个体分析 | Source 运行全部。已有基础结果时可用 run_step("13_profiles")，只重画图用 run_step("13_plots")。
 if (Sys.getenv("FLT_WORKER") != "13_individual") {
@@ -15,9 +16,9 @@ if (Sys.getenv("FLT_WORKER") != "13_individual") {
 } else {
 
 part <- commandArgs(trailingOnly=TRUE)
-stopifnot(!length(part) || part %in% c("--profiles","--plots","--mri","--mri-plots"))
+stopifnot(!length(part) || part %in% c("--paper","--profiles","--plots","--mri","--mri-plots"))
 if (!any(part %in% c("--mri","--mri-plots"))) {
-if (!length(part)) {
+if (!length(part) || identical(part,"--paper")) {
 # 数据准备 --------------------------------------------------
 local({
 library(dplyr)
@@ -519,8 +520,8 @@ library(data.table)
 dest <- 'analysis/13_individual/asymmetry'
 d <- as.data.frame(readRDS('analysis/13_individual/data/dat.base.rds'))
 stopifnot(!anyDuplicated(d$eid))
-d$coffee <- d$p20644-d$p20643
-d$tea <- d$p20735-d$p20734
+d$coffee <- d$p20643-d$p20644
+d$tea <- d$p20734-d$p20735
 d$tea_minus_coffee <- d$tea-d$coffee
 d$coffee_mean <- (d$p20644+d$p20643)/2
 d$tea_mean <- (d$p20735+d$p20734)/2
@@ -562,9 +563,9 @@ idx <- function(t){
 }
 x <- d[c("p20644","p20643","p20735","p20734")]
 stopifnot(all(na.omit(unlist(x)) %in% 1:9))
-x$coffee_diff <- x$p20644-x$p20643
-x$tea_diff <- x$p20735-x$p20734
-labels <- c("Coffee, no sugar","Coffee, sugar","Tea, no sugar","Tea, sugar","Coffee difference","Tea difference")
+x$coffee_diff <- x$p20643-x$p20644
+x$tea_diff <- x$p20734-x$p20735
+labels <- c("Unsweetened coffee","Sweetened coffee","Unsweetened tea","Sweetened tea","Coffee difference","Tea difference")
 # RAP 原始宽表分块读取。仅缓存三列，源文件大小或修改时间变化时重建。
 read_noncog <- function(path, cache) {
   wanted <- c("eid","p32229","p32231")
@@ -637,8 +638,38 @@ save_tab(data.table(group=names(fields),ids=sapply(fields,paste,collapse=";")),"
 rm(diet);gc()
 # Exact dose reports only. Missing is not zero, 111 is variable and 300 is top-coded.
 scols <- function(id) paste0("p",id,"_i",0:4)
-s <- fread(file.path(folder,"rap/diet.tab.gz"),select=c("eid",scols(100370),scols(100490)),nThread=4)
+s <- fread(file.path(folder,"rap/diet.tab.gz"),select=c("eid",scols(100240),scols(100370),scols(100390),scols(100490)),nThread=4)
 si <- idx(s)
+# One observation per person and drink across WebQ recalls. Count only recorded additions.
+sugar_data <- function(){
+  ids <- names(x)[1:4]
+  drinks <- c("Coffee","Tea")
+  mat <- function(id) as.matrix(s[,scols(id),with=FALSE])[si,,drop=FALSE]
+  tabs <- lapply(1:2,function(i){
+    drink <- mat(c(100240,100390)[i])
+    sugar <- mat(c(100370,100490)[i])
+    stopifnot(all(na.omit(c(drink)) %in% 0:1),all(na.omit(c(sugar)) %in% c(1,2,111,300,555)))
+    # 111 = variable amount, 300 = 3+ tsp, 555 = half tsp
+    use <- rowSums(drink==1,na.rm=TRUE)>0
+    added <- rowSums(drink==1 & !is.na(sugar),na.rm=TRUE)>0
+    diff <- d[[ids[2*i]]]-d[[ids[2*i-1]]]
+    g <- data.table(drink=drinks[i],preference=c("Unsweetened","Equal","Sweetened")[sign(diff)+2],
+                    degree=d$edu_degree,added=added)
+    g <- g[use & !is.na(preference) & degree %in% 0:1]
+    rbind(g[,.(n=.N,events=sum(added)),by=.(drink,preference,degree)],
+          g[,.(n=.N,events=sum(added),degree=2),by=.(drink,preference)],use.names=TRUE)
+  })
+  t <- rbindlist(tabs)
+  t[,group:=c("No degree","Degree","Overall")[degree+1]]
+  z <- qnorm(.975)
+  t[,prop:=events/n]
+  t[,mid:=(prop+z^2/(2*n))/(1+z^2/n)]
+  t[,margin:=z*sqrt(prop*(1-prop)/n+z^2/(4*n^2))/(1+z^2/n)]
+  t[,c("lo","hi"):=list(mid-margin,mid+margin)]
+  t[,c("mid","margin"):=NULL]
+  t
+}
+save_tab(sugar_data(),"sugar")
 dose <- function(id){
  a <- as.matrix(s[,scols(id),with=FALSE])
  stopifnot(all(na.omit(as.vector(a)) %in% c(555,1,2,300,111)))
@@ -698,16 +729,32 @@ names(v) <- c("Sleep duration","TV time","Computer time","Physical activity","Mo
 rm(life,brain);gc()
 v <- append(v,list("Task completion"=noncog$p32229[nc_idx],
                    "Sustained mental effort"=noncog$p32231[nc_idx]),after=12L)
+# Baseline UKB measures. Keep all original beverage ratings and contrasts.
+meas <- fread(file.path(folder,"rap/vip.tab.gz"),nThread=4,
+ select=c("eid","p20116_i0","p1558_i0","p21001_i0","p23099_i0","p48_i0","p49_i0"))
+meas <- meas[idx(meas)]
+extra <- with(meas,list(
+ "Current smoking"=ifelse(p20116_i0 %in% 0:2,as.numeric(p20116_i0==2),NA_real_),
+ "Alcohol intake frequency"=ifelse(p1558_i0 %in% 1:6,7-p1558_i0,NA_real_),
+ "BMI"=ifelse(p21001_i0>0,p21001_i0,NA_real_),
+ "Body fat percentage"=ifelse(p23099_i0>0 & p23099_i0<=100,p23099_i0,NA_real_),
+ "Waist-to-hip ratio"=ifelse(p48_i0>0 & p49_i0>0,p48_i0/p49_i0,NA_real_)))
+v <- append(v,extra,after=length(vars))
 b <- assoc(v,TRUE);save_tab(b,"behavior")
 print(b[order(-abs(r))][1:8])
-# Reorient existing base-model estimates to unsweetened minus sweetened.
+# Reuse the exact effects and intervals from the individual base models.
 e <- fread(file.path(base,"association/associations_base.csv"),colClasses=list(character=c("p","p_fdr")))
-stopifnot(nrow(e)==12,all(e$status=="ok"))
-e[,sign:=ifelse(exposure %in% c("coffee_diff","tea_diff"),-1,1)]
-e[,estimate:=sign*beta]
-e[,c("lo","hi"):=list(estimate-1.96*se,estimate+1.96*se)]
-e[outcome=="edu_degree",c("estimate","lo","hi"):=lapply(.SD,exp),.SDcols=c("estimate","lo","hi")]
-save_tab(e[,.(exposure,outcome,n,estimate,lo,hi,p,p_fdr)],"education")
+stopifnot(nrow(e)==12,all(e$status=="ok"),all(e$model=="base"),
+          all(e[outcome=="edu_degree",family=="logistic" & effect_type=="OR / SD FLT"]))
+save_tab(e[,.(exposure,outcome,n,estimate=effect,lo=lower,hi=upper,p,p_fdr)],"education")
+# Preserve very small two-sided Wald probabilities on the log scale for display.
+degree_results <- e[outcome=="edu_degree"]
+degree_results[,log10_p:=(log(2)+pnorm(-abs(beta/se),log.p=TRUE))/log(10)]
+degree_results[,exponent:=floor(log10_p)]
+degree_results[,mantissa:=round(10^(log10_p-exponent),2)]
+degree_results[mantissa>=10,c("mantissa","exponent"):=list(1,exponent+1)]
+degree_results[,p_display:=sprintf("%.2fe%d",mantissa,as.integer(exponent))]
+save_tab(degree_results,"degree")
 
 })
 # Check whether dessert patterns persist without the added sugars and preserves category.
@@ -755,16 +802,16 @@ education <- function(){
   ln(x,165,x+130,165);txt(pos(ticks),175,format(ticks),8)
   txt(x+146,y,sprintf("%.3f (%.3f, %.3f)",a$estimate,a$lo,a$hi),8.6,"left")
  }
- txt(370,193,"Per SD of preference. Differences are no sugar minus sugar. Leaving age is assessed among non-graduates.",8.4)
+ txt(370,193,"Per SD of preference. Differences are sweetened minus unsweetened. Leaving age is assessed among non-graduates.",8.4)
 }
 heat <- function(food){
  a <- read(if(food)"intake" else "behavior")
  labs <- unique(a$trait)
- h <- if(food) 24 else 26
+ h <- if(food) 24 else 22
  has_nc <- all(c("Task completion","Sustained mental effort") %in% labs)
- gap <- if(food) c(2,4) else if(has_nc) c(9,12,14) else c(9,12)
- titles <- if(food)c("Total","Sugar","Food groups") else c("Behaviour","Cognition",if(has_nc)"Non-cognitive\ntraits","Mental health")
- headrow(if(food)"B" else "D",if(food)"Reported intake and sugar added per cup" else "Behaviour, cognitive and non-cognitive traits, and mental health")
+ gap <- if(food) c(2,4) else c(11,14,17,19)
+ titles <- if(food)c("Total","Sugar","Food groups") else c("Lifestyle","Anthropometric\ntraits","Cognition",if(has_nc)"Non-cognitive\ntraits","Mental health")
+ headrow(if(food)"B" else "D",if(food)"Reported intake and sugar added per cup" else "Lifestyle, anthropometry, cognition, non-cognitive traits and mental health")
  L <- ceiling(max(abs(a$r))*100)/100
  key(620,28,L,if(food)"Spearman correlation" else "Partial rank correlation")
  txt(26,35,"Square area shows magnitude. A cross marks BH q >= 0.05.",8.4,"left")
@@ -795,7 +842,7 @@ radar <- function(){
    dot(x+u*r,y+v*r,cl,1.6)
    xx <- x+c(-115,12)[j]
    ln(xx,259,xx+16,259,cl,1.5);dot(xx+8,259,cl,1.6)
-   txt(xx+20,259,paste0(c("No sugar","Sugar")[j]," (n = ",format(z$n[1],big.mark=","),")"),8.1,"left")
+   txt(xx+20,259,paste0(c("Unsweetened","Sweetened")[j]," (n = ",format(z$n[1],big.mark=","),")"),8.1,"left")
   }
   for(i in seq_along(u))txt(x+87*u[i],y+89*v[i],lab[i],8.1,if(abs(u[i])<.1)"centre" else if(u[i]>0)"left" else "right")
  }
@@ -842,8 +889,8 @@ if (!length(part) || identical(part,"--mri")) local({
  dat$age2 <- (dat$age_scan-60)^2
  dat$site <- factor(v$p54_i2)
  dat$icv <- m$p26521_i2;dat$icv[dat$icv<=0] <- NA_real_
- dat$coffee_delta <- dat$p20644-dat$p20643
- dat$tea_delta <- dat$p20735-dat$p20734
+ dat$coffee_delta <- dat$p20643-dat$p20644
+ dat$tea_delta <- dat$p20734-dat$p20735
  yy <- as.matrix(m[,dict$column,with=FALSE]);rm(m);gc()
  stopifnot(is.numeric(yy),nrow(yy)>100)
  yy[!is.finite(yy)|yy<0] <- NA_real_
@@ -914,7 +961,7 @@ if (!length(part) || any(part %in% c("--mri","--mri-plots"))) local({
  library(data.table)
  dest <- "analysis/13_individual/mri"
  r <- fread(file.path(dest,"mri_results.csv"))
- lab <- c(p20644="Coffee\nno sugar",p20643="Coffee\nsugar",p20735="Tea\nno sugar",p20734="Tea\nsugar",
+ lab <- c(p20644="Unsweetened\ncoffee",p20643="Sweetened\ncoffee",p20735="Unsweetened\ntea",p20734="Sweetened\ntea",
           coffee_delta="Coffee\ndiff.",tea_delta="Tea\ndiff.",edu_degree="University\ndegree",edu_age="Leaving\nage")
  fam <- c(ThicknessDK="Cortical thickness",Volume139="Grey matter volume",FA27="Fractional anisotropy",
           MD27="Mean diffusivity",WMH="White matter hyperintensity volume")
@@ -960,7 +1007,7 @@ if (!length(part) || any(part %in% c("--mri","--mri-plots"))) local({
    glyph(xx[match(y$exposure,names(lab))],yy[match(y$field_id,id)],y$beta,y$q_domain,limits,39,ht)
    txt(355,yy,labels,min(8.7,625/max(nchar(labels))),"right")
    txt(360,H-22,"Effect in MRI SD per predictor SD or degree vs no degree. Preference models adjust for degree.",8.1)
-   txt(360,H-10,"Diff. = no sugar minus sugar. Leaving age is measured among non-graduates.",8.1)
+   txt(360,H-10,"Diff. = sweetened minus unsweetened. Leaving age is measured among non-graduates.",8.1)
  }
  pdf(file.path(dest,"mri_heatmaps.pdf"),width=10,height=9,useDingbats=FALSE)
  for(f in names(fam)){
@@ -1011,7 +1058,7 @@ if (!length(part) || any(part %in% c("--mri","--mri-plots"))) local({
      txt(x+86,yy,ifelse(q<.05,"*",""),10,bold=TRUE)
    }
    txt(365,396,"MRI SD per SD of preference (95% CI). Asterisks mark domain BH q < 0.05.",8.4)
-   txt(365,409,"One preference per MRI measure, selected by primary P value. Differences are no sugar minus sugar.",8.1)
+   txt(365,409,"One preference per MRI measure, selected by primary P value. Differences are sweetened minus unsweetened.",8.1)
  })
 })
 }

@@ -29,12 +29,12 @@ for y in ['edu','cog','noncog']:
  for r in read(u/'uvmr_bidirectional.csv'):
   x=r['trait1_key'].split('/')[-1]
   if x not in ('G741','G858','G740','G857','G738','G855'):continue
-  sign=-1 if x in ['G738','G855'] else 1
+  sign=1  # native GWAS coding for all six phenotypes
   for dr,e,o in [('forward',x,y),('reverse',y,x)]:
    k=(e,o);a=primary.get(k,{});b=sens.get(k,{});c=lap.get(k,{})
    assert (r[dr+'_status']=='ok')==bool(a)
    if a:assert float(a['b'])==float(r[dr+'_b'])
-   row=dict(exposure=e,outcome=o,FLT=x,Y=y,direction='FLT_to_EA' if e==x else 'EA_to_FLT',sign_multiplier=sign,status=r[dr+'_status'],reason=r[dr+'_message'],method=r[dr+'_method'],nIV=r[dr+'_nsnp'],beta=val(a.get('b'),sign),lo=val(a.get('beta_low' if sign==1 else 'beta_high'),sign),hi=val(a.get('beta_high' if sign==1 else 'beta_low'),sign),p=a.get('pval',''),original_FDR=a.get('FDR',''),F_min=a.get('F_min',''),F_mean=a.get('F_mean',''))
+   row=dict(exposure=e,outcome=o,FLT=x,Y=y,direction='FLT_to_EA' if e==x else 'EA_to_FLT',sign_multiplier=sign,status=r[dr+'_status'],reason=r[dr+'_message'],method=r[dr+'_method'],nIV=r[dr+'_nsnp'],beta=val(a.get('b'),sign),lo=val(a.get('beta_low'),sign),hi=val(a.get('beta_high'),sign),p=a.get('pval',''),original_FDR=a.get('FDR',''),F_min=a.get('F_min',''),F_mean=a.get('F_mean',''))
    row.update({i:b.get(i,'') for i in ['ivw_Q','ivw_Q_df','ivw_Q_pval','egger_pval','steiger_status','supports_direction']})
    row['MRlap_beta_std']=val(c.get('corrected_effect'),sign)
    row.update({'MRlap_'+i:c.get(i,'') for i in ['m_IVs','corrected_effect_se','corrected_effect_p','corrected_FDR','valid_correction','exploratory']})

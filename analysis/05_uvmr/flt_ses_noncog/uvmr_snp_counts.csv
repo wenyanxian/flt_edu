@@ -1,0 +1,13 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,family,stage,exposure,outcome,exposure_group,outcome_group,n_significant,n_clumped,n_fpass,n_matched,n_mr,status,message
+flt/G738,ses/noncog,forward,flt/G738,ses/noncog,1,ses/noncog,uvmr,G738,noncog,flt,ses,196,6,6,5,5,ok,""
+flt/G740,ses/noncog,forward,flt/G740,ses/noncog,2,ses/noncog,uvmr,G740,noncog,flt,ses,152,4,4,4,3,ok,""
+flt/G741,ses/noncog,forward,flt/G741,ses/noncog,3,ses/noncog,uvmr,G741,noncog,flt,ses,354,6,6,6,5,ok,""
+flt/G855,ses/noncog,forward,flt/G855,ses/noncog,4,ses/noncog,uvmr,G855,noncog,flt,ses,322,2,2,1,1,ok,""
+flt/G857,ses/noncog,forward,flt/G857,ses/noncog,5,ses/noncog,uvmr,G857,noncog,flt,ses,324,6,6,6,6,ok,""
+flt/G858,ses/noncog,forward,flt/G858,ses/noncog,6,ses/noncog,uvmr,G858,noncog,flt,ses,1,1,1,1,0,failed,No SNPs remain after allele harmonisation.
+flt/G738,ses/noncog,reverse,ses/noncog,flt/G738,7,ses/noncog,reverse,noncog,G738,ses,flt,3253,51,51,51,45,ok,""
+flt/G740,ses/noncog,reverse,ses/noncog,flt/G740,8,ses/noncog,reverse,noncog,G740,ses,flt,3253,51,51,51,45,ok,""
+flt/G741,ses/noncog,reverse,ses/noncog,flt/G741,9,ses/noncog,reverse,noncog,G741,ses,flt,3253,51,51,51,45,ok,""
+flt/G855,ses/noncog,reverse,ses/noncog,flt/G855,10,ses/noncog,reverse,noncog,G855,ses,flt,3253,51,51,51,45,ok,""
+flt/G857,ses/noncog,reverse,ses/noncog,flt/G857,11,ses/noncog,reverse,noncog,G857,ses,flt,3253,51,51,51,45,ok,""
+flt/G858,ses/noncog,reverse,ses/noncog,flt/G858,12,ses/noncog,reverse,noncog,G858,ses,flt,3253,51,51,51,45,ok,""

@@ -1,0 +1,7 @@
+pair	leadP	gws_loci	ind	lead	loci	strict_loci	genes	brain_eqtl	MAGMA_gene	MAGMA_pathway	MAGMA_tissue	MAGMA_general	BH_shared	BH_mapped	nominal_shared	nominal_mapped	joint_BH	union_genes	overlap	pos	eqtl
+"EA_Coffee"	1e-05	16	236	118	97	10	503	145	34	2	14	4	1	1	244	23	0	508	29	276	414
+"EA_Tea"	1e-05	7	157	99	88	3	448	88	20	10	12	4	0	0	214	18	0	448	20	254	331
+"Cog_Coffee"	1e-05	13	149	83	75	9	445	142	23	3	12	3	3	3	192	24	2	445	23	259	357
+"Cog_Tea"	1e-05	7	74	50	45	4	260	74	21	2	12	3	0	0	174	24	0	260	21	174	210
+"NonCog_Coffee"	1e-05	9	105	56	49	6	248	43	10	0	12	3	0	0	174	21	0	249	9	120	192
+"NonCog_Tea"	1e-05	4	69	46	44	1	170	37	2	1	4	3	0	0	139	15	0	170	2	97	136

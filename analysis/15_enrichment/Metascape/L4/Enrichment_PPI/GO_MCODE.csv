@@ -1,0 +1,287 @@
+Name,Category,CategoryID,GO,Description,PARENT_GO,LogP,Enrichment,Z-score,#TotalGeneInLibrary,#GeneInGO,#GeneInHitList,#GeneInGOAndHitList,%InGO,STDV %InGO,GeneID,Hits,Log(q-value)
+hits,WikiPathways,27,WP4950,16p11 2 distal deletion syndrome,,-12,55,21,30650,33,134,8,6,2,4352|7284|11273|25970|27040|79874|83985|84901,MPL|TUFM|ATXN2L|SH2B1|LAT|RABEP2|SPNS1|NFATC2IP,-7.5
+hits,GO Biological Processes,19,GO:0071214,cellular response to abiotic stimulus,19_GO:0050896 response to stimulus,-6,7.5,7.6,30650,304,134,10,7.5,2.3,231|572|1408|1605|5888|8372|8692|10010|26012|57521,AKR1B1|BAD|CRY2|DAG1|RAD51|HYAL3|HYAL2|TANK|NSMF|RPTOR,-2.6
+hits,GO Biological Processes,19,GO:0104004,cellular response to environmental stimulus,19_GO:0050896 response to stimulus,-6,7.5,7.6,30650,304,134,10,7.5,2.3,231|572|1408|1605|5888|8372|8692|10010|26012|57521,AKR1B1|BAD|CRY2|DAG1|RAD51|HYAL3|HYAL2|TANK|NSMF|RPTOR,-2.6
+hits,GO Biological Processes,19,GO:0010506,regulation of autophagy,19_GO:0050789 regulation of biological process,-5.4,6.5,6.9,30650,353,134,10,7.5,2.3,533|572|1201|9682|10213|26235|26471|57521|60412|143686,ATP6V0B|BAD|CLN3|KDM4A|PSMD14|FBXL4|NUPR1|RPTOR|EXOC4|SESN3,-2.2
+hits,GO Biological Processes,19,GO:0071695,anatomical structure maturation,19_GO:0032502 developmental process,-5.4,11,8,30650,146,134,7,5.2,1.9,387|1605|3745|5364|5468|25858|65010,RHOA|DAG1|KCNB1|PLXNB1|PPARG|CATSPERZ|SLC26A6,-2.2
+hits,GO Biological Processes,19,GO:0050790,regulation of catalytic activity,19_GO:0065007 biological regulation,-4.8,5,6,30650,507,134,11,8.2,2.4,387|2771|2889|4485|4486|5364|5576|10010|10641|25824|27040,RHOA|GNAI2|RAPGEF1|MST1|MST1R|PLXNB1|PRKAR2A|TANK|NPRL2|PRDX5|LAT,-1.8
+hits,WikiPathways,27,WP5434,Cancer pathways,,-4.8,4.9,5.9,30650,509,134,11,8.2,2.4,387|572|862|2771|3913|4485|5331|5468|5888|5894|11186,RHOA|BAD|RUNX1T1|GNAI2|LAMB2|MST1|PLCB3|PPARG|RAD51|RAF1|RASSF1,-1.8
+hits,WikiPathways,27,WP4542,Leukocyte intrinsic Hippo pathway functions,,-4.8,26,9.9,30650,35,134,4,3,1.5,387|4485|83706|90417,RHOA|MST1|FERMT3|KNSTRN,-1.8
+hits,KEGG Pathway,24,hsa04360,Axon guidance,,-4.8,8.7,6.9,30650,184,134,7,5.2,1.9,387|2042|2771|5364|5894|6405|84628,RHOA|EPHA3|GNAI2|PLXNB1|RAF1|SEMA3F|NTNG2,-1.8
+hits,GO Biological Processes,19,GO:0016241,regulation of macroautophagy,19_GO:0050789 regulation of biological process,-4.7,8.6,6.9,30650,186,134,7,5.2,1.9,533|1201|10213|26235|26471|60412|143686,ATP6V0B|CLN3|PSMD14|FBXL4|NUPR1|EXOC4|SESN3,-1.8
+hits,GO Biological Processes,19,GO:0034097,response to cytokine,19_GO:0050896 response to stimulus,-4.7,4.1,5.6,30650,726,134,13,9.7,2.6,387|3899|4352|4486|5894|7867|8372|8692|8986|9755|10010|10213|65010,RHOA|AFF3|MPL|MST1R|RAF1|MAPKAPK3|HYAL3|HYAL2|RPS6KA4|TBKBP1|TANK|PSMD14|SLC26A6,-1.8
+hits,GO Biological Processes,19,GO:1901652,response to peptide,19_GO:0050896 response to stimulus,-4.6,4,5.5,30650,739,134,13,9.7,2.6,387|3899|4352|4486|5894|7867|8372|8692|8986|9755|10010|10213|65010,RHOA|AFF3|MPL|MST1R|RAF1|MAPKAPK3|HYAL3|HYAL2|RPS6KA4|TBKBP1|TANK|PSMD14|SLC26A6,-1.7
+hits,GO Biological Processes,19,GO:0042593,glucose homeostasis,19_GO:0042592 homeostatic process,-4.6,8.3,6.7,30650,193,134,7,5.2,1.9,572|1408|3745|4884|5468|57521|143686,BAD|CRY2|KCNB1|NPTX1|PPARG|RPTOR|SESN3,-1.7
+hits,GO Biological Processes,19,GO:0021700,developmental maturation,19_GO:0032502 developmental process,-4.6,8.3,6.7,30650,193,134,7,5.2,1.9,387|1605|3745|5364|5468|25858|65010,RHOA|DAG1|KCNB1|PLXNB1|PPARG|CATSPERZ|SLC26A6,-1.7
+hits,Reactome Gene Sets,6,R-HSA-422356,Regulation of insulin secretion,,-4.6,15,8,30650,78,134,5,3.7,1.6,2771|3745|5331|5576|9254,GNAI2|KCNB1|PLCB3|PRKAR2A|CACNA2D2,-1.7
+hits,Canonical Pathways,11,M48,PID MET PATHWAY,,-4.6,14,7.9,30650,79,134,5,3.7,1.6,387|572|2889|5894|57521,RHOA|BAD|RAPGEF1|RAF1|RPTOR,-1.7
+hits,GO Biological Processes,19,GO:0033500,carbohydrate homeostasis,19_GO:0042592 homeostatic process,-4.6,8.1,6.6,30650,198,134,7,5.2,1.9,572|1408|3745|4884|5468|57521|143686,BAD|CRY2|KCNB1|NPTX1|PPARG|RPTOR|SESN3,-1.7
+hits,KEGG Pathway,24,hsa04910,Insulin signaling pathway,,-4.4,9.8,6.9,30650,140,134,6,4.5,1.8,572|2889|5576|5792|5894|57521,BAD|RAPGEF1|PRKAR2A|PTPRF|RAF1|RPTOR,-1.6
+hits,GO Biological Processes,19,GO:0065009,regulation of molecular function,19_GO:0065007 biological regulation,-4.3,4,5.3,30650,679,134,12,9,2.5,387|2771|2889|4485|4486|5364|5576|5792|10010|10641|25824|27040,RHOA|GNAI2|RAPGEF1|MST1|MST1R|PLXNB1|PRKAR2A|PTPRF|TANK|NPRL2|PRDX5|LAT,-1.5
+hits,WikiPathways,27,WP4746,Thyroid hormones production and peripheral downstream signaling effects,,-4.3,12,7.3,30650,92,134,5,3.7,1.6,572|5468|5894|7867|57521,BAD|PPARG|RAF1|MAPKAPK3|RPTOR,-1.5
+hits,KEGG Pathway,24,hsa04921,Oxytocin signaling pathway,,-4.2,8.9,6.5,30650,154,134,6,4.5,1.8,387|2771|4208|5331|5894|9254,RHOA|GNAI2|MEF2C|PLCB3|RAF1|CACNA2D2,-1.4
+hits,WikiPathways,27,WP4540,Hippo signaling regulation,,-4.1,12,7,30650,98,134,5,3.7,1.6,387|2771|4485|5331|5576,RHOA|GNAI2|MST1|PLCB3|PRKAR2A,-1.4
+hits,GO Biological Processes,19,GO:1905244,regulation of modification of synaptic structure,19_GO:0050789 regulation of biological process,-4.1,36,10,30650,19,134,3,2.2,1.3,387|1201|79012,RHOA|CLN3|CAMKV,-1.4
+hits,GO Biological Processes,19,GO:0043171,peptide catabolic process,19_GO:0009987 cellular process,-4.1,34,9.9,30650,20,134,3,2.2,1.3,9520|51752|64167,NPEPPS|ERAP1|ERAP2,-1.3
+hits,KEGG Pathway,24,hsa04022,cGMP-PKG signaling pathway,,-4,8.3,6.2,30650,166,134,6,4.5,1.8,387|572|2771|4208|5331|5894,RHOA|BAD|GNAI2|MEF2C|PLCB3|RAF1,-1.3
+hits,Reactome Gene Sets,6,R-HSA-9006934,Signaling by Receptor Tyrosine Kinases,,-4,4.4,5.1,30650,525,134,10,7.5,2.3,387|533|2889|3913|4208|4485|4486|5792|7867|25920,RHOA|ATP6V0B|RAPGEF1|LAMB2|MEF2C|MST1|MST1R|PTPRF|MAPKAPK3|NELFB,-1.3
+hits,GO Biological Processes,19,GO:0071345,cellular response to cytokine stimulus,19_GO:0050896 response to stimulus,-4,4,5,30650,632,134,11,8.2,2.4,387|4352|4486|5894|8372|8692|8986|9755|10010|10213|65010,RHOA|MPL|MST1R|RAF1|HYAL3|HYAL2|RPS6KA4|TBKBP1|TANK|PSMD14|SLC26A6,-1.3
+hits,Reactome Gene Sets,6,R-HSA-163685,Integration of energy metabolism,,-3.9,11,6.6,30650,108,134,5,3.7,1.6,2771|3745|5331|5576|9254,GNAI2|KCNB1|PLCB3|PRKAR2A|CACNA2D2,-1.2
+hits,KEGG Pathway,24,hsa05200,Pathways in cancer,,-3.9,4.3,5.1,30650,533,134,10,7.5,2.3,387|572|862|2771|3913|5331|5468|5888|5894|11186,RHOA|BAD|RUNX1T1|GNAI2|LAMB2|PLCB3|PPARG|RAD51|RAF1|RASSF1,-1.2
+hits,GO Biological Processes,19,GO:0050808,synapse organization,19_GO:0009987 cellular process,-3.8,5.3,5.3,30650,344,134,8,6,2,1605|4884|5364|5792|5894|6780|8898|84628,DAG1|NPTX1|PLXNB1|PTPRF|RAF1|STAU1|MTMR2|NTNG2,-1.2
+hits,GO Biological Processes,19,GO:0031401,positive regulation of protein modification process,19_GO:0048518 positive regulation of biological process,-3.8,5.3,5.3,30650,345,134,8,6,2,387|4486|5576|5894|10010|11186|27040|55024,RHOA|MST1R|PRKAR2A|RAF1|TANK|RASSF1|LAT|BANK1,-1.2
+hits,GO Biological Processes,19,GO:0035418,protein localization to synapse,19_GO:0051179 localization,-3.8,15,7.3,30650,61,134,4,3,1.5,1605|4884|6780|60412,DAG1|NPTX1|STAU1|EXOC4,-1.2
+hits,WikiPathways,27,WP4659,Gastrin signaling,,-3.8,9.9,6.4,30650,115,134,5,3.7,1.6,387|572|4208|5468|5894,RHOA|BAD|MEF2C|PPARG|RAF1,-1.2
+hits,KEGG Pathway,24,hsa04928,"Parathyroid hormone synthesis, secretion and action",,-3.8,9.9,6.4,30650,115,134,5,3.7,1.6,387|2771|4208|5331|5894,RHOA|GNAI2|MEF2C|PLCB3|RAF1,-1.2
+hits,WikiPathways,27,WP702,Metapathway biotransformation Phase I and II,,-3.8,7.5,5.8,30650,184,134,6,4.5,1.8,231|6799|6817|9486|50515|113189,AKR1B1|SULT1A2|SULT1A1|CHST10|CHST11|CHST14,-1.2
+hits,Canonical Pathways,11,M8,PID ENDOTHELIN PATHWAY,,-3.8,15,7.1,30650,63,134,4,3,1.5,387|2771|5331|5894,RHOA|GNAI2|PLCB3|RAF1,-1.2
+hits,KEGG Pathway,24,hsa04722,Neurotrophin signaling pathway,,-3.7,9.5,6.2,30650,120,134,5,3.7,1.6,387|572|2889|5894|25970,RHOA|BAD|RAPGEF1|RAF1|SH2B1,-1.1
+hits,GO Biological Processes,19,GO:0046677,response to antibiotic,19_GO:0050896 response to stimulus,-3.7,25,8.4,30650,27,134,3,2.2,1.3,4208|8372|8692,MEF2C|HYAL3|HYAL2,-1.1
+hits,Reactome Gene Sets,6,R-HSA-983169,Class I MHC mediated antigen processing & presentation,,-3.6,4.9,5,30650,373,134,8,6,2,7318|9520|10213|26235|51752|63891|64167|65264,UBA7|NPEPPS|PSMD14|FBXL4|ERAP1|RNF123|ERAP2|UBE2Z,-1
+hits,GO Biological Processes,19,GO:0043085,positive regulation of catalytic activity,19_GO:0065007 biological regulation,-3.6,5.6,5.2,30650,284,134,7,5.2,1.9,387|2889|4486|5364|5576|10010|27040,RHOA|RAPGEF1|MST1R|PLXNB1|PRKAR2A|TANK|LAT,-1
+hits,WikiPathways,27,WP2034,Leptin signaling,,-3.6,13,6.6,30650,71,134,4,3,1.5,387|572|5894|25970,RHOA|BAD|RAF1|SH2B1,-1
+hits,WikiPathways,27,WP3915,Angiopoietin like protein 8 regulatory pathway,,-3.5,8.7,5.8,30650,132,134,5,3.7,1.6,2889|5894|8986|57521|143686,RAPGEF1|RAF1|RPS6KA4|RPTOR|SESN3,-0.98
+hits,GO Biological Processes,19,GO:0050804,modulation of chemical synaptic transmission,19_GO:0050789 regulation of biological process,-3.5,4.2,4.8,30650,487,134,9,6.7,2.2,1201|2771|3745|4208|6780|8898|26012|79012|84628,CLN3|GNAI2|KCNB1|MEF2C|STAU1|MTMR2|NSMF|CAMKV|NTNG2,-0.98
+hits,Reactome Gene Sets,6,R-HSA-166520,Signaling by NTRKs,,-3.5,8.6,5.8,30650,133,134,5,3.7,1.6,387|2889|4208|7867|25920,RHOA|RAPGEF1|MEF2C|MAPKAPK3|NELFB,-0.98
+hits,GO Biological Processes,19,GO:0071456,cellular response to hypoxia,19_GO:0050896 response to stimulus,-3.5,8.6,5.8,30650,133,134,5,3.7,1.6,572|4352|5468|9520|57521,BAD|MPL|PPARG|NPEPPS|RPTOR,-0.98
+hits,GO Biological Processes,19,GO:0099177,regulation of trans-synaptic signaling,19_GO:0050789 regulation of biological process,-3.5,4.2,4.7,30650,489,134,9,6.7,2.2,1201|2771|3745|4208|6780|8898|26012|79012|84628,CLN3|GNAI2|KCNB1|MEF2C|STAU1|MTMR2|NSMF|CAMKV|NTNG2,-0.98
+hits,GO Biological Processes,19,GO:0031399,regulation of protein modification process,19_GO:0050789 regulation of biological process,-3.5,3.8,4.6,30650,600,134,10,7.5,2.3,387|4485|4486|5576|5894|7375|10010|11186|27040|55024,RHOA|MST1|MST1R|PRKAR2A|RAF1|USP4|TANK|RASSF1|LAT|BANK1,-0.98
+hits,GO Biological Processes,19,GO:0071347,cellular response to interleukin-1,19_GO:0050896 response to stimulus,-3.5,12,6.4,30650,75,134,4,3,1.5,8372|8692|8986|10010,HYAL3|HYAL2|RPS6KA4|TANK,-0.97
+hits,Canonical Pathways,11,M213,PID AR NONGENOMIC PATHWAY,,-3.5,22,7.8,30650,31,134,3,2.2,1.3,2771|5331|5894,GNAI2|PLCB3|RAF1,-0.97
+hits,WikiPathways,27,WP2380,Brain derived neurotrophic factor BDNF signaling,,-3.5,8.3,5.7,30650,137,134,5,3.7,1.6,572|4208|5792|5894|25970,BAD|MEF2C|PTPRF|RAF1|SH2B1,-0.96
+hits,KEGG Pathway,24,hsa04015,Rap1 signaling pathway,,-3.5,6.5,5.3,30650,212,134,6,4.5,1.8,387|2771|2889|5331|5894|27040,RHOA|GNAI2|RAPGEF1|PLCB3|RAF1|LAT,-0.96
+hits,GO Biological Processes,19,GO:0050807,regulation of synapse organization,19_GO:0050789 regulation of biological process,-3.4,5.4,5,30650,299,134,7,5.2,1.9,387|1201|1605|4208|6405|79012|84628,RHOA|CLN3|DAG1|MEF2C|SEMA3F|CAMKV|NTNG2,-0.96
+hits,GO Biological Processes,19,GO:0036294,cellular response to decreased oxygen levels,19_GO:0050896 response to stimulus,-3.4,8.2,5.6,30650,140,134,5,3.7,1.6,572|4352|5468|9520|57521,BAD|MPL|PPARG|NPEPPS|RPTOR,-0.94
+hits,GO Biological Processes,19,GO:0050803,regulation of synapse structure or activity,19_GO:0065007 biological regulation,-3.4,5.2,4.9,30650,305,134,7,5.2,1.9,387|1201|1605|4208|6405|79012|84628,RHOA|CLN3|DAG1|MEF2C|SEMA3F|CAMKV|NTNG2,-0.92
+hits,GO Biological Processes,19,GO:0001934,positive regulation of protein phosphorylation,19_GO:0048518 positive regulation of biological process,-3.4,6.3,5.2,30650,218,134,6,4.5,1.8,387|4486|5576|5894|27040|55024,RHOA|MST1R|PRKAR2A|RAF1|LAT|BANK1,-0.92
+hits,GO Biological Processes,19,GO:0034330,cell junction organization,19_GO:0009987 cellular process,-3.4,4,4.6,30650,509,134,9,6.7,2.2,387|1605|4884|5364|5792|5894|6780|8898|84628,RHOA|DAG1|NPTX1|PLXNB1|PTPRF|RAF1|STAU1|MTMR2|NTNG2,-0.92
+hits,GO Biological Processes,19,GO:0042325,regulation of phosphorylation,19_GO:0050789 regulation of biological process,-3.3,4.5,4.7,30650,409,134,8,6,2,387|4485|4486|5576|5894|10641|27040|55024,RHOA|MST1|MST1R|PRKAR2A|RAF1|NPRL2|LAT|BANK1,-0.89
+hits,GO Biological Processes,19,GO:0009725,response to hormone,19_GO:0050896 response to stimulus,-3.3,3.3,4.3,30650,754,134,11,8.2,2.4,1408|1605|2101|2104|4208|5468|5576|5894|26012|65010|143686,CRY2|DAG1|ESRRA|ESRRG|MEF2C|PPARG|PRKAR2A|RAF1|NSMF|SLC26A6|SESN3,-0.86
+hits,GO Biological Processes,19,GO:0071331,cellular response to hexose stimulus,19_GO:0050896 response to stimulus,-3.3,11,6,30650,85,134,4,3,1.5,3745|4884|57521|65010,KCNB1|NPTX1|RPTOR|SLC26A6,-0.83
+hits,GO Biological Processes,19,GO:0051247,positive regulation of protein metabolic process,19_GO:0048518 positive regulation of biological process,-3.3,3.3,4.3,30650,762,134,11,8.2,2.4,387|572|4486|5576|5894|8663|10010|11186|26471|27040|55024,RHOA|BAD|MST1R|PRKAR2A|RAF1|EIF3C|TANK|RASSF1|NUPR1|LAT|BANK1,-0.83
+hits,GO Biological Processes,19,GO:0010507,negative regulation of autophagy,19_GO:0048519 negative regulation of biological process,-3.3,11,5.9,30650,86,134,4,3,1.5,9682|26235|26471|57521,KDM4A|FBXL4|NUPR1|RPTOR,-0.83
+hits,WikiPathways,27,WP722,Serotonin HTR1 group and FOS pathway,,-3.2,19,7.1,30650,37,134,3,2.2,1.3,387|2771|7867,RHOA|GNAI2|MAPKAPK3,-0.83
+hits,Reactome Gene Sets,6,R-HSA-1793185,Chondroitin sulfate/dermatan sulfate metabolism,,-3.2,19,7.1,30650,37,134,3,2.2,1.3,8372|50515|113189,HYAL3|CHST11|CHST14,-0.83
+hits,GO Biological Processes,19,GO:0071478,cellular response to radiation,19_GO:0050896 response to stimulus,-3.2,7.5,5.3,30650,153,134,5,3.7,1.6,1408|5888|8372|8692|10010,CRY2|RAD51|HYAL3|HYAL2|TANK,-0.83
+hits,GO Biological Processes,19,GO:0071326,cellular response to monosaccharide stimulus,19_GO:0050896 response to stimulus,-3.2,11,5.9,30650,87,134,4,3,1.5,3745|4884|57521|65010,KCNB1|NPTX1|RPTOR|SLC26A6,-0.83
+hits,GO Biological Processes,19,GO:1902414,protein localization to cell junction,19_GO:0051179 localization,-3.2,11,5.9,30650,87,134,4,3,1.5,1605|4884|6780|60412,DAG1|NPTX1|STAU1|EXOC4,-0.83
+hits,GO Biological Processes,19,GO:0071453,cellular response to oxygen levels,19_GO:0050896 response to stimulus,-3.2,7.4,5.3,30650,155,134,5,3.7,1.6,572|4352|5468|9520|57521,BAD|MPL|PPARG|NPEPPS|RPTOR,-0.82
+hits,Canonical Pathways,11,M229,PID P38 ALPHA BETA DOWNSTREAM PATHWAY,,-3.2,18,7,30650,38,134,3,2.2,1.3,4208|7867|8986,MEF2C|MAPKAPK3|RPS6KA4,-0.82
+hits,GO Biological Processes,19,GO:0017158,regulation of calcium ion-dependent exocytosis,19_GO:0051179 localization,-3.2,18,7,30650,38,134,3,2.2,1.3,2771|3745|8372,GNAI2|KCNB1|HYAL3,-0.82
+hits,GO Biological Processes,19,GO:1902532,negative regulation of intracellular signal transduction,19_GO:0048519 negative regulation of biological process,-3.2,3.2,4.2,30650,775,134,11,8.2,2.4,1408|1605|5468|5576|5859|8692|10010|10641|11277|55024|143686,CRY2|DAG1|PPARG|PRKAR2A|QARS1|HYAL2|TANK|NPRL2|TREX1|BANK1|SESN3,-0.82
+hits,GO Biological Processes,19,GO:0042327,positive regulation of phosphorylation,19_GO:0048518 positive regulation of biological process,-3.2,5.7,4.9,30650,239,134,6,4.5,1.8,387|4486|5576|5894|27040|55024,RHOA|MST1R|PRKAR2A|RAF1|LAT|BANK1,-0.81
+hits,GO Biological Processes,19,GO:0031929,TOR signaling,19_GO:0050896 response to stimulus,-3.2,18,6.9,30650,39,134,3,2.2,1.3,8986|57521|143686,RPS6KA4|RPTOR|SESN3,-0.81
+hits,GO Biological Processes,19,GO:0051216,cartilage development,19_GO:0032502 developmental process,-3.2,10,5.8,30650,90,134,4,3,1.5,1605|4208|8372|8692,DAG1|MEF2C|HYAL3|HYAL2,-0.81
+hits,WikiPathways,27,WP35,G protein signaling,,-3.2,10,5.7,30650,91,134,4,3,1.5,387|2771|5331|5576,RHOA|GNAI2|PLCB3|PRKAR2A,-0.79
+hits,GO Biological Processes,19,GO:0043549,regulation of kinase activity,19_GO:0050789 regulation of biological process,-3.2,5.7,4.8,30650,242,134,6,4.5,1.8,387|4485|4486|5576|10641|27040,RHOA|MST1|MST1R|PRKAR2A|NPRL2|LAT,-0.79
+hits,Canonical Pathways,11,M41,PID ER NONGENOMIC PATHWAY,,-3.1,17,6.8,30650,40,134,3,2.2,1.3,387|2771|5331,RHOA|GNAI2|PLCB3,-0.79
+hits,GO Biological Processes,19,GO:0045937,positive regulation of phosphate metabolic process,19_GO:0048518 positive regulation of biological process,-3.1,5.6,4.8,30650,243,134,6,4.5,1.8,387|4486|5576|5894|27040|55024,RHOA|MST1R|PRKAR2A|RAF1|LAT|BANK1,-0.79
+hits,Canonical Pathways,11,M159,PID AMB2 NEUTROPHILS PATHWAY,,-3.1,17,6.7,30650,41,134,3,2.2,1.3,387|4485|4486,RHOA|MST1|MST1R,-0.77
+hits,GO Biological Processes,19,GO:0071322,cellular response to carbohydrate stimulus,19_GO:0050896 response to stimulus,-3.1,9.7,5.6,30650,94,134,4,3,1.5,3745|4884|57521|65010,KCNB1|NPTX1|RPTOR|SLC26A6,-0.76
+hits,GO Biological Processes,19,GO:0034446,substrate adhesion-dependent cell spreading,19_GO:0009987 cellular process,-3.1,16,6.6,30650,42,134,3,2.2,1.3,387|3913|83706,RHOA|LAMB2|FERMT3,-0.75
+hits,Canonical Pathways,11,M238,PID THROMBIN PAR1 PATHWAY,,-3.1,16,6.5,30650,43,134,3,2.2,1.3,387|2771|5331,RHOA|GNAI2|PLCB3,-0.72
+hits,Canonical Pathways,11,M124,PID CXCR4 PATHWAY,,-3,9.1,5.4,30650,100,134,4,3,1.5,387|572|2771|5331,RHOA|BAD|GNAI2|PLCB3,-0.68
+hits,GO Biological Processes,19,GO:0051345,positive regulation of hydrolase activity,19_GO:0065007 biological regulation,-3,9.1,5.4,30650,100,134,4,3,1.5,387|2889|5364|10010,RHOA|RAPGEF1|PLXNB1|TANK,-0.68
+hits,GO Biological Processes,19,GO:1901699,cellular response to nitrogen compound,19_GO:0050896 response to stimulus,-3,3.6,4.1,30650,577,134,9,6.7,2.2,2889|4208|5468|5576|5888|5894|57521|65010|143686,RAPGEF1|MEF2C|PPARG|PRKAR2A|RAD51|RAF1|RPTOR|SLC26A6|SESN3,-0.68
+hits,Reactome Gene Sets,6,R-HSA-76002,"Platelet activation, signaling and aggregation",,-3,5.2,4.6,30650,262,134,6,4.5,1.8,387|2771|4352|5894|27040|83706,RHOA|GNAI2|MPL|RAF1|LAT|FERMT3,-0.68
+hits,GO Biological Processes,19,GO:0070555,response to interleukin-1,19_GO:0050896 response to stimulus,-3,9,5.3,30650,102,134,4,3,1.5,8372|8692|8986|10010,HYAL3|HYAL2|RPS6KA4|TANK,-0.68
+hits,GO Biological Processes,19,GO:0016051,carbohydrate biosynthetic process,19_GO:0009987 cellular process,-3,9,5.3,30650,102,134,4,3,1.5,231|9486|50515|113189,AKR1B1|CHST10|CHST11|CHST14,-0.68
+hits,Reactome Gene Sets,6,R-HSA-109582,Hemostasis,,-3,3.5,4.1,30650,582,134,9,6.7,2.2,387|2771|4352|5576|5894|25970|27040|51317|83706,RHOA|GNAI2|MPL|PRKAR2A|RAF1|SH2B1|LAT|PHF21A|FERMT3,-0.68
+hits,Canonical Pathways,11,M8626,SIG BCR SIGNALING PATHWAY,,-3,15,6.3,30650,46,134,3,2.2,1.3,572|1605|5894,BAD|DAG1|RAF1,-0.68
+hits,GO Biological Processes,19,GO:0071526,semaphorin-plexin signaling pathway,19_GO:0050896 response to stimulus,-3,15,6.3,30650,46,134,3,2.2,1.3,387|5364|6405,RHOA|PLXNB1|SEMA3F,-0.68
+hits,Canonical Pathways,11,M239,PID A6B1 A6B4 INTEGRIN PATHWAY,,-3,15,6.3,30650,46,134,3,2.2,1.3,3913|4485|4486,LAMB2|MST1|MST1R,-0.68
+hits,GO Biological Processes,19,GO:0044093,positive regulation of molecular function,19_GO:0065007 biological regulation,-2.9,4.4,4.3,30650,364,134,7,5.2,1.9,387|2889|4486|5364|5576|10010|27040,RHOA|RAPGEF1|MST1R|PLXNB1|PRKAR2A|TANK|LAT,-0.66
+hits,Canonical Pathways,11,M164,PID ERBB1 DOWNSTREAM PATHWAY,,-2.9,8.7,5.2,30650,105,134,4,3,1.5,572|4208|5894|8986,BAD|MEF2C|RAF1|RPS6KA4,-0.65
+hits,GO Biological Processes,19,GO:0032784,regulation of DNA-templated transcription elongation,19_GO:0050789 regulation of biological process,-2.9,8.7,5.2,30650,105,134,4,3,1.5,3150|9442|25920|112950,HMGN1|MED27|NELFB|MED8,-0.65
+hits,GO Biological Processes,19,GO:0001932,regulation of protein phosphorylation,19_GO:0050789 regulation of biological process,-2.9,4.4,4.3,30650,367,134,7,5.2,1.9,387|4485|4486|5576|5894|27040|55024,RHOA|MST1|MST1R|PRKAR2A|RAF1|LAT|BANK1,-0.65
+hits,WikiPathways,27,WP1541,Energy metabolism,,-2.9,14,6.1,30650,48,134,3,2.2,1.3,2101|4208|5468,ESRRA|MEF2C|PPARG,-0.65
+hits,GO Biological Processes,19,GO:0043434,response to peptide hormone,19_GO:0050896 response to stimulus,-2.9,4.3,4.3,30650,371,134,7,5.2,1.9,1408|1605|5468|5576|5894|65010|143686,CRY2|DAG1|PPARG|PRKAR2A|RAF1|SLC26A6|SESN3,-0.63
+hits,KEGG Pathway,24,hsa05022,Pathways of neurodegeneration - multiple diseases,,-2.9,3.8,4.1,30650,481,134,8,6,2,572|5331|5894|7318|7384|10010|10213|11273,BAD|PLCB3|RAF1|UBA7|UQCRC1|TANK|PSMD14|ATXN2L,-0.63
+hits,WikiPathways,27,WP286,IL3 signaling,,-2.9,14,6,30650,49,134,3,2.2,1.3,572|2889|5894,BAD|RAPGEF1|RAF1,-0.63
+hits,GO Biological Processes,19,GO:0007215,glutamate receptor signaling pathway,19_GO:0050896 response to stimulus,-2.9,14,6,30650,49,134,3,2.2,1.3,1201|3745|4208,CLN3|KCNB1|MEF2C,-0.63
+hits,WikiPathways,27,WP5353,Macrophage stimulating protein MSP signaling,,-2.9,8.5,5.2,30650,108,134,4,3,1.5,4485|4486|5894|8986,MST1|MST1R|RAF1|RPS6KA4,-0.63
+hits,WikiPathways,27,WP4223,Ras signaling,,-2.9,6.2,4.7,30650,185,134,5,3.7,1.6,387|572|5894|11186|27040,RHOA|BAD|RAF1|RASSF1|LAT,-0.63
+hits,WikiPathways,27,WP5366,NF1 copy number variation syndrome,,-2.9,8.4,5.1,30650,109,134,4,3,1.5,387|5888|5894|60412,RHOA|RAD51|RAF1|EXOC4,-0.63
+hits,GO Biological Processes,19,GO:0043200,response to amino acid,19_GO:0050896 response to stimulus,-2.9,8.3,5.1,30650,110,134,4,3,1.5,3745|26012|57521|143686,KCNB1|NSMF|RPTOR|SESN3,-0.61
+hits,GO Biological Processes,19,GO:0006351,DNA-templated transcription,19_GO:0009987 cellular process,-2.8,3.7,4,30650,490,134,8,6,2,862|3899|5468|9442|25920|26015|51504|112950,RUNX1T1|AFF3|PPARG|MED27|NELFB|RPAP1|TRMT112|MED8,-0.6
+hits,GO Biological Processes,19,GO:0048469,cell maturation,19_GO:0032502 developmental process,-2.8,8.2,5,30650,112,134,4,3,1.5,3745|5468|25858|65010,KCNB1|PPARG|CATSPERZ|SLC26A6,-0.6
+hits,GO Biological Processes,19,GO:0003014,renal system process,19_GO:0032501 multicellular organismal process,-2.8,8.2,5,30650,112,134,4,3,1.5,1201|2771|5576|8692,CLN3|GNAI2|PRKAR2A|HYAL2,-0.6
+hits,GO Biological Processes,19,GO:0051338,regulation of transferase activity,19_GO:0065007 biological regulation,-2.8,4.9,4.3,30650,282,134,6,4.5,1.8,387|4485|4486|5576|10641|27040,RHOA|MST1|MST1R|PRKAR2A|NPRL2|LAT,-0.59
+hits,GO Biological Processes,19,GO:0048167,regulation of synaptic plasticity,19_GO:0050789 regulation of biological process,-2.8,6,4.6,30650,191,134,5,3.7,1.6,1201|3745|4208|6780|26012,CLN3|KCNB1|MEF2C|STAU1|NSMF,-0.59
+hits,WikiPathways,27,WP2263,Androgen receptor network in prostate cancer,,-2.8,8.1,5,30650,113,134,4,3,1.5,572|2889|5894|57521,BAD|RAPGEF1|RAF1|RPTOR,-0.59
+hits,GO Biological Processes,19,GO:0000902,cell morphogenesis,19_GO:0032502 developmental process,-2.8,3.7,4,30650,498,134,8,6,2,1605|2042|4208|4352|4884|5364|6405|84628,DAG1|EPHA3|MEF2C|MPL|NPTX1|PLXNB1|SEMA3F|NTNG2,-0.58
+hits,KEGG Pathway,24,hsa04062,Chemokine signaling pathway,,-2.8,5.9,4.5,30650,193,134,5,3.7,1.6,387|572|2771|5331|5894,RHOA|BAD|GNAI2|PLCB3|RAF1,-0.58
+hits,GO Biological Processes,19,GO:0006518,peptide metabolic process,19_GO:0009987 cellular process,-2.8,13,5.8,30650,53,134,3,2.2,1.3,9520|51752|64167,NPEPPS|ERAP1|ERAP2,-0.58
+hits,Reactome Gene Sets,6,R-HSA-383280,Nuclear Receptor transcription pathway,,-2.8,13,5.8,30650,53,134,3,2.2,1.3,2101|2104|5468,ESRRA|ESRRG|PPARG,-0.58
+hits,Reactome Gene Sets,6,R-HSA-187037,Signaling by NTRK1 (TRKA),,-2.8,8,5,30650,115,134,4,3,1.5,387|2889|4208|7867,RHOA|RAPGEF1|MEF2C|MAPKAPK3,-0.58
+hits,WikiPathways,27,WP585,Interferon type I signaling,,-2.8,13,5.7,30650,54,134,3,2.2,1.3,2889|8986|57521,RAPGEF1|RPS6KA4|RPTOR,-0.57
+hits,Reactome Gene Sets,6,R-HSA-1989781,PPARA activates gene expression,,-2.8,7.8,4.9,30650,117,134,4,3,1.5,2101|5468|9442|112950,ESRRA|PPARG|MED27|MED8,-0.56
+hits,Reactome Gene Sets,6,R-HSA-9639288,Amino acids regulate mTORC1,,-2.7,12,5.6,30650,55,134,3,2.2,1.3,533|10641|57521,ATP6V0B|NPRL2|RPTOR,-0.55
+hits,GO Biological Processes,19,GO:0006399,tRNA metabolic process,19_GO:0009987 cellular process,-2.7,5.7,4.5,30650,199,134,5,3.7,1.6,5859|8518|27079|51504|80746,QARS1|ELP1|RPUSD2|TRMT112|TSEN2,-0.55
+hits,WikiPathways,27,WP306,Focal adhesion,,-2.7,5.7,4.5,30650,199,134,5,3.7,1.6,387|572|2889|3913|5894,RHOA|BAD|RAPGEF1|LAMB2|RAF1,-0.55
+hits,WikiPathways,27,WP5541,BDNF signaling in neurodevelopment,,-2.7,7.7,4.8,30650,119,134,4,3,1.5,387|572|2889|5894,RHOA|BAD|RAPGEF1|RAF1,-0.55
+hits,GO Biological Processes,19,GO:0045860,positive regulation of protein kinase activity,19_GO:0048518 positive regulation of biological process,-2.7,7.7,4.8,30650,119,134,4,3,1.5,387|4486|5576|27040,RHOA|MST1R|PRKAR2A|LAT,-0.55
+hits,Reactome Gene Sets,6,R-HSA-400206,Regulation of lipid metabolism by PPARalpha,,-2.7,7.7,4.8,30650,119,134,4,3,1.5,2101|5468|9442|112950,ESRRA|PPARG|MED27|MED8,-0.55
+hits,GO Biological Processes,19,GO:0043523,regulation of neuron apoptotic process,19_GO:0050789 regulation of biological process,-2.7,5.7,4.4,30650,200,134,5,3.7,1.6,1201|3745|4208|26012|26471,CLN3|KCNB1|MEF2C|NSMF|NUPR1,-0.55
+hits,Reactome Gene Sets,6,R-HSA-112040,G-protein mediated events,,-2.7,12,5.6,30650,56,134,3,2.2,1.3,2771|5331|5576,GNAI2|PLCB3|PRKAR2A,-0.55
+hits,Reactome Gene Sets,6,R-HSA-983168,Antigen processing: Ubiquitination & Proteasome degradation,,-2.7,4.6,4.2,30650,296,134,6,4.5,1.8,7318|9520|10213|26235|63891|65264,UBA7|NPEPPS|PSMD14|FBXL4|RNF123|UBE2Z,-0.54
+hits,GO Biological Processes,19,GO:0007416,synapse assembly,19_GO:0032502 developmental process,-2.7,7.6,4.8,30650,121,134,4,3,1.5,1605|4884|5364|84628,DAG1|NPTX1|PLXNB1|NTNG2,-0.54
+hits,GO Biological Processes,19,GO:0032870,cellular response to hormone stimulus,19_GO:0050896 response to stimulus,-2.7,3.5,3.9,30650,517,134,8,6,2,2101|2104|4208|5468|5576|5894|26012|65010,ESRRA|ESRRG|MEF2C|PPARG|PRKAR2A|RAF1|NSMF|SLC26A6,-0.54
+hits,KEGG Pathway,24,hsa04510,Focal adhesion,,-2.7,5.6,4.4,30650,203,134,5,3.7,1.6,387|572|2889|3913|5894,RHOA|BAD|RAPGEF1|LAMB2|RAF1,-0.54
+hits,KEGG Pathway,24,hsa04919,Thyroid hormone signaling pathway,,-2.7,7.5,4.8,30650,122,134,4,3,1.5,572|5331|5894|9442,BAD|PLCB3|RAF1|MED27,-0.53
+hits,GO Biological Processes,19,GO:0001101,response to acid chemical,19_GO:0050896 response to stimulus,-2.7,7.4,4.7,30650,123,134,4,3,1.5,3745|26012|57521|143686,KCNB1|NSMF|RPTOR|SESN3,-0.52
+hits,GO Biological Processes,19,GO:0061448,connective tissue development,19_GO:0032502 developmental process,-2.7,7.4,4.7,30650,124,134,4,3,1.5,1605|4208|8372|8692,DAG1|MEF2C|HYAL3|HYAL2,-0.51
+hits,Canonical Pathways,11,M281,PID FAK PATHWAY,,-2.7,12,5.4,30650,59,134,3,2.2,1.3,387|2889|5894,RHOA|RAPGEF1|RAF1,-0.51
+hits,GO Biological Processes,19,GO:0021675,nerve development,19_GO:0032502 developmental process,-2.7,12,5.4,30650,59,134,3,2.2,1.3,1605|4884|6405,DAG1|NPTX1|SEMA3F,-0.51
+hits,KEGG Pathway,24,hsa04071,Sphingolipid signaling pathway,,-2.6,7.3,4.7,30650,125,134,4,3,1.5,387|2771|5331|5894,RHOA|GNAI2|PLCB3|RAF1,-0.51
+hits,KEGG Pathway,24,hsa04611,Platelet activation,,-2.6,7.3,4.7,30650,126,134,4,3,1.5,387|2771|5331|83706,RHOA|GNAI2|PLCB3|FERMT3,-0.51
+hits,GO Biological Processes,19,GO:0033674,positive regulation of kinase activity,19_GO:0048518 positive regulation of biological process,-2.6,7.3,4.7,30650,126,134,4,3,1.5,387|4486|5576|27040,RHOA|MST1R|PRKAR2A|LAT,-0.51
+hits,KEGG Pathway,24,hsa04730,Long-term depression,,-2.6,11,5.4,30650,60,134,3,2.2,1.3,2771|5331|5894,GNAI2|PLCB3|RAF1,-0.51
+hits,KEGG Pathway,24,hsa04370,VEGF signaling pathway,,-2.6,11,5.4,30650,60,134,3,2.2,1.3,572|5894|7867,BAD|RAF1|MAPKAPK3,-0.51
+hits,GO Biological Processes,19,GO:0043066,negative regulation of apoptotic process,19_GO:0048519 negative regulation of biological process,-2.6,2.9,3.6,30650,781,134,10,7.5,2.3,572|1201|1605|2771|4208|5859|5894|25824|26471|65264,BAD|CLN3|DAG1|GNAI2|MEF2C|QARS1|RAF1|PRDX5|NUPR1|UBE2Z,-0.51
+hits,GO Biological Processes,19,GO:0001501,skeletal system development,19_GO:0032502 developmental process,-2.6,4.4,4,30650,309,134,6,4.5,1.8,387|1605|4208|5364|8372|8692,RHOA|DAG1|MEF2C|PLXNB1|HYAL3|HYAL2,-0.5
+hits,GO Biological Processes,19,GO:0140888,interferon-mediated signaling pathway,19_GO:0050896 response to stimulus,-2.6,11,5.3,30650,61,134,3,2.2,1.3,5894|9755|10010,RAF1|TBKBP1|TANK,-0.5
+hits,WikiPathways,27,WP4205,MET in type 1 papillary renal cell carcinoma,,-2.6,11,5.3,30650,61,134,3,2.2,1.3,572|2889|5894,BAD|RAPGEF1|RAF1,-0.5
+hits,Canonical Pathways,11,M187,PID TRKR PATHWAY,,-2.6,11,5.3,30650,61,134,3,2.2,1.3,387|2889|25970,RHOA|RAPGEF1|SH2B1,-0.5
+hits,WikiPathways,27,WP3863,T cell antigen receptor TCR pathway during Staphylococcus aureus infection,,-2.6,11,5.3,30650,62,134,3,2.2,1.3,1605|5894|27040,DAG1|RAF1|LAT,-0.48
+hits,GO Biological Processes,19,GO:0032786,"positive regulation of DNA-templated transcription, elongation",19_GO:0048518 positive regulation of biological process,-2.6,11,5.3,30650,62,134,3,2.2,1.3,3150|9442|112950,HMGN1|MED27|MED8,-0.48
+hits,GO Biological Processes,19,GO:0019725,cellular homeostasis,19_GO:0042592 homeostatic process,-2.6,3.1,3.6,30650,662,134,9,6.7,2.2,533|1201|3745|4779|4884|25824|55177|57521|65010,ATP6V0B|CLN3|KCNB1|NFE2L1|NPTX1|PRDX5|RMDN3|RPTOR|SLC26A6,-0.48
+hits,KEGG Pathway,24,hsa05417,Lipid and atherosclerosis,,-2.6,5.3,4.2,30650,216,134,5,3.7,1.6,387|572|5331|5468|10010,RHOA|BAD|PLCB3|PPARG|TANK,-0.47
+hits,GO Biological Processes,19,GO:0009746,response to hexose,19_GO:0050896 response to stimulus,-2.6,7,4.5,30650,131,134,4,3,1.5,3745|4884|57521|65010,KCNB1|NPTX1|RPTOR|SLC26A6,-0.47
+hits,GO Biological Processes,19,GO:0008033,tRNA processing,19_GO:0009987 cellular process,-2.6,6.9,4.5,30650,132,134,4,3,1.5,8518|27079|51504|80746,ELP1|RPUSD2|TRMT112|TSEN2,-0.46
+hits,WikiPathways,27,WP1993,Angiogenesis overview,,-2.6,11,5.2,30650,64,134,3,2.2,1.3,572|1605|5894,BAD|DAG1|RAF1,-0.46
+hits,GO Biological Processes,19,GO:0048666,neuron development,19_GO:0032502 developmental process,-2.5,3.1,3.6,30650,671,134,9,6.7,2.2,1605|2042|3745|4208|4884|5364|6405|84628|164832,DAG1|EPHA3|KCNB1|MEF2C|NPTX1|PLXNB1|SEMA3F|NTNG2|LONRF2,-0.46
+hits,Canonical Pathways,11,M279,PID RB 1PATHWAY,,-2.5,11,5.1,30650,65,134,3,2.2,1.3,4208|5468|5894,MEF2C|PPARG|RAF1,-0.45
+hits,Canonical Pathways,11,M15,PID LYSOPHOSPHOLIPID PATHWAY,,-2.5,11,5.1,30650,65,134,3,2.2,1.3,387|2771|5331,RHOA|GNAI2|PLCB3,-0.45
+hits,GO Biological Processes,19,GO:0045859,regulation of protein kinase activity,19_GO:0050789 regulation of biological process,-2.5,5.2,4.1,30650,221,134,5,3.7,1.6,387|4485|4486|5576|27040,RHOA|MST1|MST1R|PRKAR2A|LAT,-0.45
+hits,Reactome Gene Sets,6,R-HSA-1630316,Glycosaminoglycan metabolism,,-2.5,6.7,4.4,30650,136,134,4,3,1.5,8372|8692|50515|113189,HYAL3|HYAL2|CHST11|CHST14,-0.44
+hits,GO Biological Processes,19,GO:0048667,cell morphogenesis involved in neuron differentiation,19_GO:0032502 developmental process,-2.5,4.2,3.9,30650,326,134,6,4.5,1.8,1605|2042|4208|4884|6405|84628,DAG1|EPHA3|MEF2C|NPTX1|SEMA3F|NTNG2,-0.42
+hits,GO Biological Processes,19,GO:0007265,Ras protein signal transduction,19_GO:0050896 response to stimulus,-2.5,10,5,30650,67,134,3,2.2,1.3,2889|11186|27040,RAPGEF1|RASSF1|LAT,-0.42
+hits,GO Biological Processes,19,GO:0034284,response to monosaccharide,19_GO:0050896 response to stimulus,-2.5,6.6,4.4,30650,138,134,4,3,1.5,3745|4884|57521|65010,KCNB1|NPTX1|RPTOR|SLC26A6,-0.42
+hits,GO Biological Processes,19,GO:0007167,enzyme-linked receptor protein signaling pathway,19_GO:0050896 response to stimulus,-2.5,3.3,3.6,30650,560,134,8,6,2,2042|2889|4486|5468|5792|5894|7867|25970,EPHA3|RAPGEF1|MST1R|PPARG|PTPRF|RAF1|MAPKAPK3|SH2B1,-0.41
+hits,GO Biological Processes,19,GO:0051898,negative regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction,19_GO:0048519 negative regulation of biological process,-2.5,10,5,30650,68,134,3,2.2,1.3,1605|8692|55024,DAG1|HYAL2|BANK1,-0.41
+hits,KEGG Pathway,24,hsa05221,Acute myeloid leukemia,,-2.5,10,5,30650,68,134,3,2.2,1.3,572|862|5894,BAD|RUNX1T1|RAF1,-0.41
+hits,KEGG Pathway,24,hsa04371,Apelin signaling pathway,,-2.5,6.5,4.3,30650,140,134,4,3,1.5,2771|4208|5331|5894,GNAI2|MEF2C|PLCB3|RAF1,-0.41
+hits,Canonical Pathways,11,M121,PID MTOR 4PATHWAY,,-2.5,9.9,4.9,30650,69,134,3,2.2,1.3,387|5894|57521,RHOA|RAF1|RPTOR,-0.4
+hits,WikiPathways,27,WP5293,Acute myeloid leukemia,,-2.5,9.9,4.9,30650,69,134,3,2.2,1.3,572|862|5894,BAD|RUNX1T1|RAF1,-0.4
+hits,WikiPathways,27,WP5563,RNA polymerase II transcription the preinitiation complex,,-2.5,9.9,4.9,30650,69,134,3,2.2,1.3,9442|25920|112950,MED27|NELFB|MED8,-0.4
+hits,WikiPathways,27,WP4685,Melanoma,,-2.4,9.8,4.9,30650,70,134,3,2.2,1.3,387|572|5894,RHOA|BAD|RAF1,-0.39
+hits,KEGG Pathway,24,hsa05211,Renal cell carcinoma,,-2.4,9.8,4.9,30650,70,134,3,2.2,1.3,572|2889|5894,BAD|RAPGEF1|RAF1,-0.39
+hits,KEGG Pathway,24,hsa04714,Thermogenesis,,-2.4,4.9,4,30650,234,134,5,3.7,1.6,5468|7384|25915|57521|79133,PPARG|UQCRC1|NDUFAF3|RPTOR|NDUFAF5,-0.38
+hits,GO Biological Processes,19,GO:0099072,regulation of postsynaptic membrane neurotransmitter receptor levels,19_GO:0065007 biological regulation,-2.4,9.5,4.8,30650,72,134,3,2.2,1.3,4884|23732|60412,NPTX1|FRRS1L|EXOC4,-0.36
+hits,GO Biological Processes,19,GO:1903829,positive regulation of protein localization,19_GO:0051179 localization,-2.4,3.5,3.6,30650,455,134,7,5.2,1.9,572|1201|1605|2042|5468|8692|9520,BAD|CLN3|DAG1|EPHA3|PPARG|HYAL2|NPEPPS,-0.36
+hits,KEGG Pathway,24,hsa05223,Non-small cell lung cancer,,-2.4,9.4,4.8,30650,73,134,3,2.2,1.3,572|5894|11186,BAD|RAF1|RASSF1,-0.35
+hits,WikiPathways,27,WP4216,Chromosomal and microsatellite instability in colorectal cancer,,-2.4,9.4,4.8,30650,73,134,3,2.2,1.3,387|572|5894,RHOA|BAD|RAF1,-0.35
+hits,Reactome Gene Sets,6,R-HSA-72766,Translation,,-2.4,4,3.7,30650,343,134,6,4.5,1.8,5859|7284|8663|10213|51504|124995,QARS1|TUFM|EIF3C|PSMD14|TRMT112|MRPL10,-0.35
+hits,KEGG Pathway,24,hsa04014,Ras signaling pathway,,-2.4,4.8,3.9,30650,239,134,5,3.7,1.6,387|572|5894|11186|27040,RHOA|BAD|RAF1|RASSF1|LAT,-0.35
+hits,GO Biological Processes,19,GO:0030166,proteoglycan biosynthetic process,19_GO:0009987 cellular process,-2.4,9.3,4.7,30650,74,134,3,2.2,1.3,9486|50515|113189,CHST10|CHST11|CHST14,-0.34
+hits,WikiPathways,27,WP4255,Non small cell lung cancer,,-2.4,9.1,4.7,30650,75,134,3,2.2,1.3,572|5894|11186,BAD|RAF1|RASSF1,-0.33
+hits,WikiPathways,27,WP536,Calcium regulation in cardiac cells,,-2.3,6,4.1,30650,152,134,4,3,1.5,2771|3745|5331|5576,GNAI2|KCNB1|PLCB3|PRKAR2A,-0.32
+hits,GO Biological Processes,19,GO:0071230,cellular response to amino acid stimulus,19_GO:0050896 response to stimulus,-2.3,9,4.6,30650,76,134,3,2.2,1.3,26012|57521|143686,NSMF|RPTOR|SESN3,-0.32
+hits,WikiPathways,27,WP382,MAPK signaling,,-2.3,4.6,3.8,30650,247,134,5,3.7,1.6,4208|5894|7867|8986|9254,MEF2C|RAF1|MAPKAPK3|RPS6KA4|CACNA2D2,-0.3
+hits,KEGG Pathway,24,hsa05212,Pancreatic cancer,,-2.3,8.9,4.6,30650,77,134,3,2.2,1.3,572|5888|5894,BAD|RAD51|RAF1,-0.3
+hits,GO Biological Processes,19,GO:0005975,carbohydrate metabolic process,19_GO:0009987 cellular process,-2.3,3.9,3.6,30650,356,134,6,4.5,1.8,231|8372|8692|9486|50515|113189,AKR1B1|HYAL3|HYAL2|CHST10|CHST11|CHST14,-0.29
+hits,KEGG Pathway,24,hsa00562,Inositol phosphate metabolism,,-2.3,8.8,4.6,30650,78,134,3,2.2,1.3,3633|5331|8898,INPP5B|PLCB3|MTMR2,-0.29
+hits,KEGG Pathway,24,hsa04142,Lysosome biogenesis,,-2.3,4.6,3.8,30650,250,134,5,3.7,1.6,533|1201|8372|8692|57521,ATP6V0B|CLN3|HYAL3|HYAL2|RPTOR,-0.29
+hits,GO Biological Processes,19,GO:0010564,regulation of cell cycle process,19_GO:0050789 regulation of biological process,-2.3,2.8,3.3,30650,733,134,9,6.7,2.2,387|2237|5888|10201|10869|11186|57521|84936|90417,RHOA|FEN1|RAD51|NME6|USP19|RASSF1|RPTOR|ZFYVE19|KNSTRN,-0.28
+hits,GO Biological Processes,19,GO:0009314,response to radiation,19_GO:0050896 response to stimulus,-2.3,3.8,3.6,30650,359,134,6,4.5,1.8,1408|2237|5888|8372|8692|10010,CRY2|FEN1|RAD51|HYAL3|HYAL2|TANK,-0.28
+hits,GO Biological Processes,19,GO:0009743,response to carbohydrate,19_GO:0050896 response to stimulus,-2.3,5.8,4,30650,157,134,4,3,1.5,3745|4884|57521|65010,KCNB1|NPTX1|RPTOR|SLC26A6,-0.28
+hits,GO Biological Processes,19,GO:0034612,response to tumor necrosis factor,19_GO:0050896 response to stimulus,-2.3,5.8,4,30650,158,134,4,3,1.5,3899|8372|8692|10010,AFF3|HYAL3|HYAL2|TANK,-0.28
+hits,KEGG Pathway,24,hsa04150,mTOR signaling pathway,,-2.3,5.8,4,30650,158,134,4,3,1.5,387|5894|10641|57521,RHOA|RAF1|NPRL2|RPTOR,-0.28
+hits,GO Biological Processes,19,GO:0010720,positive regulation of cell development,19_GO:0032502 developmental process,-2.3,3.8,3.5,30650,361,134,6,4.5,1.8,387|572|1605|4352|5364|57521,RHOA|BAD|DAG1|MPL|PLXNB1|RPTOR,-0.28
+hits,GO Biological Processes,19,GO:0006366,transcription by RNA polymerase II,19_GO:0009987 cellular process,-2.3,3.8,3.5,30650,361,134,6,4.5,1.8,5468|9442|25920|26015|51504|112950,PPARG|MED27|NELFB|RPAP1|TRMT112|MED8,-0.28
+hits,GO Biological Processes,19,GO:0009895,negative regulation of catabolic process,19_GO:0048519 negative regulation of biological process,-2.3,3.8,3.5,30650,362,134,6,4.5,1.8,8898|9682|26235|26471|57521|143684,MTMR2|KDM4A|FBXL4|NUPR1|RPTOR|FAM76B,-0.28
+hits,GO Biological Processes,19,GO:0008217,regulation of blood pressure,19_GO:0032501 multicellular organismal process,-2.3,5.8,4,30650,159,134,4,3,1.5,5331|5468|51752|64167,PLCB3|PPARG|ERAP1|ERAP2,-0.28
+hits,WikiPathways,27,WP481,Insulin signaling,,-2.3,5.7,4,30650,160,134,4,3,1.5,2889|5792|5894|8986,RAPGEF1|PTPRF|RAF1|RPS6KA4,-0.27
+hits,GO Biological Processes,19,GO:0051336,regulation of hydrolase activity,19_GO:0065007 biological regulation,-2.3,5.7,4,30650,160,134,4,3,1.5,387|2889|5364|10010,RHOA|RAPGEF1|PLXNB1|TANK,-0.27
+hits,GO Biological Processes,19,GO:0043537,negative regulation of blood vessel endothelial cell migration,19_GO:0040011 locomotion,-2.3,8.5,4.5,30650,81,134,3,2.2,1.3,387|4208|5468,RHOA|MEF2C|PPARG,-0.27
+hits,GO Biological Processes,19,GO:1904951,positive regulation of establishment of protein localization,19_GO:0051179 localization,-2.3,4.5,3.7,30650,256,134,5,3.7,1.6,572|1201|3745|5468|8692,BAD|CLN3|KCNB1|PPARG|HYAL2,-0.27
+hits,GO Biological Processes,19,GO:0071333,cellular response to glucose stimulus,19_GO:0042592 homeostatic process,-2.2,8.4,4.4,30650,82,134,3,2.2,1.3,3745|4884|57521,KCNB1|NPTX1|RPTOR,-0.27
+hits,Reactome Gene Sets,6,R-HSA-381340,Transcriptional regulation of white adipocyte differentiation,,-2.2,8.4,4.4,30650,82,134,3,2.2,1.3,5468|9442|112950,PPARG|MED27|MED8,-0.27
+hits,Reactome Gene Sets,6,R-HSA-5628897,TP53 Regulates Metabolic Genes,,-2.2,8.4,4.4,30650,82,134,3,2.2,1.3,25824|57521|143686,PRDX5|RPTOR|SESN3,-0.27
+hits,GO Biological Processes,19,GO:0071357,cellular response to type I interferon,19_GO:0044419 biological process involved in interspecies interaction between organisms,-2.2,8.4,4.4,30650,82,134,3,2.2,1.3,9755|10010|10213,TBKBP1|TANK|PSMD14,-0.27
+hits,GO Biological Processes,19,GO:0006974,DNA damage response,19_GO:0050896 response to stimulus,-2.2,2.8,3.2,30650,747,134,9,6.7,2.2,2237|5888|7318|10010|10213|10951|11186|11277|57521,FEN1|RAD51|UBA7|TANK|PSMD14|CBX1|RASSF1|TREX1|RPTOR,-0.27
+hits,GO Biological Processes,19,GO:1901888,regulation of cell junction assembly,19_GO:0050789 regulation of biological process,-2.2,4.4,3.7,30650,259,134,5,3.7,1.6,387|2042|2889|4208|84628,RHOA|EPHA3|RAPGEF1|MEF2C|NTNG2,-0.27
+hits,GO Biological Processes,19,GO:0031589,cell-substrate adhesion,19_GO:0009987 cellular process,-2.2,5.6,3.9,30650,163,134,4,3,1.5,387|1605|3913|83706,RHOA|DAG1|LAMB2|FERMT3,-0.26
+hits,GO Biological Processes,19,GO:0001666,response to hypoxia,19_GO:0050896 response to stimulus,-2.2,4.4,3.6,30650,261,134,5,3.7,1.6,572|4352|5468|9520|57521,BAD|MPL|PPARG|NPEPPS|RPTOR,-0.26
+hits,GO Biological Processes,19,GO:0071229,cellular response to acid chemical,19_GO:0050896 response to stimulus,-2.2,8.2,4.4,30650,84,134,3,2.2,1.3,26012|57521|143686,NSMF|RPTOR|SESN3,-0.25
+hits,GO Biological Processes,19,GO:0043408,regulation of MAPK cascade,19_GO:0050896 response to stimulus,-2.2,2.9,3.2,30650,622,134,8,6,2,1605|2771|4208|4486|5468|5859|5894|27040,DAG1|GNAI2|MEF2C|MST1R|PPARG|QARS1|RAF1|LAT,-0.24
+hits,GO Biological Processes,19,GO:0060341,regulation of cellular localization,19_GO:0051179 localization,-2.2,3.2,3.3,30650,494,134,7,5.2,1.9,1201|1605|2042|3745|8692|8898|143684,CLN3|DAG1|EPHA3|KCNB1|HYAL2|MTMR2|FAM76B,-0.24
+hits,GO Biological Processes,19,GO:0010975,regulation of neuron projection development,19_GO:0032502 developmental process,-2.2,3.6,3.4,30650,376,134,6,4.5,1.8,2042|2889|5364|26012|84628|386724,EPHA3|RAPGEF1|PLXNB1|NSMF|NTNG2|AMIGO3,-0.24
+hits,GO Biological Processes,19,GO:0009101,glycoprotein biosynthetic process,19_GO:0009987 cellular process,-2.2,4.3,3.6,30650,266,134,5,3.7,1.6,746|9486|29925|50515|113189,TMEM258|CHST10|GMPPB|CHST11|CHST14,-0.24
+hits,GO Biological Processes,19,GO:0048812,neuron projection morphogenesis,19_GO:0032502 developmental process,-2.2,3.6,3.4,30650,378,134,6,4.5,1.8,1605|2042|4884|5364|6405|84628,DAG1|EPHA3|NPTX1|PLXNB1|SEMA3F|NTNG2,-0.24
+hits,GO Biological Processes,19,GO:0062197,cellular response to chemical stress,19_GO:0050896 response to stimulus,-2.2,4.3,3.6,30650,267,134,5,3.7,1.6,231|4779|6780|25824|57521,AKR1B1|NFE2L1|STAU1|PRDX5|RPTOR,-0.24
+hits,GO Biological Processes,19,GO:0034329,cell junction assembly,19_GO:0009987 cellular process,-2.2,4.3,3.6,30650,267,134,5,3.7,1.6,387|1605|4884|5364|84628,RHOA|DAG1|NPTX1|PLXNB1|NTNG2,-0.24
+hits,KEGG Pathway,24,hsa04140,Autophagy - animal,,-2.2,5.4,3.8,30650,169,134,4,3,1.5,572|5894|10010|57521,BAD|RAF1|TANK|RPTOR,-0.24
+hits,GO Biological Processes,19,GO:0036293,response to decreased oxygen levels,19_GO:0050896 response to stimulus,-2.2,4.3,3.6,30650,268,134,5,3.7,1.6,572|4352|5468|9520|57521,BAD|MPL|PPARG|NPEPPS|RPTOR,-0.24
+hits,GO Biological Processes,19,GO:0010660,regulation of muscle cell apoptotic process,19_GO:0050789 regulation of biological process,-2.2,7.9,4.3,30650,87,134,3,2.2,1.3,1605|5468|26471,DAG1|PPARG|NUPR1,-0.24
+hits,KEGG Pathway,24,hsa05210,Colorectal cancer,,-2.2,7.9,4.3,30650,87,134,3,2.2,1.3,387|572|5894,RHOA|BAD|RAF1,-0.24
+hits,GO Biological Processes,19,GO:0010817,regulation of hormone levels,19_GO:0065007 biological regulation,-2.2,3.2,3.3,30650,501,134,7,5.2,1.9,231|572|1408|3745|5468|6817|9486,AKR1B1|BAD|CRY2|KCNB1|PPARG|SULT1A1|CHST10,-0.24
+hits,GO Biological Processes,19,GO:0009150,purine ribonucleotide metabolic process,19_GO:0009987 cellular process,-2.2,4.3,3.5,30650,269,134,5,3.7,1.6,572|3615|6799|6817|10201,BAD|IMPDH2|SULT1A2|SULT1A1|NME6,-0.24
+hits,GO Biological Processes,19,GO:0032006,regulation of TOR signaling,19_GO:0050896 response to stimulus,-2.2,5.4,3.8,30650,170,134,4,3,1.5,7375|10641|57521|143686,USP4|NPRL2|RPTOR|SESN3,-0.24
+hits,GO Biological Processes,19,GO:0048872,homeostasis of number of cells,19_GO:0042592 homeostatic process,-2.2,5.4,3.8,30650,170,134,4,3,1.5,4208|4352|25824|84529,MEF2C|MPL|PRDX5|CDIN1,-0.24
+hits,GO Biological Processes,19,GO:0051896,regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction,19_GO:0050896 response to stimulus,-2.2,4.2,3.5,30650,270,134,5,3.7,1.6,1605|4486|5364|8692|55024,DAG1|MST1R|PLXNB1|HYAL2|BANK1,-0.24
+hits,GO Biological Processes,19,GO:0007169,cell surface receptor protein tyrosine kinase signaling pathway,19_GO:0050896 response to stimulus,-2.2,3.6,3.4,30650,382,134,6,4.5,1.8,2042|2889|4486|5894|7867|25970,EPHA3|RAPGEF1|MST1R|RAF1|MAPKAPK3|SH2B1,-0.24
+hits,GO Biological Processes,19,GO:0120039,plasma membrane bounded cell projection morphogenesis,19_GO:0032502 developmental process,-2.2,3.6,3.4,30650,382,134,6,4.5,1.8,1605|2042|4884|5364|6405|84628,DAG1|EPHA3|NPTX1|PLXNB1|SEMA3F|NTNG2,-0.24
+hits,GO Biological Processes,19,GO:0070647,protein modification by small protein conjugation or removal,19_GO:0009987 cellular process,-2.2,2.7,3.1,30650,769,134,9,6.7,2.2,7318|7375|9520|10213|10869|63891|65264|84901|112950,UBA7|USP4|NPEPPS|PSMD14|USP19|RNF123|UBE2Z|NFATC2IP|MED8,-0.24
+hits,WikiPathways,27,WP5098,T cell activation SARS CoV 2,,-2.2,7.8,4.2,30650,88,134,3,2.2,1.3,5894|27040|57521,RAF1|LAT|RPTOR,-0.24
+hits,GO Biological Processes,19,GO:1904705,regulation of vascular associated smooth muscle cell proliferation,19_GO:0050789 regulation of biological process,-2.2,7.8,4.2,30650,88,134,3,2.2,1.3,2771|4208|5468,GNAI2|MEF2C|PPARG,-0.24
+hits,GO Biological Processes,19,GO:0046488,phosphatidylinositol metabolic process,19_GO:0009987 cellular process,-2.2,7.8,4.2,30650,88,134,3,2.2,1.3,3633|5331|8898,INPP5B|PLCB3|MTMR2,-0.24
+hits,WikiPathways,27,WP4263,Pancreatic adenocarcinoma pathway,,-2.2,7.8,4.2,30650,88,134,3,2.2,1.3,572|5888|5894,BAD|RAD51|RAF1,-0.24
+hits,WikiPathways,27,WP231,TNF alpha signaling,,-2.2,7.7,4.2,30650,89,134,3,2.2,1.3,572|5894|10010,BAD|RAF1|TANK,-0.22
+hits,GO Biological Processes,19,GO:0048858,cell projection morphogenesis,19_GO:0032502 developmental process,-2.1,3.6,3.3,30650,386,134,6,4.5,1.8,1605|2042|4884|5364|6405|84628,DAG1|EPHA3|NPTX1|PLXNB1|SEMA3F|NTNG2,-0.22
+hits,GO Biological Processes,19,GO:0000281,mitotic cytokinesis,19_GO:0009987 cellular process,-2.1,7.6,4.2,30650,90,134,3,2.2,1.3,387|60412|84936,RHOA|EXOC4|ZFYVE19,-0.22
+hits,GO Biological Processes,19,GO:0034340,response to type I interferon,19_GO:0044419 biological process involved in interspecies interaction between organisms,-2.1,7.6,4.2,30650,90,134,3,2.2,1.3,9755|10010|10213,TBKBP1|TANK|PSMD14,-0.22
+hits,KEGG Pathway,24,hsa04211,Longevity regulating pathway,,-2.1,7.6,4.2,30650,90,134,3,2.2,1.3,5468|57521|143686,PPARG|RPTOR|SESN3,-0.22
+hits,GO Biological Processes,19,GO:1905477,positive regulation of protein localization to membrane,19_GO:0051179 localization,-2.1,7.6,4.2,30650,90,134,3,2.2,1.3,1201|1605|2042,CLN3|DAG1|EPHA3,-0.22
+hits,KEGG Pathway,24,hsa04540,Gap junction,,-2.1,7.6,4.2,30650,90,134,3,2.2,1.3,2771|5331|5894,GNAI2|PLCB3|RAF1,-0.22
+hits,GO Biological Processes,19,GO:0045597,positive regulation of cell differentiation,19_GO:0032502 developmental process,-2.1,2.6,3.1,30650,780,134,9,6.7,2.2,387|572|1605|3913|4208|4352|5364|5468|57521,RHOA|BAD|DAG1|LAMB2|MEF2C|MPL|PLXNB1|PPARG|RPTOR,-0.22
+hits,GO Biological Processes,19,GO:0051453,regulation of intracellular pH,19_GO:0042592 homeostatic process,-2.1,7.5,4.1,30650,91,134,3,2.2,1.3,533|1201|65010,ATP6V0B|CLN3|SLC26A6,-0.22
+hits,Reactome Gene Sets,6,R-HSA-111885,Opioid Signalling,,-2.1,7.5,4.1,30650,91,134,3,2.2,1.3,2771|5331|5576,GNAI2|PLCB3|PRKAR2A,-0.22
+hits,GO Biological Processes,19,GO:0051223,regulation of protein transport,19_GO:0051179 localization,-2.1,3.5,3.3,30650,390,134,6,4.5,1.8,572|1201|3745|5468|8692|143684,BAD|CLN3|KCNB1|PPARG|HYAL2|FAM76B,-0.22
+hits,GO Biological Processes,19,GO:0006412,translation,19_GO:0009987 cellular process,-2.1,3.5,3.3,30650,390,134,6,4.5,1.8,5859|7284|8663|51409|124995|728689,QARS1|TUFM|EIF3C|HEMK1|MRPL10|EIF3CL,-0.22
+hits,GO Biological Processes,19,GO:0160307,protein biosynthetic process,19_GO:0009987 cellular process,-2.1,3.5,3.3,30650,390,134,6,4.5,1.8,5859|7284|8663|51409|124995|728689,QARS1|TUFM|EIF3C|HEMK1|MRPL10|EIF3CL,-0.22
+hits,GO Biological Processes,19,GO:0007409,axonogenesis,19_GO:0032502 developmental process,-2.1,4.1,3.5,30650,278,134,5,3.7,1.6,1605|2042|4884|6405|84628,DAG1|EPHA3|NPTX1|SEMA3F|NTNG2,-0.21
+hits,GO Biological Processes,19,GO:0034243,regulation of transcription elongation by RNA polymerase II,19_GO:0050789 regulation of biological process,-2.1,7.5,4.1,30650,92,134,3,2.2,1.3,9442|25920|112950,MED27|NELFB|MED8,-0.21
+hits,WikiPathways,27,WP2355,Corticotropin releasing hormone signaling,,-2.1,7.4,4.1,30650,93,134,3,2.2,1.3,387|2771|5894,RHOA|GNAI2|RAF1,-0.2
+hits,GO Biological Processes,19,GO:0002694,regulation of leukocyte activation,19_GO:0002376 immune system process,-2.1,3.1,3.2,30650,520,134,7,5.2,1.9,387|4208|4352|27040|55024|143684|283234,RHOA|MEF2C|MPL|LAT|BANK1|FAM76B|CCDC88B,-0.19
+hits,GO Biological Processes,19,GO:0019221,cytokine-mediated signaling pathway,19_GO:0050896 response to stimulus,-2.1,3.5,3.3,30650,397,134,6,4.5,1.8,4352|4486|5894|8986|9755|10010,MPL|MST1R|RAF1|RPS6KA4|TBKBP1|TANK,-0.19
+hits,GO Biological Processes,19,GO:0051301,cell division,19_GO:0009987 cellular process,-2.1,5.1,3.6,30650,180,134,4,3,1.5,387|2771|60412|84936,RHOA|GNAI2|EXOC4|ZFYVE19,-0.19
+hits,KEGG Pathway,24,hsa05152,Tuberculosis,,-2.1,5.1,3.6,30650,181,134,4,3,1.5,387|533|572|5894,RHOA|ATP6V0B|BAD|RAF1,-0.18
+hits,GO Biological Processes,19,GO:0006885,regulation of pH,19_GO:0042592 homeostatic process,-2.1,7.2,4,30650,95,134,3,2.2,1.3,533|1201|65010,ATP6V0B|CLN3|SLC26A6,-0.18
+hits,GO Biological Processes,19,GO:1903530,regulation of secretion by cell,19_GO:0051179 localization,-2.1,3,3.1,30650,529,134,7,5.2,1.9,572|1408|2771|3745|4208|5468|8372,BAD|CRY2|GNAI2|KCNB1|MEF2C|PPARG|HYAL3,-0.16
+hits,GO Biological Processes,19,GO:0097306,cellular response to alcohol,19_GO:0050896 response to stimulus,-2,7.1,4,30650,97,134,3,2.2,1.3,1605|4779|5888,DAG1|NFE2L1|RAD51,-0.16
+hits,GO Biological Processes,19,GO:0141193,nuclear receptor-mediated signaling pathway,19_GO:0050896 response to stimulus,-2,7.1,4,30650,97,134,3,2.2,1.3,2101|2104|5468,ESRRA|ESRRG|PPARG,-0.16
+hits,Reactome Gene Sets,6,R-HSA-422475,Axon guidance,,-2,3,3.1,30650,533,134,7,5.2,1.9,387|1605|2042|5364|5576|8986|10213,RHOA|DAG1|EPHA3|PLXNB1|PRKAR2A|RPS6KA4|PSMD14,-0.16
+hits,WikiPathways,27,WP5475,Hallmark of cancer sustaining proliferative signaling,,-2,7,3.9,30650,98,134,3,2.2,1.3,862|5894|57521,RUNX1T1|RAF1|RPTOR,-0.16
+hits,KEGG Pathway,24,hsa04070,Phosphatidylinositol signaling system,,-2,7,3.9,30650,98,134,3,2.2,1.3,3633|5331|8898,INPP5B|PLCB3|MTMR2,-0.16
+hits,GO Biological Processes,19,GO:0034308,primary alcohol metabolic process,19_GO:0009987 cellular process,-2,7,3.9,30650,98,134,3,2.2,1.3,231|6799|6817,AKR1B1|SULT1A2|SULT1A1,-0.16
+hits,GO Biological Processes,19,GO:0006400,tRNA modification,19_GO:0009987 cellular process,-2,7,3.9,30650,98,134,3,2.2,1.3,8518|27079|51504,ELP1|RPUSD2|TRMT112,-0.16
+hits,GO Biological Processes,19,GO:0009259,ribonucleotide metabolic process,19_GO:0009987 cellular process,-2,3.9,3.3,30650,291,134,5,3.7,1.6,572|3615|6799|6817|10201,BAD|IMPDH2|SULT1A2|SULT1A1|NME6,-0.16
+hits,GO Biological Processes,19,GO:0071396,cellular response to lipid,19_GO:0050896 response to stimulus,-2,3,3.1,30650,535,134,7,5.2,1.9,387|1605|2042|2101|2104|4208|4779,RHOA|DAG1|EPHA3|ESRRA|ESRRG|MEF2C|NFE2L1,-0.15
+hits,Reactome Gene Sets,6,R-HSA-112316,Neuronal System,,-2,3.4,3.2,30650,409,134,6,4.5,1.8,2771|3745|5331|5576|5792|9254,GNAI2|KCNB1|PLCB3|PRKAR2A|PTPRF|CACNA2D2,-0.15
+hits,GO Biological Processes,19,GO:0070482,response to oxygen levels,19_GO:0050896 response to stimulus,-2,3.9,3.3,30650,293,134,5,3.7,1.6,572|4352|5468|9520|57521,BAD|MPL|PPARG|NPEPPS|RPTOR,-0.15
+hits,GO Biological Processes,19,GO:0030522,intracellular receptor signaling pathway,19_GO:0050896 response to stimulus,-2,4.8,3.5,30650,189,134,4,3,1.5,1408|2101|2104|5468,CRY2|ESRRA|ESRRG|PPARG,-0.14
+hits,GO Biological Processes,19,GO:0010596,negative regulation of endothelial cell migration,19_GO:0040011 locomotion,-2,6.9,3.9,30650,100,134,3,2.2,1.3,387|4208|5468,RHOA|MEF2C|PPARG,-0.14
+hits,GO Biological Processes,19,GO:0033559,unsaturated fatty acid metabolic process,19_GO:0009987 cellular process,-2,6.9,3.9,30650,100,134,3,2.2,1.3,231|3995|9415,AKR1B1|FADS3|FADS2,-0.14
+hits,KEGG Pathway,24,hsa04916,Melanogenesis,,-2,6.8,3.9,30650,101,134,3,2.2,1.3,2771|5331|5894,GNAI2|PLCB3|RAF1,-0.13
+hits,GO Biological Processes,19,GO:1901137,carbohydrate derivative biosynthetic process,19_GO:0009987 cellular process,-2,3,3,30650,542,134,7,5.2,1.9,746|3615|9486|10201|29925|50515|113189,TMEM258|IMPDH2|CHST10|NME6|GMPPB|CHST11|CHST14,-0.13
+hits_MCODE_ALL,WikiPathways,27,WP702,Metapathway biotransformation Phase I and II,,-8.2,69,18,30650,184,12,5,42,14,6799|6817|9486|50515|113189,SULT1A2|SULT1A1|CHST10|CHST11|CHST14,-4.4
+hits_MCODE_ALL,GO Biological Processes,19,GO:0030166,proteoglycan biosynthetic process,19_GO:0009987 cellular process,-5.5,1e+02,17,30650,74,12,3,25,12,9486|50515|113189,CHST10|CHST11|CHST14,-2.2
+hits_MCODE_ALL,GO Biological Processes,19,GO:0016051,carbohydrate biosynthetic process,19_GO:0009987 cellular process,-5.1,75,15,30650,102,12,3,25,12,9486|50515|113189,CHST10|CHST11|CHST14,-2
+hits_MCODE_ALL,GO Biological Processes,19,GO:0006029,proteoglycan metabolic process,19_GO:0009987 cellular process,-5.1,75,15,30650,102,12,3,25,12,9486|50515|113189,CHST10|CHST11|CHST14,-2
+hits_MCODE_ALL,GO Biological Processes,19,GO:0006493,protein O-linked glycosylation,19_GO:0009987 cellular process,-4.7,54,13,30650,141,12,3,25,12,9486|50515|113189,CHST10|CHST11|CHST14,-1.7
+hits_MCODE_ALL,GO Biological Processes,19,GO:0009101,glycoprotein biosynthetic process,19_GO:0009987 cellular process,-3.9,29,9,30650,266,12,3,25,12,9486|50515|113189,CHST10|CHST11|CHST14,-1.2
+hits_MCODE_ALL,GO Biological Processes,19,GO:0009100,glycoprotein metabolic process,19_GO:0009987 cellular process,-3.6,24,8.1,30650,323,12,3,25,12,9486|50515|113189,CHST10|CHST11|CHST14,-1
+hits_MCODE_ALL,GO Biological Processes,19,GO:0005975,carbohydrate metabolic process,19_GO:0009987 cellular process,-3.5,22,7.7,30650,356,12,3,25,12,9486|50515|113189,CHST10|CHST11|CHST14,-0.98
+hits_MCODE_ALL,GO Biological Processes,19,GO:1901137,carbohydrate derivative biosynthetic process,19_GO:0009987 cellular process,-3,14,6.1,30650,542,12,3,25,12,9486|50515|113189,CHST10|CHST11|CHST14,-0.68
+hits_MCODE_ALL,GO Biological Processes,19,GO:0070647,protein modification by small protein conjugation or removal,19_GO:0009987 cellular process,-2.5,10,5,30650,769,12,3,25,12,7375|10869|63891,USP4|USP19|RNF123,-0.45
+hits_SUB1_MCODE_1,WikiPathways,27,WP702,Metapathway biotransformation Phase I and II,,-11,1.7e+02,29,30650,184,5,5,1e+02,18,6799|6817|9486|50515|113189,SULT1A2|SULT1A1|CHST10|CHST11|CHST14,-7.1
+hits_SUB1_MCODE_1,GO Biological Processes,19,GO:0030166,proteoglycan biosynthetic process,19_GO:0009987 cellular process,-6.9,2.5e+02,27,30650,74,5,3,60,22,9486|50515|113189,CHST10|CHST11|CHST14,-3.1
+hits_SUB1_MCODE_1,GO Biological Processes,19,GO:0006029,proteoglycan metabolic process,19_GO:0009987 cellular process,-6.4,1.8e+02,23,30650,102,5,3,60,22,9486|50515|113189,CHST10|CHST11|CHST14,-2.9
+hits_SUB1_MCODE_1,GO Biological Processes,19,GO:0016051,carbohydrate biosynthetic process,19_GO:0009987 cellular process,-6.4,1.8e+02,23,30650,102,5,3,60,22,9486|50515|113189,CHST10|CHST11|CHST14,-2.9
+hits_SUB1_MCODE_1,GO Biological Processes,19,GO:0006493,protein O-linked glycosylation,19_GO:0009987 cellular process,-6,1.3e+02,20,30650,141,5,3,60,22,9486|50515|113189,CHST10|CHST11|CHST14,-2.6
+hits_SUB1_MCODE_1,GO Biological Processes,19,GO:0009101,glycoprotein biosynthetic process,19_GO:0009987 cellular process,-5.2,69,14,30650,266,5,3,60,22,9486|50515|113189,CHST10|CHST11|CHST14,-2
+hits_SUB1_MCODE_1,GO Biological Processes,19,GO:0009100,glycoprotein metabolic process,19_GO:0009987 cellular process,-4.9,57,13,30650,323,5,3,60,22,9486|50515|113189,CHST10|CHST11|CHST14,-1.8
+hits_SUB1_MCODE_1,GO Biological Processes,19,GO:0005975,carbohydrate metabolic process,19_GO:0009987 cellular process,-4.8,52,12,30650,356,5,3,60,22,9486|50515|113189,CHST10|CHST11|CHST14,-1.8
+hits_SUB1_MCODE_1,GO Biological Processes,19,GO:1901137,carbohydrate derivative biosynthetic process,19_GO:0009987 cellular process,-4.3,34,9.9,30650,542,5,3,60,22,9486|50515|113189,CHST10|CHST11|CHST14,-1.5

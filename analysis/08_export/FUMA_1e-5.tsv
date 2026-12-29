@@ -1,0 +1,7 @@
+﻿job	file_from_project_root	N_drink_proxy	leadP	gwasP	tested	P_lt_1e-5	P_lt_5e-8
+EA_Coffee_PLACOplus_1e-5	analysis\07_placo\PLACOplus\full\edu__G741_FUMA.txt.gz	158240	1e-5	0.05	6298657	3995	708
+EA_Tea_PLACOplus_1e-5	analysis\07_placo\PLACOplus\full\edu__G858_FUMA.txt.gz	158072	1e-5	0.05	6298708	2539	112
+Cog_Coffee_PLACOplus_1e-5	analysis\07_placo\cog\PLACOplus\full\cog__G741_FUMA.txt.gz	158240	1e-5	0.05	5961870	2112	510
+Cog_Tea_PLACOplus_1e-5	analysis\07_placo\cog\PLACOplus\full\cog__G858_FUMA.txt.gz	158072	1e-5	0.05	5961933	1658	194
+NonCog_Coffee_PLACOplus_1e-5	analysis\07_placo\noncog\PLACOplus\full\noncog__G741_FUMA.txt.gz	158240	1e-5	0.05	5962198	1727	236
+NonCog_Tea_PLACOplus_1e-5	analysis\07_placo\noncog\PLACOplus\full\noncog__G858_FUMA.txt.gz	158072	1e-5	0.05	5962261	1238	32

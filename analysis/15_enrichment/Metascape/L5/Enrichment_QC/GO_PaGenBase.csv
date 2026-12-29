@@ -1,0 +1,5 @@
+_MEMBER_hits,_LogP_hits,GO,_PATTERN_,_RANK_,GiniIndex,Category,CategoryID,Description,PARENT_GO,LogP,Enrichment,Z-score,#TotalGeneInLibrary,#GeneInGO,#GeneInHitList,#GeneInGOAndHitList,%InGO,STDV %InGO,GeneID,Hits,Log(q-value),EvidenceCutoff
+1,-3.2,PGB:00070,M1,1,0,PaGenBase,36,Cell-specific: HL60,,-3.2,7.3,5.2,30650,93,226,5,2.2,0.98,788|2788|4729|10293|27122,SLC25A20|GNG7|NDUFV2|TRAIP|DKK3,-0.36,0
+1,-2.7,PGB:00086,M1,1,0,PaGenBase,36,Cell-specific: Macrophage cell,,-2.7,12,5.5,30650,34,226,3,1.3,0.76,3006|3017|8347,H1-2|H2BC5|H2BC4,-0.13,0
+1,-2.4,PGB:00069,M1,1,0,PaGenBase,36,Cell-specific: CD71+ EarlyErythroid,,-2.4,4.7,3.8,30650,144,226,5,2.2,0.98,4485|6521|25853|51629|63891,MST1|SLC4A1|DCAF12|SLC25A39|RNF123,0,0
+1,-2.2,PGB:00030,M1,1,0,PaGenBase,36,Tissue-specific: bone marrow,,-2.2,3.6,3.4,30650,223,226,6,2.7,1.1,1511|3002|3007|5144|6521|25853,CTSG|GZMB|H1-3|PDE4D|SLC4A1|DCAF12,0,0

@@ -1,0 +1,2 @@
+trait1	trait2	label	method	pilot	exact	n_tested	n_null	var1	var2	rho_null	max_rel_error	n_suggestive	n_gws	n_strict	n_primary	n_suggestive_mapped
+noncog	G741	coffee_without_sugar	PLACOplus	FALSE	FALSE	5962198	5935082	1.47460089358975	1.16646583439579	0.0745013616817213	1.55929891221263e-09	1727	236	112	202	1727

@@ -1,0 +1,13 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,family,stage,exposure,outcome,exposure_group,outcome_group
+flt/G738,ses/edu,forward,flt/G738,ses/edu,1,ses/edu,uvmr,G738,edu,flt,ses
+flt/G740,ses/edu,forward,flt/G740,ses/edu,2,ses/edu,uvmr,G740,edu,flt,ses
+flt/G741,ses/edu,forward,flt/G741,ses/edu,3,ses/edu,uvmr,G741,edu,flt,ses
+flt/G855,ses/edu,forward,flt/G855,ses/edu,4,ses/edu,uvmr,G855,edu,flt,ses
+flt/G857,ses/edu,forward,flt/G857,ses/edu,5,ses/edu,uvmr,G857,edu,flt,ses
+flt/G858,ses/edu,forward,flt/G858,ses/edu,6,ses/edu,uvmr,G858,edu,flt,ses
+flt/G738,ses/edu,reverse,ses/edu,flt/G738,7,ses/edu,reverse,edu,G738,ses,flt
+flt/G740,ses/edu,reverse,ses/edu,flt/G740,8,ses/edu,reverse,edu,G740,ses,flt
+flt/G741,ses/edu,reverse,ses/edu,flt/G741,9,ses/edu,reverse,edu,G741,ses,flt
+flt/G855,ses/edu,reverse,ses/edu,flt/G855,10,ses/edu,reverse,edu,G855,ses,flt
+flt/G857,ses/edu,reverse,ses/edu,flt/G857,11,ses/edu,reverse,edu,G857,ses,flt
+flt/G858,ses/edu,reverse,ses/edu,flt/G858,12,ses/edu,reverse,edu,G858,ses,flt

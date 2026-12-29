@@ -1,0 +1,16 @@
+label	step	n
+cog	read	7301490
+cog	unique_autosomal_rsid	7301490
+cog	valid_nonpalindromic	6218199
+cog	matched_unique_raw_id	6218199
+cog	matching_raw_se	6218199
+cog	matched_raw_chr_alleles	6218188
+cog	maf	6218188
+G741	read	10763429
+G741	unique_autosomal_rsid	10762873
+G741	valid_nonpalindromic	8499124
+G741	maf	7226806
+pair	shared_id_position	5962270
+pair	alleles_aligned	5962270
+pair	flag_abs_maf_diff_gt_0.2	137
+pair	tested	5961870

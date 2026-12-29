@@ -1,0 +1,13 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,family,stage,exposure,outcome,exposure_group,outcome_group,n_significant,n_clumped,n_fpass,n_matched,n_mr,status,message
+flt/G738,ses/edu,forward,flt/G738,ses/edu,1,ses/edu,uvmr,G738,edu,flt,ses,196,6,6,5,5,ok,""
+flt/G740,ses/edu,forward,flt/G740,ses/edu,2,ses/edu,uvmr,G740,edu,flt,ses,152,4,4,4,4,ok,""
+flt/G741,ses/edu,forward,flt/G741,ses/edu,3,ses/edu,uvmr,G741,edu,flt,ses,354,6,6,5,5,ok,""
+flt/G855,ses/edu,forward,flt/G855,ses/edu,4,ses/edu,uvmr,G855,edu,flt,ses,322,2,2,1,1,ok,""
+flt/G857,ses/edu,forward,flt/G857,ses/edu,5,ses/edu,uvmr,G857,edu,flt,ses,324,6,6,6,6,ok,""
+flt/G858,ses/edu,forward,flt/G858,ses/edu,6,ses/edu,uvmr,G858,edu,flt,ses,1,1,1,1,0,failed,No SNPs remain after allele harmonisation.
+flt/G738,ses/edu,reverse,ses/edu,flt/G738,7,ses/edu,reverse,edu,G738,ses,flt,51079,418,418,415,404,ok,""
+flt/G740,ses/edu,reverse,ses/edu,flt/G740,8,ses/edu,reverse,edu,G740,ses,flt,51079,418,418,415,404,ok,""
+flt/G741,ses/edu,reverse,ses/edu,flt/G741,9,ses/edu,reverse,edu,G741,ses,flt,51079,418,418,415,404,ok,""
+flt/G855,ses/edu,reverse,ses/edu,flt/G855,10,ses/edu,reverse,edu,G855,ses,flt,51079,418,418,415,404,ok,""
+flt/G857,ses/edu,reverse,ses/edu,flt/G857,11,ses/edu,reverse,edu,G857,ses,flt,51079,418,418,415,404,ok,""
+flt/G858,ses/edu,reverse,ses/edu,flt/G858,12,ses/edu,reverse,edu,G858,ses,flt,51079,418,418,415,404,ok,""

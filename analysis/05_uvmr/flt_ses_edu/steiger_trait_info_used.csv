@@ -1,0 +1,8 @@
+key,group,id,type,N,ncase,ncontrol,prevalence,source
+flt/G738,flt,G738,continuous,,,,,group default
+flt/G740,flt,G740,continuous,,,,,group default
+flt/G741,flt,G741,continuous,,,,,group default
+flt/G855,flt,G855,continuous,,,,,group default
+flt/G857,flt,G857,continuous,,,,,group default
+flt/G858,flt,G858,continuous,,,,,group default
+ses/edu,ses,edu,continuous,765283,,,,study total N fallback

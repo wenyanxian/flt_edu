@@ -1,0 +1,217 @@
+_MEMBER_hits,_LogP_hits,GO,Description,_PATTERN_,_RANK_,GiniIndex
+1,-6.4,R-HSA-2559580,Oxidative Stress Induced Senescence,M1,1,0
+1,-6.8,R-HSA-9610379,HCMV Late Events,M1,1,0
+1,-5.4,R-HSA-5619507,Activation of HOX genes during differentiation,M1,1,0
+1,-5.8,R-HSA-2559582,Senescence-Associated Secretory Phenotype (SASP),M1,1,0
+1,-5.7,R-HSA-157579,Telomere Maintenance,M1,1,0
+1,-3.8,R-HSA-5693571,Nonhomologous End-Joining (NHEJ),M1,1,0
+1,-2.6,GO:0030261,chromosome condensation,M1,1,0
+1,-5.2,R-HSA-9851695,Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes,M1,1,0
+1,-3.2,R-HSA-212165,Epigenetic regulation of gene expression,M1,1,0
+1,-2.2,GO:0170040,proteinogenic amino acid catabolic process,M1,1,0
+1,-2.7,GO:0050807,regulation of synapse organization,M1,1,0
+1,-5,R-HSA-3214847,HATs acetylate histones,M1,1,0
+1,-6.8,R-HSA-73864,RNA Polymerase I Transcription,M1,1,0
+1,-5.2,R-HSA-8939211,ESR-mediated signaling,M1,1,0
+1,-2.3,R-HSA-1640170,Cell Cycle,M1,1,0
+1,-3,GO:0071705,nitrogen compound transport,M1,1,0
+1,-4.2,R-HSA-194315,Signaling by Rho GTPases,M1,1,0
+1,-2.8,GO:0034330,cell junction organization,M1,1,0
+1,-7.5,R-HSA-5625886,Activated PKN1 stimulates transcription of AR (androgen receptor) regulated genes KLK2 and KLK3,M1,1,0
+1,-4.5,R-HSA-389948,Co-inhibition by PD-1,M1,1,0
+1,-6.7,R-HSA-9859713,Regulation of the circadian clock,M1,1,0
+1,-7,R-HSA-5578749,Transcriptional regulation by small RNAs,M1,1,0
+1,-4,R-HSA-9909648,Regulation of PD-L1(CD274) expression,M1,1,0
+1,-3.2,R-HSA-446728,Cell junction organization,M1,1,0
+1,-4.1,R-HSA-9006931,Signaling by Nuclear Receptors,M1,1,0
+1,-4.1,GO:0002429,immune response-activating cell surface receptor signaling pathway,M1,1,0
+1,-5.9,R-HSA-9843940,Regulation of endogenous retroelements by KRAB-ZFP proteins,M1,1,0
+1,-2.5,GO:1904706,negative regulation of vascular associated smooth muscle cell proliferation,M1,1,0
+1,-3.5,R-HSA-9918481,Dengue Virus-Host Interactions,M1,1,0
+1,-2.6,GO:0098657,import into cell,M1,1,0
+1,-2.1,GO:0072522,purine-containing compound biosynthetic process,M1,1,0
+1,-6,R-HSA-2559586,DNA Damage/Telomere Stress Induced Senescence,M1,1,0
+1,-4.7,R-HSA-1474165,Reproduction,M1,1,0
+1,-3.6,R-HSA-5688426,Deubiquitination,M1,1,0
+1,-4.9,R-HSA-2559583,Cellular Senescence,M1,1,0
+1,-6.3,R-HSA-8936459,RUNX1 regulates genes involved in megakaryocyte differentiation and platelet function,M1,1,0
+1,-2.7,GO:0050803,regulation of synapse structure or activity,M1,1,0
+1,-2.6,R-HSA-3299685,Detoxification of Reactive Oxygen Species,M1,1,0
+1,-7.6,R-HSA-5334118,DNA methylation,M1,1,0
+1,-5.2,GO:0071824,protein-DNA complex organization,M1,1,0
+1,-5.8,R-HSA-1221632,Meiotic synapsis,M1,1,0
+1,-2.9,GO:0051276,chromosome organization,M1,1,0
+1,-6.4,R-HSA-73884,Base Excision Repair,M1,1,0
+1,-2.4,hsa05012,Parkinson disease,M1,1,0
+1,-2.3,GO:0042908,xenobiotic transport,M1,1,0
+1,-2.2,GO:0051963,regulation of synapse assembly,M1,1,0
+1,-5.9,R-HSA-606279,Deposition of new CENPA-containing nucleosomes at the centromere,M1,1,0
+1,-5.8,GO:0050851,antigen receptor-mediated signaling pathway,M1,1,0
+1,-2.1,GO:0022618,protein-RNA complex assembly,M1,1,0
+1,-2.1,GO:0071826,protein-RNA complex organization,M1,1,0
+1,-5.7,WP3391,Senescence associated secretory phenotype SASP,M1,1,0
+1,-6.3,R-HSA-5625740,RHO GTPases activate PKNs,M1,1,0
+1,-3.6,R-HSA-8878171,Transcriptional regulation by RUNX1,M1,1,0
+1,-3.3,R-HSA-5693567,HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA),M1,1,0
+1,-2.3,WP35,G protein signaling,M1,1,0
+1,-5.6,R-HSA-1500620,Meiosis,M1,1,0
+1,-2.8,R-HSA-421270,Cell-cell junction organization,M1,1,0
+1,-3.4,GO:0002768,immune response-regulating cell surface receptor signaling pathway,M1,1,0
+1,-4.8,R-HSA-9018519,Estrogen-dependent gene expression,M1,1,0
+1,-6.1,R-HSA-9909649,Regulation of PD-L1(CD274) transcription,M1,1,0
+1,-3.3,R-HSA-4839726,Chromatin organization,M1,1,0
+1,-7.2,R-HSA-9710421,Defective pyroptosis,M1,1,0
+1,-6.8,R-HSA-73927,Depurination,M1,1,0
+1,-3.1,R-HSA-418990,Adherens junctions interactions,M1,1,0
+1,-5.1,R-HSA-9609690,HCMV Early Events,M1,1,0
+1,-3.5,R-HSA-5693565,Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks,M1,1,0
+1,-6.8,R-HSA-110331,Cleavage of the damaged purine,M1,1,0
+1,-7.1,R-HSA-427389,ERCC6 (CSB) and EHMT2 (G9a) positively regulate rRNA expression,M1,1,0
+1,-3.3,GO:0002764,immune response-regulating signaling pathway,M1,1,0
+1,-5.8,R-HSA-211000,Gene Silencing by RNA,M1,1,0
+1,-5.4,GO:0034728,nucleosome organization,M1,1,0
+1,-6.4,R-HSA-9940951,Interaction of NuRD complexes with transcription factors,M1,1,0
+1,-3.5,R-HSA-8852135,Protein ubiquitination,M1,1,0
+1,-3,GO:0006897,endocytosis,M1,1,0
+1,-2.4,GO:0006974,DNA damage response,M1,1,0
+1,-3.5,R-HSA-157118,Signaling by NOTCH,M1,1,0
+1,-2.3,R-HSA-5693532,DNA Double-Strand Break Repair,M1,1,0
+1,-6.4,R-HSA-73929,"Base-Excision Repair, AP Site Formation",M1,1,0
+1,-6.2,R-HSA-9845323,Regulation of endogenous retroelements by Piwi-interacting RNAs (piRNAs),M1,1,0
+1,-4.8,R-HSA-69002,DNA Replication Pre-Initiation,M1,1,0
+1,-4.5,R-HSA-9917777,Epigenetic regulation by WDR5-containing histone modifying complexes,M1,1,0
+1,-7.1,R-HSA-212300,PRC2 methylates histones and DNA,M1,1,0
+1,-3.8,hsa05203,Viral carcinogenesis,M1,1,0
+1,-2.4,GO:0050919,negative chemotaxis,M1,1,0
+1,-3.9,GO:0002757,immune response-activating signaling pathway,M1,1,0
+1,-5,R-HSA-9842860,Regulation of endogenous retroelements,M1,1,0
+1,-3.1,R-HSA-5693607,Processing of DNA double-strand break ends,M1,1,0
+1,-2.2,GO:1990542,mitochondrial transmembrane transport,M1,1,0
+1,-7,R-HSA-171306,Packaging Of Telomere Ends,M1,1,0
+1,-2.7,GO:0010803,regulation of tumor necrosis factor-mediated signaling pathway,M1,1,0
+1,-7.5,R-HSA-427359,SIRT1 negatively regulates rRNA expression,M1,1,0
+1,-7.3,R-HSA-9843970,Regulation of endogenous retroelements by the Human Silencing Hub (HUSH) complex,M1,1,0
+1,-2.6,R-HSA-1793185,Chondroitin sulfate/dermatan sulfate metabolism,M1,1,0
+1,-6.1,R-HSA-9943965,"CHD3, CHD4, CHD5 subfamily",M1,1,0
+1,-3,GO:0001960,negative regulation of cytokine-mediated signaling pathway,M1,1,0
+1,-2.3,R-HSA-111885,Opioid Signalling,M1,1,0
+1,-6.8,R-HSA-110330,Recognition and association of DNA glycosylase with site containing an affected purine,M1,1,0
+1,-2,GO:0050830,defense response to Gram-positive bacterium,M1,1,0
+1,-4.8,R-HSA-9821993,Replacement of protamines by nucleosomes in the male pronucleus,M1,1,0
+1,-5.4,R-HSA-5617472,Activation of anterior HOX genes in hindbrain development during early embryogenesis,M1,1,0
+1,-6,R-HSA-68875,Mitotic Prophase,M1,1,0
+1,-3.9,GO:0010804,negative regulation of tumor necrosis factor-mediated signaling pathway,M1,1,0
+1,-2,R-HSA-418594,G alpha (i) signalling events,M1,1,0
+1,-2.2,R-HSA-9013405,RHOD GTPase cycle,M1,1,0
+1,-3.9,R-HSA-9764274,Regulation of Expression and Function of Type I Classical Cadherins,M1,1,0
+1,-2.2,GO:0098754,detoxification,M1,1,0
+1,-2,GO:0072521,purine-containing compound metabolic process,M1,1,0
+1,-6.5,R-HSA-9616222,Transcriptional regulation of granulopoiesis,M1,1,0
+1,-2.1,GO:0050770,regulation of axonogenesis,M1,1,0
+1,-3.2,R-HSA-5693538,Homology Directed Repair,M1,1,0
+1,-2.3,GO:0045910,negative regulation of DNA recombination,M1,1,0
+1,-4.4,R-HSA-3247509,Chromatin modifying enzymes,M1,1,0
+1,-7,R-HSA-9958957,NAD+ and Sirtuins regulate the circadian clock,M1,1,0
+1,-6.9,R-HSA-5250941,Negative epigenetic regulation of rRNA expression,M1,1,0
+1,-2.3,hsa05032,Morphine addiction,M1,1,0
+1,-2.7,R-HSA-5693606,DNA Double Strand Break Response,M1,1,0
+1,-6.2,R-HSA-9937850,NuRD complex assembly,M1,1,0
+1,-4.7,R-HSA-5689880,Ub-specific processing proteases,M1,1,0
+1,-3.9,GO:0002227,innate immune response in mucosa,M1,1,0
+1,-5.2,R-HSA-68867,Assembly of the pre-replicative complex,M1,1,0
+1,-2.2,GO:0001934,positive regulation of protein phosphorylation,M1,1,0
+1,-7.7,R-HSA-9940465,ChAHP complex assembly,M1,1,0
+1,-3.3,R-HSA-3214842,HDMs demethylate histones,M1,1,0
+1,-5.9,R-HSA-774815,Nucleosome assembly,M1,1,0
+1,-4,R-HSA-9932444,ATP-dependent chromatin remodelers,M1,1,0
+1,-6.9,hsa05322,Systemic lupus erythematosus,M1,1,0
+1,-7,R-HSA-427413,NoRC negatively regulates rRNA expression,M1,1,0
+1,-5,R-HSA-69306,DNA Replication,M1,1,0
+1,-2.6,GO:0090407,organophosphate biosynthetic process,M1,1,0
+1,-6.4,R-HSA-5250924,B-WICH complex positively regulates rRNA expression,M1,1,0
+1,-5,R-HSA-73886,Chromosome Maintenance,M1,1,0
+1,-2,WP623,Oxidative phosphorylation,M1,1,0
+1,-6,GO:0050852,T cell receptor signaling pathway,M1,1,0
+1,-6.6,R-HSA-912446,Meiotic recombination,M1,1,0
+1,-7,R-HSA-9943962,"CHD6, CHD7, CHD8, CHD9 subfamily",M1,1,0
+1,-4.1,R-HSA-2262752,Cellular responses to stress,M1,1,0
+1,-5.5,R-HSA-9816359,Maternal to zygotic transition (MZT),M1,1,0
+1,-2.2,GO:0033559,unsaturated fatty acid metabolic process,M1,1,0
+1,-3.6,R-HSA-201681,TCF dependent signaling in response to WNT,M1,1,0
+1,-3,R-HSA-8866654,E3 ubiquitin ligases ubiquitinate target proteins,M1,1,0
+1,-2.8,R-HSA-1500931,Cell-Cell communication,M1,1,0
+1,-7.8,R-HSA-8851680,Butyrophilin (BTN) family interactions,M1,1,0
+1,-6.3,R-HSA-9764725,Negative Regulation of CDH1 Gene Transcription,M1,1,0
+1,-6.5,R-HSA-73928,Depyrimidination,M1,1,0
+1,-3.6,R-HSA-68886,M Phase,M1,1,0
+1,-6.4,R-HSA-201722,Formation of the beta-catenin:TCF transactivating complex,M1,1,0
+1,-2.2,GO:0010975,regulation of neuron projection development,M1,1,0
+1,-6.2,R-HSA-9645723,Diseases of programmed cell death,M1,1,0
+1,-9,R-HSA-73728,RNA Polymerase I Promoter Opening,M1,1,0
+1,-4,R-HSA-73894,DNA Repair,M1,1,0
+1,-3.9,R-HSA-9764265,Regulation of CDH1 Expression and Function,M1,1,0
+1,-5.2,R-HSA-9841922,MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis,M1,1,0
+1,-5.8,GO:0006334,nucleosome assembly,M1,1,0
+1,-5.6,R-HSA-8939236,RUNX1 regulates transcription of genes involved in differentiation of HSCs,M1,1,0
+1,-6.2,R-HSA-9670095,Inhibition of DNA recombination at telomere,M1,1,0
+1,-3.4,GO:0002385,mucosal immune response,M1,1,0
+1,-2.1,GO:0072666,establishment of protein localization to vacuole,M1,1,0
+1,-4.6,R-HSA-9937848,CHD chromatin remodelers,M1,1,0
+1,-6.3,R-HSA-3214815,HDACs deacetylate histones,M1,1,0
+1,-2.6,R-HSA-3214858,RMTs methylate histone arginines,M1,1,0
+1,-3.6,R-HSA-9759476,Regulation of Homotypic Cell-Cell Adhesion,M1,1,0
+1,-3.3,GO:0006281,DNA repair,M1,1,0
+1,-7.3,R-HSA-9821002,Chromatin modifications during the maternal to zygotic transition (MZT),M1,1,0
+1,-2.3,GO:0006338,chromatin remodeling,M1,1,0
+1,-6.2,R-HSA-1912408,Pre-NOTCH Transcription and Translation,M1,1,0
+1,-2.4,GO:0032446,protein modification by small protein conjugation,M1,1,0
+1,-2.7,GO:0070647,protein modification by small protein conjugation or removal,M1,1,0
+1,-3.2,R-HSA-195721,Signaling by WNT,M1,1,0
+1,-2.2,R-HSA-983168,Antigen processing: Ubiquitination & Proteasome degradation,M1,1,0
+1,-5.1,R-HSA-9909396,Circadian clock,M1,1,0
+1,-2,GO:0006633,fatty acid biosynthetic process,M1,1,0
+1,-2.8,GO:0016567,protein ubiquitination,M1,1,0
+1,-2.6,WP5114,Nucleotide excision repair in xeroderma pigmentosum,M1,1,0
+1,-5.6,R-HSA-9609646,HCMV Infection,M1,1,0
+1,-2.9,GO:1901293,nucleoside phosphate biosynthetic process,M1,1,0
+1,-2.9,GO:0060761,negative regulation of response to cytokine stimulus,M1,1,0
+1,-3.3,GO:0006259,DNA metabolic process,M1,1,0
+1,-6.8,WP5565,Transcription activation RNA polymerase I and KAT2A B and inhibition NuRD complex,M1,1,0
+1,-5.7,hsa04613,Neutrophil extracellular trap formation,M1,1,0
+1,-8.7,R-HSA-9970672,FXIIa activates plasma kallikrein-kinin system,M1,1,0
+1,-2.4,GO:0008285,negative regulation of cell population proliferation,M1,1,0
+1,-4,R-HSA-9716542,"Signaling by Rho GTPases, Miro GTPases and RHOBTB3",M1,1,0
+1,-7.6,R-HSA-73772,RNA Polymerase I Promoter Escape,M1,1,0
+1,-7.2,WP5567,Telomere end packaging and neurodevelopmental disorders,M1,1,0
+1,-3.3,GO:0002253,activation of immune response,M1,1,0
+1,-4.1,hsa03440,Homologous recombination,M1,1,0
+1,-6.5,R-HSA-110329,Cleavage of the damaged pyrimidine,M1,1,0
+1,-6,R-HSA-9764560,Regulation of CDH1 Gene Transcription,M1,1,0
+1,-3.5,GO:0006839,mitochondrial transport,M1,1,0
+1,-2.8,hsa04724,Glutamatergic synapse,M1,1,0
+1,-2.1,GO:0031348,negative regulation of defense response,M1,1,0
+1,-3.8,R-HSA-388841,Regulation of T cell activation by CD28 family,M1,1,0
+1,-3.1,R-HSA-9839923,Dengue Virus Infection,M1,1,0
+1,-2.3,R-HSA-8876198,RAB GEFs exchange GTP for GDP on RABs,M1,1,0
+1,-4.5,R-HSA-195258,RHO GTPase Effectors,M1,1,0
+1,-2.1,hsa04714,Thermogenesis,M1,1,0
+1,-3.1,R-HSA-69473,G2/M DNA damage checkpoint,M1,1,0
+1,-3.4,GO:0019731,antibacterial humoral response,M1,1,0
+1,-2.3,GO:0071526,semaphorin-plexin signaling pathway,M1,1,0
+1,-7.4,R-HSA-68616,Assembly of the ORC complex at the origin of replication,M1,1,0
+1,-2.1,GO:0042327,positive regulation of phosphorylation,M1,1,0
+1,-2.9,GO:0044283,small molecule biosynthetic process,M1,1,0
+1,-6.5,R-HSA-110328,Recognition and association of DNA glycosylase with site containing an affected pyrimidine,M1,1,0
+1,-7.2,R-HSA-2299718,Condensation of Prophase Chromosomes,M1,1,0
+1,-6.3,R-HSA-977225,Amyloid fiber formation,M1,1,0
+1,-5.2,R-HSA-9818564,Epigenetic regulation of gene expression by MLL3 and MLL4 complexes,M1,1,0
+1,-6,R-HSA-9943411,CHD1 and CHD2 subfamily,M1,1,0
+1,-5.6,GO:0065004,protein-DNA complex assembly,M1,1,0
+1,-4.9,hsa05034,Alcoholism,M1,1,0
+1,-2,GO:0050778,positive regulation of immune response,M1,1,0
+1,-5.9,R-HSA-5250913,Positive epigenetic regulation of rRNA expression,M1,1,0
+1,-2.2,R-HSA-69481,G2/M Checkpoints,M1,1,0
+1,-3.3,GO:0002251,organ or tissue specific immune response,M1,1,0
+1,-3.1,R-HSA-69278,"Cell Cycle, Mitotic",M1,1,0
+1,-5.7,R-HSA-1912422,Pre-NOTCH Expression and Processing,M1,1,0
+1,-2,GO:0045937,positive regulation of phosphate metabolic process,M1,1,0

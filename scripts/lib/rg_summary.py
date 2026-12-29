@@ -1,4 +1,5 @@
 import csv
+from math import isfinite
 from pathlib import Path
 from collections import defaultdict
 base=Path(__file__).resolve().parents[2]/'analysis'
@@ -13,7 +14,7 @@ def adjust(rows,p,q):
  v=1
  for i,r in reversed(list(enumerate(sorted(rows,key=lambda r:float(r[p])),1))):
   v=min(v,len(rows)*float(r[p])/i);r[q]=v
-labels=dict(G741='Coffee_unsweet',G740='Coffee_sweet',G738='Coffee_unsweet_minus_sweet',G858='Tea_unsweet',G857='Tea_sweet',G855='Tea_unsweet_minus_sweet')
+labels=dict(G741='Coffee_unsweet',G740='Coffee_sweet',G738='Coffee_sweet_minus_unsweet',G858='Tea_unsweet',G857='Tea_sweet',G855='Tea_sweet_minus_unsweet')
 import sys
 mode=sys.argv[1] if len(sys.argv)>1 else "all"
 glob=[]
@@ -22,12 +23,30 @@ if mode!="lava":
   for r in read('01_rg/flt_'+y+'/ldsc_hdl_results.csv'):
    x=r['trait1']
    if x not in labels:continue
-   rg=float(r['rg'])*(-1 if x in ('G738','G855') else 1)
+   rg=float(r['rg'])
    glob.append(dict(X=labels[x],id=x,Y=r['trait2'],method=r['method'],rg=rg,se=r['rg_se'],p=r['rg_p'],original_FDR=r['FDR'],raw_rg=r['rg']))
  for method in set(r['method'] for r in glob):
   g=[r for r in glob if r['method']==method];assert len(g)==18
   adjust(g,'p','BH18')
- assert len(glob)==36
+ expected={(x,y,m) for x in labels for y in ('edu','cog','noncog') for m in ('ldsc','hdl')}
+ if len(glob)!=36 or {(r['id'],r['Y'],r['method']) for r in glob}!=expected:
+  raise ValueError('Expected 18 unique pairs per method')
+ # Only bivariate LDSC intercepts belong in these two reporting columns.
+ results={}
+ for y in ('edu','cog','noncog'):
+  for row in read(f'01_rg/flt_ses_{y}/ldsc/ldsc_results.csv'):
+   if row['trait1'] not in labels or row['method']!='ldsc':continue
+   key=(row['trait1'],y)
+   if row['trait2']!=y or key in results:raise ValueError(f'Invalid LDSC pair {key}')
+   results[key]=row
+ for r in glob:
+  r.update(gcov_int='',gcov_int_se='')
+  if r['method']=='hdl':continue
+  key=(r['id'],r['Y'])
+  row=results[key]
+  if float(row['rg'])!=r['rg'] or not all(isfinite(float(row[k])) for k in ('gcov_int','gcov_int_se')) or float(row['gcov_int_se'])<=0:
+   raise ValueError(f'Check LDSC output for {key}')
+  r.update(gcov_int=row['gcov_int'],gcov_int_se=row['gcov_int_se'])
  save('global18.csv',glob)
  for x in labels:print(x,[(r['Y'],r['method'],round(r['rg'],3)) for r in glob if r['id']==x])
 if mode=="global":sys.exit(0)

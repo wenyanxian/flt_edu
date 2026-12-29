@@ -1,0 +1,13 @@
+_MEMBER_hits,_LogP_hits,GO,Description,_PATTERN_,_RANK_,CHILD_GO_hits
+1,-7.211160330725351,GO:0009987,cellular process,M1,1,GO:0006334 nucleosome assembly
+1,-5.094963956840634,GO:0002376,immune system process,M1,1,GO:0050851 antigen receptor-mediated signaling pathway
+1,-4.613941162538563,GO:0044419,biological process involved in interspecies interaction between organisms,M1,1,GO:0002227 innate immune response in mucosa
+1,-3.9403486010010376,GO:0098754,detoxification,M1,1,GO:0098754 detoxification
+1,-3.8956187655722996,GO:0051179,localization,M1,1,GO:0097479 synaptic vesicle localization
+1,-3.480469858398929,GO:0050896,response to stimulus,M1,1,GO:0010996 response to auditory stimulus
+1,-2.8150145986848543,GO:0048519,negative regulation of biological process,M1,1,GO:0045910 negative regulation of DNA recombination
+1,-2.7372618230066257,GO:0032502,developmental process,M1,1,GO:0070169 positive regulation of biomineral tissue development
+1,-2.4798400082053016,GO:0050789,regulation of biological process,M1,1,GO:0000018 regulation of DNA recombination
+1,-2.339211244632957,GO:0040011,locomotion,M1,1,GO:0071621 granulocyte chemotaxis
+1,-2.222180822950176,GO:0032501,multicellular organismal process,M1,1,GO:0032729 positive regulation of type II interferon production
+1,-2.102258915346635,GO:0043473,pigmentation,M1,1,GO:0043473 pigmentation

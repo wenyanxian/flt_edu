@@ -1,0 +1,37 @@
+PLINK v1.9.0 64-bit (27 Sep 2026)
+Options in effect:
+  --bfile D:/data/ldref/opengwas/1kg.v3/EUR
+  --chr 5
+  --from-bp 87300000
+  --ld-snp-list D:/projects/flt_edu/analysis/16_region5q14/leads.txt
+  --ld-window 99999
+  --ld-window-kb 1200
+  --ld-window-r2 0
+  --out D:/projects/flt_edu/analysis/16_region5q14/eur
+  --r2
+  --to-bp 88300000
+
+Hostname: XIANWY
+Working directory: D:\projects\flt_edu
+Start time: Tue Dec 29 18:03:20 2026
+
+Random number seed: 1798538600
+32408 MB RAM detected; reserving 16204 MB for main workspace.
+1853 out of 8550156 variants loaded from .bim file.
+503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
+Ambiguous sex IDs written to
+D:/projects/flt_edu/analysis/16_region5q14/eur.nosex .
+Using up to 21 threads (change this with --threads).
+Before main variant filters, 503 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate is exactly 1.
+1853 variants and 503 people pass filters and QC.
+Note: No phenotypes present.
+Running --r2 with the following filters:
+  --ld-window: 99999
+  --ld-window-kb: 1200
+  --ld-window-r2: 0
+  --ld-snp-list
+--r2 to D:/projects/flt_edu/analysis/16_region5q14/eur.ld ... done.
+
+End time: Tue Dec 29 18:03:22 2026

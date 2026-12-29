@@ -1,0 +1,2 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,family,stage,exposure,outcome,exposure_group,outcome_group,n_significant,n_clumped,n_fpass,n_matched,n_mr,status,message
+flt/G858,ses/noncog,forward,flt/G858,ses/noncog,6,ses/noncog,uvmr,G858,noncog,flt,ses,1,1,1,1,0,failed,No SNPs remain after allele harmonisation.

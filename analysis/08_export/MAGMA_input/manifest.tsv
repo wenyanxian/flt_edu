@@ -1,0 +1,6 @@
+trait	file	N	N_type	n_read	n_duplicate_rows	n_written	n_floored	min_P
+edu	edu_GWAS_SNP_P.txt.gz	765283	GWAS	10980678	0	10980677	0	2.625e-67
+cog	cog_GWAS_SNP_P.txt.gz	257700	estimated_effective_Demange	7301490	0	7301490	0	6.31033258448416e-28
+noncog	noncog_GWAS_SNP_P.txt.gz	510795	estimated_effective_Demange	7301490	0	7301490	0	4.807185e-17
+G741	G741_GWAS_SNP_P.txt.gz	158240	GWAS	10763429	533	10762873	0	2.84e-24
+G858	G858_GWAS_SNP_P.txt.gz	158072	GWAS	10763444	533	10762888	0	1.03e-08

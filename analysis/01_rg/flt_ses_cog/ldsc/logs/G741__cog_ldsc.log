@@ -1,0 +1,44 @@
+Multivariate ld-score regression of 2 traits (D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz) began at: 2026-12-27 21:19:40.673621
+Reading in LD scores
+Read in summary statistics [1/2] from: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+Out of 1198671 SNPs, 1175907 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 158.24; 1175907 remain
+Read in summary statistics [2/2] from: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Out of 1139579 SNPs, 1134018 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 257.7; 1134018 remain
+          
+Estimating heritability [1/3] for: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.1875
+Lambda GC: 1.1734
+Intercept: 1.0064 (0.007)
+Ratio: 0.0341 (0.0373)
+Total Observed Scale h2: 0.058 (0.004)
+h2 Z: 14.3
+     
+Calculating genetic covariance [2/3] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1131701 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: 0.1263
+Cross trait Intercept: 0.0374 (0.0067)
+Total Observed Scale Genetic Covariance (g_cov): 0.0213 (0.0035)
+g_cov Z: 6.11
+g_cov P-value: 9.9024e-10
+          
+Estimating heritability [3/3] for: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Chi^2 across remaining SNPs: 2.0136
+Lambda GC: 1.7079
+Intercept: 0.9962 (0.0127)
+Ratio: -0.0037 (0.0125)
+Total Observed Scale h2: 0.1992 (0.0067)
+h2 Z: 29.8
+     
+      
+Genetic Correlation Results
+Genetic Correlation between G741 and cog: 0.1983 (0.0325)
+     
+     
+LDSC finished running at 2026-12-27 21:20:02.134011
+Running LDSC for all files took 0 minutes and 21 seconds
+     

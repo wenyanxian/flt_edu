@@ -1,0 +1,8 @@
+Network,Annotation
+hits,R-HSA-3247509|Chromatin modifying enzymes|-8.6;R-HSA-9859713|Regulation of the circadian clock|-8.5;R-HSA-4839726|Chromatin organization|-8.2
+hits_MCODE_ALL,R-HSA-2299718|Condensation of Prophase Chromosomes|-13.3;R-HSA-68875|Mitotic Prophase|-12.8;R-HSA-912446|Meiotic recombination|-12.7
+hits_SUB1_MCODE_1,R-HSA-2299718|Condensation of Prophase Chromosomes|-20.2;R-HSA-9764725|Negative Regulation of CDH1 Gene Transcription|-19.3;R-HSA-9764560|Regulation of CDH1 Gene Transcription|-19.0
+hits_SUB1_MCODE_2,GO:0065004|protein-DNA complex assembly|-4.6;GO:0071824|protein-DNA complex organization|-4.5;GO:0070647|protein modification by small protein conjugation or removal|-2.9
+hits_SUB1_MCODE_3,M5885|NABA MATRISOME ASSOCIATED|-4.9;GO:0009615|response to virus|-4.3;GO:0071345|cellular response to cytokine stimulus|-3.5
+hits_SUB1_MCODE_5,R-HSA-418594|G alpha (i) signalling events|-7.9;R-HSA-373076|Class A/1 (Rhodopsin-like receptors)|-7.8;R-HSA-500792|GPCR ligand binding|-7.3
+hits_SUB1_MCODE_6,GO:0032981|mitochondrial respiratory chain complex I assembly|-8.7;GO:0010257|NADH dehydrogenase complex assembly|-8.7;R-HSA-6799198|Complex I biogenesis|-8.0

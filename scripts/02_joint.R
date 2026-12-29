@@ -126,7 +126,7 @@ local({
    e <- diag(6)
    unit <- function(w) w/sqrt(drop(w%*%R%*%w))
    # Equal weights across drinks after standardising each contrast.
-   dc <- unit(e[3,]-e[2,]); dt <- unit(e[5,]-e[4,])
+   dc <- unit(e[2,]-e[3,]); dt <- unit(e[4,]-e[5,])
    bc <- unit(e[3,]+e[2,]); bt <- unit(e[5,]+e[4,])
    B <- rbind(e[1,],unit(dc+dt),bc,bt,e[6,])
    C <- B%*%R%*%t(B)
@@ -183,8 +183,8 @@ run <- function(traits){
    answers <- c()
    for (k in c("coffee","tea","combined")){
     comp <- function(sign){
-     c1 <- unit(e[2,]+sign*e[1,])
-     t1 <- unit(e[4,]+sign*e[3,])
+     c1 <- unit(e[1,]+sign*e[2,])
+     t1 <- unit(e[3,]+sign*e[4,])
      switch(k,coffee=c1,tea=t1,combined=unit(c1+t1))
     }
     pref <- comp(-1); overall <- comp(1)
@@ -236,9 +236,9 @@ stat <- function(x){
  rg <- function(x,y)as.numeric(crossprod(x,R%*%y))
  u <- function(x)x/sqrt(rg(x,x))
  ea <- e[,"edu"]; co <- e[,"cog"]; no <- e[,"noncog"]
- a <- -e[,"G738"]; b <- -e[,"G855"]; ab <- u(a+b)
+ a <- e[,"G738"]; b <- e[,"G855"]; ab <- u(a+b)
  A <- e[,"G741"]; B <- e[,"G740"]; C <- e[,"G858"]; D <- e[,"G857"]
- p <- u(A-B); q <- u(C-D); m <- u(A+B); n <- u(C+D)
+ p <- u(B-A); q <- u(D-C); m <- u(A+B); n <- u(C+D)
  P <- u(p+q); G <- u(m+n)
  delta <- function(t)rg(t,no-co)
  comp <- function(t)c(rg(t,co),rg(t,no),delta(t))
@@ -246,17 +246,32 @@ stat <- function(x){
  c(rg(a,ea),rg(b,ea),rg(a,b),rg(ab,ea),rg(a-b,ea),comp(a),comp(b),comp(ab),
  item(p,m),item(q,n),item(P,G),rg(p,q),
  delta(A),delta(B),delta(C),delta(D),delta(A+B),delta(C+D),delta(P),delta(G),delta(P-G),delta(C+D-A-B),
- rg(m,n),rg(p,q)-rg(m,n),rg(B,D),rg(A,C),rg(B,D)-rg(A,C),rg(A-B,ea),rg(C-D,ea))
+ rg(m,n),rg(p,q)-rg(m,n),rg(B,D),rg(A,C),rg(B,D)-rg(A,C),rg(B-A,ea),rg(D-C,ea))
 }
 x <- S[L]; est <- stat(x)
 J <- sapply(seq_along(x),function(i){h <- x*0;h[i] <- 1e-7;(stat(x+h)-stat(x-h))/2e-7})
 se <- sqrt(diag(J%*%f$V%*%t(J)))
 p <- 2*pnorm(-abs(est/se))
-labels <- c("coffee_EA","tea_EA","coffee_tea_rg","common_EA","difference_in_EA_correlations","coffee_Cog","coffee_NonCog","coffee_NonCog_minus_Cog","tea_Cog","tea_NonCog","tea_NonCog_minus_Cog","common_Cog","common_NonCog","common_NonCog_minus_Cog","coffee_preference_EA","coffee_general_liking_EA","coffee_preference_minus_general_EA","tea_preference_EA","tea_general_liking_EA","tea_preference_minus_general_EA","common_preference_EA","common_general_liking_EA","common_preference_minus_general_EA","cross_drink_item_preference_rg","G741","G740","G858","G857","coffee_asymmetry","tea_asymmetry","preference","overall","specificity","asymmetry_tea_minus_coffee","cross_drink_item_general_rg","preference_minus_general_across_drinks","cross_drink_sweetened_rg","cross_drink_unsweetened_rg","sweetened_minus_unsweetened_across_drinks","coffee_U-S","tea_U-S")
+labels <- c("coffee_EA","tea_EA","coffee_tea_rg","common_EA","difference_in_EA_correlations","coffee_Cog","coffee_NonCog","coffee_NonCog_minus_Cog","tea_Cog","tea_NonCog","tea_NonCog_minus_Cog","common_Cog","common_NonCog","common_NonCog_minus_Cog","coffee_preference_EA","coffee_general_liking_EA","coffee_preference_minus_general_EA","tea_preference_EA","tea_general_liking_EA","tea_preference_minus_general_EA","common_preference_EA","common_general_liking_EA","common_preference_minus_general_EA","cross_drink_item_preference_rg","G741","G740","G858","G857","coffee_asymmetry","tea_asymmetry","preference","overall","specificity","asymmetry_tea_minus_coffee","cross_drink_item_general_rg","preference_minus_general_across_drinks","cross_drink_sweetened_rg","cross_drink_unsweetened_rg","sweetened_minus_unsweetened_across_drinks","coffee_S-U","tea_S-U")
 stopifnot(length(est)==41,all(is.finite(p)),all(se>0))
 family <- rep(c("direct24","ratings10","cross5","EA2"),c(24,10,5,2))
 result <- data.frame(family,contrast=labels,estimate=est,se,lo=est-1.96*se,hi=est+1.96*se,p,
                      Holm=ave(p,family,FUN=function(z)p.adjust(z,"holm")))
 write.csv(result,file.path(out,"joint_contrasts.csv"),row.names=FALSE)
+# Post hoc signed rating contrasts. Use the full joint covariance, including
+# covariance between sweetened and unsweetened ratings. Holm family = last four.
+M <- rbind(coffee_U=c(1,0,0,0),tea_U=c(0,0,1,0),
+           coffee_S_minus_U=c(-1,1,0,0),tea_S_minus_U=c(0,0,-1,1),
+           tea_minus_coffee_U=c(-1,0,1,0),tea_minus_coffee_DID=c(1,-1,-1,1))
+idx <- match(c("G741","G740","G858","G857"),labels)
+D <- M %*% J[idx,,drop=FALSE]
+effect <- drop(M %*% est[idx])
+err <- sqrt(diag(D %*% f$V %*% t(D)))
+pv <- 2*pnorm(-abs(effect/err))
+stopifnot(all(is.finite(pv)),all(err>0))
+posthoc <- data.frame(test=rownames(M),estimate=effect,se=err,lo=effect-1.96*err,
+                      hi=effect+1.96*err,p=pv,Holm_posthoc4=c(NA,NA,p.adjust(pv[3:6],"holm")))
+dir.create(file.path(out,"revision"),recursive=TRUE,showWarnings=FALSE)
+write.csv(posthoc,file.path(out,"revision/unsweetened_posthoc.csv"),row.names=FALSE)
 print(result[c(8,11,14,25:34),])
 }

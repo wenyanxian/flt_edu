@@ -1,0 +1,13 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,family,stage,exposure,outcome,exposure_group,outcome_group
+flt/G738,ses/noncog,forward,flt/G738,ses/noncog,1,ses/noncog,uvmr,G738,noncog,flt,ses
+flt/G740,ses/noncog,forward,flt/G740,ses/noncog,2,ses/noncog,uvmr,G740,noncog,flt,ses
+flt/G741,ses/noncog,forward,flt/G741,ses/noncog,3,ses/noncog,uvmr,G741,noncog,flt,ses
+flt/G855,ses/noncog,forward,flt/G855,ses/noncog,4,ses/noncog,uvmr,G855,noncog,flt,ses
+flt/G857,ses/noncog,forward,flt/G857,ses/noncog,5,ses/noncog,uvmr,G857,noncog,flt,ses
+flt/G858,ses/noncog,forward,flt/G858,ses/noncog,6,ses/noncog,uvmr,G858,noncog,flt,ses
+flt/G738,ses/noncog,reverse,ses/noncog,flt/G738,7,ses/noncog,reverse,noncog,G738,ses,flt
+flt/G740,ses/noncog,reverse,ses/noncog,flt/G740,8,ses/noncog,reverse,noncog,G740,ses,flt
+flt/G741,ses/noncog,reverse,ses/noncog,flt/G741,9,ses/noncog,reverse,noncog,G741,ses,flt
+flt/G855,ses/noncog,reverse,ses/noncog,flt/G855,10,ses/noncog,reverse,noncog,G855,ses,flt
+flt/G857,ses/noncog,reverse,ses/noncog,flt/G857,11,ses/noncog,reverse,noncog,G857,ses,flt
+flt/G858,ses/noncog,reverse,ses/noncog,flt/G858,12,ses/noncog,reverse,noncog,G858,ses,flt

@@ -1,0 +1,6 @@
+Network,Annotation
+hits,R-HSA-73728|RNA Polymerase I Promoter Opening|-11.4;R-HSA-73772|RNA Polymerase I Promoter Escape|-9.9;R-HSA-9940465|ChAHP complex assembly|-9.8
+hits_MCODE_ALL,R-HSA-9940465|ChAHP complex assembly|-15.0;R-HSA-73728|RNA Polymerase I Promoter Opening|-14.9;R-HSA-5334118|DNA methylation|-14.9
+hits_SUB1_MCODE_1,R-HSA-9940465|ChAHP complex assembly|-17.5;R-HSA-73728|RNA Polymerase I Promoter Opening|-17.4;R-HSA-5334118|DNA methylation|-17.4
+hits_SUB1_MCODE_2,R-HSA-6799198|Complex I biogenesis|-7.4;R-HSA-611105|Respiratory electron transport|-6.3;hsa04714|Thermogenesis|-5.8
+hits_SUB4_MCODE_3,GO:0016567|protein ubiquitination|-5.2;GO:0032446|protein modification by small protein conjugation|-5.0;GO:0070647|protein modification by small protein conjugation or removal|-4.8

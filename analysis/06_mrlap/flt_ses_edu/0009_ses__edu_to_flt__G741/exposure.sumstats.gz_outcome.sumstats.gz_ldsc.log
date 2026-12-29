@@ -1,0 +1,44 @@
+Multivariate ld-score regression of 2 traits (exposure.sumstats.gz outcome.sumstats.gz) began at: 2026-12-27 23:48:32.691497
+Reading in LD scores
+Read in summary statistics [1/2] from: exposure.sumstats.gz
+Out of 1191539 SNPs, 1168879 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 765.283; 1168879 remain
+Read in summary statistics [2/2] from: outcome.sumstats.gz
+Out of 1198671 SNPs, 1175907 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 158.24; 1175907 remain
+          
+Estimating heritability [1/3] for: exposure.sumstats.gz
+Heritability Results for trait: exposure.sumstats.gz
+Mean Chi^2 across remaining SNPs: 3.0145
+Lambda GC: 2.2647
+Intercept: 0.9691 (0.0178)
+Ratio: -0.0154 (0.0088)
+Total Observed Scale h2: 0.1369 (0.0039)
+h2 Z: 35.5
+     
+Calculating genetic covariance [2/3] for traits: exposure.sumstats.gz and outcome.sumstats.gz
+1165296 SNPs remain after merging exposure.sumstats.gz and outcome.sumstats.gz summary statistics
+Results for genetic covariance between: exposure.sumstats.gz and outcome.sumstats.gz
+Mean Z*Z: 0.2949
+Cross trait Intercept: 0.0585 (0.0072)
+Total Observed Scale Genetic Covariance (g_cov): 0.0339 (0.0025)
+g_cov Z: 13.7
+g_cov P-value: 9.4102e-43
+          
+Estimating heritability [3/3] for: outcome.sumstats.gz
+Heritability Results for trait: outcome.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.1899
+Lambda GC: 1.1748
+Intercept: 1.0086 (0.007)
+Ratio: 0.0453 (0.0369)
+Total Observed Scale h2: 0.0581 (0.0041)
+h2 Z: 14.3
+     
+      
+Genetic Correlation Results
+Genetic Correlation between exposure and outcome: 0.3806 (0.0278)
+     
+     
+LDSC finished running at 2026-12-27 23:49:11.760826
+Running LDSC for all files took 0 minutes and 39 seconds
+     

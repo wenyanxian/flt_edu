@@ -1,0 +1,35 @@
+PLINK v1.9.0 64-bit (27 Sep 2026)
+Options in effect:
+  --bfile D:/data/ldref/opengwas/1kg.v3/EUR
+  --clump D:/projects/flt_edu/analysis/05_uvmr/flt_ses_edu/tmp/plink/flt_G858/plink.tsv
+  --clump-kb 10000
+  --clump-p1 5e-08
+  --clump-p2 1
+  --clump-r2 0.001
+  --memory 4096
+  --out D:/projects/flt_edu/analysis/05_uvmr/flt_ses_edu/tmp/plink/flt_G858/plink
+  --threads 1
+
+Hostname: XIANWY
+Working directory: D:\projects\flt_edu
+Start time: Sun Dec 27 21:17:10 2026
+
+Random number seed: 1798377430
+32408 MB RAM detected; reserving 4096 MB for main workspace.
+8550156 variants loaded from .bim file.
+503 people (0 males, 0 females, 503 ambiguous) loaded from .fam.
+Ambiguous sex IDs written to
+D:/projects/flt_edu/analysis/05_uvmr/flt_ses_edu/tmp/plink/flt_G858/plink.nosex
+.
+Using 1 thread.
+Before main variant filters, 503 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate is exactly 1.
+8550156 variants and 503 people pass filters and QC.
+Note: No phenotypes present.
+--clump: 1 clump formed from 1 top variant.
+Results written to
+D:/projects/flt_edu/analysis/05_uvmr/flt_ses_edu/tmp/plink/flt_G858/plink.clumped
+.
+
+End time: Sun Dec 27 21:17:17 2026

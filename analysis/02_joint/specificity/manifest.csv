@@ -1,0 +1,13 @@
+id,label,file
+edu,Education,D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz
+G740,Coffee with sugar,D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz
+G741,Coffee without sugar,D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+G854,Sweet foods,D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+G857,Tea with sugar,D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+G858,Tea without sugar,D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+G738,Coffee difference,D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz
+G855,Tea difference,D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz
+G739,Coffee max,D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G739.sumstats.gz
+G856,Tea max,D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G856.sumstats.gz
+G706,Bitter foods,D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+G791,Acquired taste,D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz

@@ -1,0 +1,43 @@
+<<< Preparation of analysis >>> 
+> Checking parameters 
+The p-value threshold used for selecting MR instruments is: 5e-08 
+The distance used for pruning MR instruments is:  10000 Kb 
+The LD threshold used for pruning MR instruments is: 0.001 
+Will use local Plink binary: D:\software\windows\plink\plink.exe 
+Local Plink bfile path: D:\data\ldref\opengwas\1kg.v3\EUR 
+> Processing exposure (exposure) summary statistics... 
+# Preparation of the data... 
+The file used as input is: "ses__cog.tsv.gz".  
+   SNPID column, ok - ALT column, ok - REF column, ok - Z column, ok - N column, ok 
+> Processing outcome (outcome) summary statistics... 
+# Preparation of the data... 
+The file used as input is: "flt__G855.tsv.gz".  
+   SNPID column, ok - ALT column, ok - REF column, ok - Z column, ok - N column, ok 
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><> 
+<<< Performing cross-trait LDSC >>>  
+> Munging exposure data... 
+  Please check the log file exposure_munge.log to ensure that all columns were interpreted correctly and no warnings were issued for any of the summary statistics files
+> Munging outcome data... 
+  Please check the log file outcome_munge.log to ensure that all columns were interpreted correctly and no warnings were issued for any of the summary statistics files
+> Running cross-trait LDSC... 
+  Please check the log file exposure.sumstats.gz_outcome.sumstats.gz_ldsc.log for detailed results of the cross-trait LDSC analysis
+> Cleaning temporary files... 
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><> 
+<<< Running IVW-MR >>>  
+> Identifying IVs... 
+    10,917 IVs with p < 5e-08 
+   Pruning : distance :  10000 Kb  - LD threshold :  0.001 
+Using ieugwasr::ld_clump with local PLINKClumping 2bSGHG, 10917 variants, using: D:\data\ldref\opengwas\1kg.v3\EUR
+Removing 10778 of 10917 variants due to LD with other variants or absence from LD reference panel
+    139 IVs left after pruning 
+> Performing MR 
+    IVW-MR observed effect: -0.0199 ( 0.0219 )
+<><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><><> 
+<<< Estimating corrected effect >>>  
+> Estimating genetic architecture parameters... 
+> Estimating corrected effect... 
+    corrected effect: -0.0205 ( 0.0279 )
+    covariance between observed and corrected effect: 0.000605 
+            9000 simulations were used to estimate the variance and the covariance.
+> Testing difference between observed and corrected effect... 
+Runtime of the analysis:  12  minute(s) and  37  second(s).  

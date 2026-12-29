@@ -1,0 +1,8 @@
+group,trait,rows,study_total_N,missing_N_before,filled_N,existing_positive_N,invalid_N,missing_N_after,N_source
+flt,G738,10763127,,0,0,10763127,0,0,input N
+flt,G740,10762824,,0,0,10762824,0,0,input N
+flt,G741,10763429,,0,0,10763429,0,0,input N
+flt,G855,10781134,,0,0,10781134,0,0,input N
+flt,G857,10763036,,0,0,10763036,0,0,input N
+flt,G858,10763444,,0,0,10763444,0,0,input N
+ses,noncog,7301490,510795,7301490,7301490,0,0,0,per-SNP where available; study total N approximation for missing

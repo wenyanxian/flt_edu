@@ -1,0 +1,1908 @@
+Multivariate ld-score regression of 18 traits (D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz) began at: 2026-12-27 22:24:14.622334
+Reading in LD scores
+Read in summary statistics [1/18] from: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz
+Out of 1191539 SNPs, 1168879 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 765.283; 1168879 remain
+Read in summary statistics [2/18] from: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz
+Out of 1198648 SNPs, 1175884 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 157.453; 1175884 remain
+Read in summary statistics [3/18] from: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz
+Out of 1198204 SNPs, 1175442 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 157.305; 1175442 remain
+Read in summary statistics [4/18] from: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz
+Out of 1198624 SNPs, 1175861 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 158.219; 1175861 remain
+Read in summary statistics [5/18] from: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+Out of 1198671 SNPs, 1175907 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 158.24; 1175907 remain
+Read in summary statistics [6/18] from: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+Out of 1198619 SNPs, 1175857 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 158.151; 1175857 remain
+Read in summary statistics [7/18] from: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+Out of 1198680 SNPs, 1175916 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 158.072; 1175916 remain
+Read in summary statistics [8/18] from: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+Out of 1198225 SNPs, 1175463 remain after merging with LD-score files
+Removing 1 SNPs with Chi^2 > 159.527; 1175462 remain
+Read in summary statistics [9/18] from: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+Out of 1198652 SNPs, 1175889 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 157.485; 1175889 remain
+Read in summary statistics [10/18] from: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+Out of 1146256 SNPs, 1139727 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 156.6389235; 1139727 remain
+Read in summary statistics [11/18] from: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+Out of 1190747 SNPs, 1175539 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 509.263; 1175539 remain
+Read in summary statistics [12/18] from: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Out of 1190981 SNPs, 1175629 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 538.822; 1175629 remain
+Read in summary statistics [13/18] from: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Out of 1191602 SNPs, 1175770 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 560.968; 1175770 remain
+Read in summary statistics [14/18] from: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Out of 1190862 SNPs, 1175552 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 508.331; 1175552 remain
+Read in summary statistics [15/18] from: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Out of 1191410 SNPs, 1175778 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 1029.379; 1175778 remain
+Read in summary statistics [16/18] from: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Out of 1201378 SNPs, 1171693 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 257.828; 1171693 remain
+Read in summary statistics [17/18] from: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Out of 1139579 SNPs, 1134018 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 257.7; 1134018 remain
+Read in summary statistics [18/18] from: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Out of 1139579 SNPs, 1134018 remain after merging with LD-score files
+Removing 0 SNPs with Chi^2 > 510.795; 1134018 remain
+          
+Estimating heritability [1/171] for: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz
+Mean Chi^2 across remaining SNPs: 3.0144
+Lambda GC: 2.2637
+Intercept: 0.969 (0.0178)
+Ratio: -0.0154 (0.0088)
+Total Observed Scale h2: 0.1369 (0.0039)
+h2 Z: 35.5
+     
+Calculating genetic covariance [2/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz
+1165272 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz
+Mean Z*Z: -0.286
+Cross trait Intercept: -0.0585 (0.0074)
+Total Observed Scale Genetic Covariance (g_cov): -0.0324 (0.0026)
+g_cov Z: -12.5
+g_cov P-value: 9.1401e-36
+     
+Calculating genetic covariance [3/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz
+1165290 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz
+Mean Z*Z: -0.2366
+Cross trait Intercept: -0.0476 (0.0076)
+Total Observed Scale Genetic Covariance (g_cov): -0.027 (0.0024)
+g_cov Z: -11.2
+g_cov P-value: 6.225e-29
+     
+Calculating genetic covariance [4/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz
+1165250 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz
+Mean Z*Z: -0.1908
+Cross trait Intercept: -0.0424 (0.0074)
+Total Observed Scale Genetic Covariance (g_cov): -0.0209 (0.0025)
+g_cov Z: -8.4
+g_cov P-value: 4.6193e-17
+     
+Calculating genetic covariance [5/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+1165296 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+Mean Z*Z: 0.2946
+Cross trait Intercept: 0.0584 (0.0072)
+Total Observed Scale Genetic Covariance (g_cov): 0.0339 (0.0025)
+g_cov Z: 13.7
+g_cov P-value: 1.1428e-42
+     
+Calculating genetic covariance [6/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+1165245 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+Mean Z*Z: -0.1791
+Cross trait Intercept: -0.0357 (0.0078)
+Total Observed Scale Genetic Covariance (g_cov): -0.0197 (0.0026)
+g_cov Z: -7.49
+g_cov P-value: 6.7524e-14
+     
+Calculating genetic covariance [7/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+1165304 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+Mean Z*Z: 0.2152
+Cross trait Intercept: 0.0458 (0.0076)
+Total Observed Scale Genetic Covariance (g_cov): 0.0248 (0.0023)
+g_cov Z: 10.7
+g_cov P-value: 1.3269e-26
+     
+Calculating genetic covariance [8/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+1165308 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+Mean Z*Z: -0.0921
+Cross trait Intercept: -0.0366 (0.0077)
+Total Observed Scale Genetic Covariance (g_cov): -0.0079 (0.0028)
+g_cov Z: -2.85
+g_cov P-value: 0.0044271
+     
+Calculating genetic covariance [9/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+1165277 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+Mean Z*Z: 0.3229
+Cross trait Intercept: 0.0672 (0.0074)
+Total Observed Scale Genetic Covariance (g_cov): 0.037 (0.0027)
+g_cov Z: 13.5
+g_cov P-value: 1.4456e-41
+     
+Calculating genetic covariance [10/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+1130435 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+Mean Z*Z: 0.3514
+Cross trait Intercept: 0.0797 (0.0081)
+Total Observed Scale Genetic Covariance (g_cov): 0.0406 (0.0031)
+g_cov Z: 13.3
+g_cov P-value: 3.1446e-40
+     
+Calculating genetic covariance [11/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+1162847 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+Mean Z*Z: 0.5913
+Cross trait Intercept: 0.0266 (0.0083)
+Total Observed Scale Genetic Covariance (g_cov): 0.0529 (0.0023)
+g_cov Z: 22.7
+g_cov P-value: 1.6802e-114
+     
+Calculating genetic covariance [12/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+1162937 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Mean Z*Z: -0.0815
+Cross trait Intercept: -0.0025 (0.0075)
+Total Observed Scale Genetic Covariance (g_cov): -0.0062 (0.0015)
+g_cov Z: -4.12
+g_cov P-value: 3.8582e-05
+     
+Calculating genetic covariance [13/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+1163063 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Mean Z*Z: -0.0152
+Cross trait Intercept: 0.0097 (0.0075)
+Total Observed Scale Genetic Covariance (g_cov): -0.0018 (0.0018)
+g_cov Z: -1.02
+g_cov P-value: 0.3075
+     
+Calculating genetic covariance [14/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+1162859 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Z*Z: 0.1395
+Cross trait Intercept: 0.0022 (0.007)
+Total Observed Scale Genetic Covariance (g_cov): 0.0117 (0.0016)
+g_cov Z: 7.13
+g_cov P-value: 1.0179e-12
+     
+Calculating genetic covariance [15/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1163082 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: -0.4721
+Cross trait Intercept: -0.0525 (0.0093)
+Total Observed Scale Genetic Covariance (g_cov): -0.0261 (0.0018)
+g_cov Z: -14.4
+g_cov P-value: 2.9091e-47
+     
+Calculating genetic covariance [16/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1161446 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: 1.2191
+Cross trait Intercept: 0.2001 (0.0121)
+Total Observed Scale Genetic Covariance (g_cov): 0.1158 (0.0042)
+g_cov Z: 27.8
+g_cov P-value: 6.7122e-170
+     
+Calculating genetic covariance [17/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1124857 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: 1.2188
+Cross trait Intercept: 0.2015 (0.0115)
+Total Observed Scale Genetic Covariance (g_cov): 0.1155 (0.0039)
+g_cov Z: 29.8
+g_cov P-value: 6.7583e-195
+     
+Calculating genetic covariance [18/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1124857 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: 1.3213
+Cross trait Intercept: 0.554 (0.0105)
+Total Observed Scale Genetic Covariance (g_cov): 0.0637 (0.0023)
+g_cov Z: 28
+g_cov P-value: 9.5788e-173
+          
+Estimating heritability [19/171] for: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.2091
+Lambda GC: 1.184
+Intercept: 1.0021 (0.0068)
+Ratio: 0.01 (0.0326)
+Total Observed Scale h2: 0.0672 (0.004)
+h2 Z: 16.7
+     
+Calculating genetic covariance [20/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz
+1175398 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz
+Mean Z*Z: 0.6642
+Cross trait Intercept: 0.5164 (0.0059)
+Total Observed Scale Genetic Covariance (g_cov): 0.0482 (0.0036)
+g_cov Z: 13.5
+g_cov P-value: 1.0873e-41
+     
+Calculating genetic covariance [21/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz
+1175817 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz
+Mean Z*Z: 1.0141
+Cross trait Intercept: 0.8423 (0.0062)
+Total Observed Scale Genetic Covariance (g_cov): 0.0559 (0.0036)
+g_cov Z: 15.6
+g_cov P-value: 1.2548e-54
+     
+Calculating genetic covariance [22/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+1175863 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+Mean Z*Z: -1.0447
+Cross trait Intercept: -0.8639 (0.0065)
+Total Observed Scale Genetic Covariance (g_cov): -0.0583 (0.0038)
+g_cov Z: -15.4
+g_cov P-value: 8.3811e-54
+     
+Calculating genetic covariance [23/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+1175813 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+Mean Z*Z: 0.7162
+Cross trait Intercept: 0.5505 (0.006)
+Total Observed Scale Genetic Covariance (g_cov): 0.0534 (0.0035)
+g_cov Z: 15
+g_cov P-value: 3.5496e-51
+     
+Calculating genetic covariance [24/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+1175872 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+Mean Z*Z: -0.431
+Cross trait Intercept: -0.3403 (0.0054)
+Total Observed Scale Genetic Covariance (g_cov): -0.03 (0.0032)
+g_cov Z: -9.47
+g_cov P-value: 2.7643e-21
+     
+Calculating genetic covariance [25/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+1175418 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+Mean Z*Z: 0.25
+Cross trait Intercept: 0.1744 (0.0058)
+Total Observed Scale Genetic Covariance (g_cov): 0.0228 (0.0036)
+g_cov Z: 6.35
+g_cov P-value: 2.1324e-10
+     
+Calculating genetic covariance [26/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+1175845 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+Mean Z*Z: -0.283
+Cross trait Intercept: -0.1874 (0.0049)
+Total Observed Scale Genetic Covariance (g_cov): -0.032 (0.0033)
+g_cov Z: -9.65
+g_cov P-value: 5.0087e-22
+     
+Calculating genetic covariance [27/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+1139683 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+Mean Z*Z: -0.3916
+Cross trait Intercept: -0.2657 (0.0059)
+Total Observed Scale Genetic Covariance (g_cov): -0.0411 (0.0042)
+g_cov Z: -9.79
+g_cov P-value: 1.2187e-22
+     
+Calculating genetic covariance [28/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+1169288 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+Mean Z*Z: -0.0363
+Cross trait Intercept: -8e-04 (0.0049)
+Total Observed Scale Genetic Covariance (g_cov): -0.0073 (0.0021)
+g_cov Z: -3.52
+g_cov P-value: 0.0004274
+     
+Calculating genetic covariance [29/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+1169376 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Mean Z*Z: -0.0058
+Cross trait Intercept: -0.0017 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): -9e-04 (0.0021)
+g_cov Z: -0.417
+g_cov P-value: 0.67643
+     
+Calculating genetic covariance [30/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+1169502 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Mean Z*Z: -0.0138
+Cross trait Intercept: -0.0022 (0.0049)
+Total Observed Scale Genetic Covariance (g_cov): -0.0019 (0.002)
+g_cov Z: -0.946
+g_cov P-value: 0.34422
+     
+Calculating genetic covariance [31/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+1169301 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Z*Z: -0.0465
+Cross trait Intercept: -0.0045 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): -0.0082 (0.0023)
+g_cov Z: -3.62
+g_cov P-value: 0.0002977
+     
+Calculating genetic covariance [32/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1169508 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: 0.131
+Cross trait Intercept: 0.0133 (0.0082)
+Total Observed Scale Genetic Covariance (g_cov): 0.0145 (0.0029)
+g_cov Z: 5.05
+g_cov P-value: 4.431e-07
+     
+Calculating genetic covariance [33/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1167604 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: -0.1217
+Cross trait Intercept: -0.0371 (0.0062)
+Total Observed Scale Genetic Covariance (g_cov): -0.0205 (0.0035)
+g_cov Z: -5.9
+g_cov P-value: 3.5537e-09
+     
+Calculating genetic covariance [34/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1131682 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: -0.121
+Cross trait Intercept: -0.0363 (0.0064)
+Total Observed Scale Genetic Covariance (g_cov): -0.0205 (0.0033)
+g_cov Z: -6.16
+g_cov P-value: 7.1631e-10
+     
+Calculating genetic covariance [35/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1131682 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: -0.124
+Cross trait Intercept: -0.0147 (0.0054)
+Total Observed Scale Genetic Covariance (g_cov): -0.0196 (0.0019)
+g_cov Z: -10.2
+g_cov P-value: 3.1934e-24
+          
+Estimating heritability [36/171] for: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.146
+Lambda GC: 1.1268
+Intercept: 1.005 (0.0073)
+Ratio: 0.0345 (0.0502)
+Total Observed Scale h2: 0.0453 (0.004)
+h2 Z: 11.4
+     
+Calculating genetic covariance [37/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz
+1175375 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz
+Mean Z*Z: 0.6143
+Cross trait Intercept: 0.4851 (0.0056)
+Total Observed Scale Genetic Covariance (g_cov): 0.0419 (0.0033)
+g_cov Z: 12.7
+g_cov P-value: 5.4399e-37
+     
+Calculating genetic covariance [38/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+1175421 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+Mean Z*Z: -0.5228
+Cross trait Intercept: -0.3996 (0.0055)
+Total Observed Scale Genetic Covariance (g_cov): -0.0401 (0.0032)
+g_cov Z: -12.4
+g_cov P-value: 3.6768e-35
+     
+Calculating genetic covariance [39/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+1175371 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+Mean Z*Z: 0.9427
+Cross trait Intercept: 0.8159 (0.0069)
+Total Observed Scale Genetic Covariance (g_cov): 0.0407 (0.0037)
+g_cov Z: 11
+g_cov P-value: 4.7431e-28
+     
+Calculating genetic covariance [40/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+1175430 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+Mean Z*Z: -0.9874
+Cross trait Intercept: -0.8747 (0.0065)
+Total Observed Scale Genetic Covariance (g_cov): -0.0361 (0.0035)
+g_cov Z: -10.3
+g_cov P-value: 7.8068e-25
+     
+Calculating genetic covariance [41/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+1175436 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+Mean Z*Z: 0.1867
+Cross trait Intercept: 0.1321 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): 0.0177 (0.0031)
+g_cov Z: 5.76
+g_cov P-value: 8.2221e-09
+     
+Calculating genetic covariance [42/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+1175403 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+Mean Z*Z: -0.1941
+Cross trait Intercept: -0.1282 (0.005)
+Total Observed Scale Genetic Covariance (g_cov): -0.021 (0.003)
+g_cov Z: -6.89
+g_cov P-value: 5.4646e-12
+     
+Calculating genetic covariance [43/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+1139255 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+Mean Z*Z: -0.2753
+Cross trait Intercept: -0.1819 (0.0056)
+Total Observed Scale Genetic Covariance (g_cov): -0.0302 (0.0039)
+g_cov Z: -7.77
+g_cov P-value: 7.7338e-15
+     
+Calculating genetic covariance [44/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+1169306 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+Mean Z*Z: -0.0328
+Cross trait Intercept: 9e-04 (0.0049)
+Total Observed Scale Genetic Covariance (g_cov): -0.0072 (0.002)
+g_cov Z: -3.6
+g_cov P-value: 0.00031638
+     
+Calculating genetic covariance [45/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+1169394 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Mean Z*Z: -0.0136
+Cross trait Intercept: 3e-04 (0.0051)
+Total Observed Scale Genetic Covariance (g_cov): -0.0029 (0.0019)
+g_cov Z: -1.58
+g_cov P-value: 0.11332
+     
+Calculating genetic covariance [46/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+1169520 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Mean Z*Z: -0.0042
+Cross trait Intercept: -0.0055 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): 0 (0.0019)
+g_cov Z: 0.0138
+g_cov P-value: 0.98895
+     
+Calculating genetic covariance [47/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+1169319 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Z*Z: -0.0346
+Cross trait Intercept: -0.0077 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): -0.0063 (0.002)
+g_cov Z: -3.19
+g_cov P-value: 0.0014406
+     
+Calculating genetic covariance [48/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1169526 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: 0.074
+Cross trait Intercept: 0.0158 (0.007)
+Total Observed Scale Genetic Covariance (g_cov): 0.0086 (0.0021)
+g_cov Z: 4.12
+g_cov P-value: 3.7654e-05
+     
+Calculating genetic covariance [49/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1167622 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: -0.0764
+Cross trait Intercept: -0.0142 (0.0065)
+Total Observed Scale Genetic Covariance (g_cov): -0.0142 (0.0033)
+g_cov Z: -4.28
+g_cov P-value: 1.9008e-05
+     
+Calculating genetic covariance [50/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1131696 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: -0.0758
+Cross trait Intercept: -0.0137 (0.0066)
+Total Observed Scale Genetic Covariance (g_cov): -0.0141 (0.0032)
+g_cov Z: -4.39
+g_cov P-value: 1.1422e-05
+     
+Calculating genetic covariance [51/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1131696 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: -0.1215
+Cross trait Intercept: -0.0282 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): -0.0171 (0.0018)
+g_cov Z: -9.67
+g_cov P-value: 4.1528e-22
+          
+Estimating heritability [52/171] for: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.1709
+Lambda GC: 1.1422
+Intercept: 1.002 (0.0067)
+Ratio: 0.0115 (0.0389)
+Total Observed Scale h2: 0.0549 (0.0038)
+h2 Z: 14.6
+     
+Calculating genetic covariance [53/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+1175840 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+Mean Z*Z: -0.5794
+Cross trait Intercept: -0.4541 (0.0051)
+Total Observed Scale Genetic Covariance (g_cov): -0.0405 (0.003)
+g_cov Z: -13.4
+g_cov P-value: 3.8669e-41
+     
+Calculating genetic covariance [54/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+1175790 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+Mean Z*Z: 0.7114
+Cross trait Intercept: 0.5586 (0.0058)
+Total Observed Scale Genetic Covariance (g_cov): 0.0494 (0.0034)
+g_cov Z: 14.4
+g_cov P-value: 3.2774e-47
+     
+Calculating genetic covariance [55/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+1175849 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+Mean Z*Z: -0.3583
+Cross trait Intercept: -0.285 (0.0051)
+Total Observed Scale Genetic Covariance (g_cov): -0.0238 (0.0029)
+g_cov Z: -8.18
+g_cov P-value: 2.7646e-16
+     
+Calculating genetic covariance [56/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+1175395 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+Mean Z*Z: 0.2815
+Cross trait Intercept: 0.2051 (0.0058)
+Total Observed Scale Genetic Covariance (g_cov): 0.0236 (0.0031)
+g_cov Z: 7.55
+g_cov P-value: 4.313e-14
+     
+Calculating genetic covariance [57/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+1175822 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+Mean Z*Z: -0.1753
+Cross trait Intercept: -0.1125 (0.0048)
+Total Observed Scale Genetic Covariance (g_cov): -0.021 (0.0032)
+g_cov Z: -6.61
+g_cov P-value: 3.9313e-11
+     
+Calculating genetic covariance [58/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+1139663 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+Mean Z*Z: -0.1191
+Cross trait Intercept: -0.0633 (0.0053)
+Total Observed Scale Genetic Covariance (g_cov): -0.0182 (0.0037)
+g_cov Z: -4.95
+g_cov P-value: 7.2426e-07
+     
+Calculating genetic covariance [59/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+1169265 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+Mean Z*Z: -0.0109
+Cross trait Intercept: -0.003 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): -0.0015 (0.0021)
+g_cov Z: -0.734
+g_cov P-value: 0.46322
+     
+Calculating genetic covariance [60/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+1169353 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Mean Z*Z: -0.0258
+Cross trait Intercept: -0.0034 (0.005)
+Total Observed Scale Genetic Covariance (g_cov): -0.0043 (0.0019)
+g_cov Z: -2.22
+g_cov P-value: 0.026532
+     
+Calculating genetic covariance [61/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+1169479 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Mean Z*Z: -0.0093
+Cross trait Intercept: -0.007 (0.005)
+Total Observed Scale Genetic Covariance (g_cov): -6e-04 (0.0019)
+g_cov Z: -0.307
+g_cov P-value: 0.7585
+     
+Calculating genetic covariance [62/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+1169278 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Z*Z: -0.0259
+Cross trait Intercept: -0.0091 (0.0048)
+Total Observed Scale Genetic Covariance (g_cov): -0.0035 (0.0019)
+g_cov Z: -1.78
+g_cov P-value: 0.075007
+     
+Calculating genetic covariance [63/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1169485 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: 0.0986
+Cross trait Intercept: 0.0211 (0.0072)
+Total Observed Scale Genetic Covariance (g_cov): 0.0101 (0.0024)
+g_cov Z: 4.18
+g_cov P-value: 2.8789e-05
+     
+Calculating genetic covariance [64/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1167581 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: -0.0788
+Cross trait Intercept: -0.0263 (0.0063)
+Total Observed Scale Genetic Covariance (g_cov): -0.0129 (0.0034)
+g_cov Z: -3.85
+g_cov P-value: 0.00011814
+     
+Calculating genetic covariance [65/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1131656 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: -0.0783
+Cross trait Intercept: -0.0251 (0.006)
+Total Observed Scale Genetic Covariance (g_cov): -0.0131 (0.0031)
+g_cov Z: -4.2
+g_cov P-value: 2.7142e-05
+     
+Calculating genetic covariance [66/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1131656 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: -0.0842
+Cross trait Intercept: -0.0134 (0.0054)
+Total Observed Scale Genetic Covariance (g_cov): -0.0122 (0.0019)
+g_cov Z: -6.41
+g_cov P-value: 1.4766e-10
+          
+Estimating heritability [67/171] for: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.1875
+Lambda GC: 1.1734
+Intercept: 1.0064 (0.007)
+Ratio: 0.0341 (0.0373)
+Total Observed Scale h2: 0.058 (0.004)
+h2 Z: 14.3
+     
+Calculating genetic covariance [68/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+1175836 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+Mean Z*Z: -0.5183
+Cross trait Intercept: -0.3879 (0.0057)
+Total Observed Scale Genetic Covariance (g_cov): -0.0416 (0.0032)
+g_cov Z: -13
+g_cov P-value: 1.0335e-38
+     
+Calculating genetic covariance [69/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+1175895 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+Mean Z*Z: 0.3775
+Cross trait Intercept: 0.2959 (0.0051)
+Total Observed Scale Genetic Covariance (g_cov): 0.0273 (0.003)
+g_cov Z: 9.14
+g_cov P-value: 6.1782e-20
+     
+Calculating genetic covariance [70/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+1175441 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+Mean Z*Z: -0.1512
+Cross trait Intercept: -0.0961 (0.0056)
+Total Observed Scale Genetic Covariance (g_cov): -0.0161 (0.0036)
+g_cov Z: -4.47
+g_cov P-value: 7.8674e-06
+     
+Calculating genetic covariance [71/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+1175868 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+Mean Z*Z: 0.3057
+Cross trait Intercept: 0.2057 (0.005)
+Total Observed Scale Genetic Covariance (g_cov): 0.0333 (0.0032)
+g_cov Z: 10.3
+g_cov P-value: 5.3715e-25
+     
+Calculating genetic covariance [72/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+1139726 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+Mean Z*Z: 0.5372
+Cross trait Intercept: 0.3821 (0.0062)
+Total Observed Scale Genetic Covariance (g_cov): 0.0506 (0.0043)
+g_cov Z: 11.6
+g_cov P-value: 2.498e-31
+     
+Calculating genetic covariance [73/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+1169311 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+Mean Z*Z: 0.0505
+Cross trait Intercept: -0.0013 (0.005)
+Total Observed Scale Genetic Covariance (g_cov): 0.0107 (0.002)
+g_cov Z: 5.28
+g_cov P-value: 1.3093e-07
+     
+Calculating genetic covariance [74/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+1169399 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Mean Z*Z: -0.0153
+Cross trait Intercept: -4e-04 (0.0053)
+Total Observed Scale Genetic Covariance (g_cov): -0.0027 (0.0022)
+g_cov Z: -1.2
+g_cov P-value: 0.2295
+     
+Calculating genetic covariance [75/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+1169525 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Mean Z*Z: 0.0149
+Cross trait Intercept: -0.0033 (0.0047)
+Total Observed Scale Genetic Covariance (g_cov): 0.0028 (0.002)
+g_cov Z: 1.4
+g_cov P-value: 0.16262
+     
+Calculating genetic covariance [76/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+1169324 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Z*Z: 0.0518
+Cross trait Intercept: 0 (0.0054)
+Total Observed Scale Genetic Covariance (g_cov): 0.0098 (0.0023)
+g_cov Z: 4.23
+g_cov P-value: 2.2969e-05
+     
+Calculating genetic covariance [77/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1169531 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: -0.123
+Cross trait Intercept: -0.0026 (0.0086)
+Total Observed Scale Genetic Covariance (g_cov): -0.0143 (0.003)
+g_cov Z: -4.77
+g_cov P-value: 1.845e-06
+     
+Calculating genetic covariance [78/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1167627 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: 0.1269
+Cross trait Intercept: 0.0376 (0.0061)
+Total Observed Scale Genetic Covariance (g_cov): 0.0215 (0.0035)
+g_cov Z: 6.1
+g_cov P-value: 1.0469e-09
+     
+Calculating genetic covariance [79/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1131701 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: 0.1263
+Cross trait Intercept: 0.0374 (0.0067)
+Total Observed Scale Genetic Covariance (g_cov): 0.0213 (0.0035)
+g_cov Z: 6.11
+g_cov P-value: 9.9024e-10
+     
+Calculating genetic covariance [80/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1131701 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: 0.127
+Cross trait Intercept: 0.0124 (0.0054)
+Total Observed Scale Genetic Covariance (g_cov): 0.0209 (0.0019)
+g_cov Z: 11.2
+g_cov P-value: 4.9011e-29
+          
+Estimating heritability [81/171] for: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.1536
+Lambda GC: 1.1319
+Intercept: 1.0009 (0.0075)
+Ratio: 0.0057 (0.0485)
+Total Observed Scale h2: 0.0489 (0.004)
+h2 Z: 12.1
+     
+Calculating genetic covariance [82/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+1175845 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+Mean Z*Z: -0.498
+Cross trait Intercept: -0.4291 (0.0055)
+Total Observed Scale Genetic Covariance (g_cov): -0.0222 (0.0029)
+g_cov Z: -7.56
+g_cov P-value: 4.1729e-14
+     
+Calculating genetic covariance [83/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+1175391 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+Mean Z*Z: 0.2298
+Cross trait Intercept: 0.1728 (0.0054)
+Total Observed Scale Genetic Covariance (g_cov): 0.0177 (0.003)
+g_cov Z: 5.83
+g_cov P-value: 5.5655e-09
+     
+Calculating genetic covariance [84/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+1175818 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+Mean Z*Z: -0.163
+Cross trait Intercept: -0.1054 (0.0051)
+Total Observed Scale Genetic Covariance (g_cov): -0.0183 (0.0033)
+g_cov Z: -5.51
+g_cov P-value: 3.6228e-08
+     
+Calculating genetic covariance [85/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+1139657 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+Mean Z*Z: -0.1647
+Cross trait Intercept: -0.104 (0.0056)
+Total Observed Scale Genetic Covariance (g_cov): -0.0193 (0.0038)
+g_cov Z: -5.03
+g_cov P-value: 4.7983e-07
+     
+Calculating genetic covariance [86/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+1169261 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+Mean Z*Z: -0.0125
+Cross trait Intercept: -0.0022 (0.0049)
+Total Observed Scale Genetic Covariance (g_cov): -0.002 (0.002)
+g_cov Z: -1.02
+g_cov P-value: 0.30829
+     
+Calculating genetic covariance [87/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+1169349 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Mean Z*Z: -0.0103
+Cross trait Intercept: -0.003 (0.005)
+Total Observed Scale Genetic Covariance (g_cov): -0.0018 (0.0019)
+g_cov Z: -0.976
+g_cov P-value: 0.32893
+     
+Calculating genetic covariance [88/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+1169475 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Mean Z*Z: -4e-04
+Cross trait Intercept: -0.0051 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): 5e-04 (0.002)
+g_cov Z: 0.264
+g_cov P-value: 0.79144
+     
+Calculating genetic covariance [89/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+1169274 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Z*Z: -0.0173
+Cross trait Intercept: -0.0082 (0.0048)
+Total Observed Scale Genetic Covariance (g_cov): -0.0022 (0.0018)
+g_cov Z: -1.2
+g_cov P-value: 0.23081
+     
+Calculating genetic covariance [90/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1169481 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: 0.0862
+Cross trait Intercept: 0.0216 (0.0068)
+Total Observed Scale Genetic Covariance (g_cov): 0.0089 (0.002)
+g_cov Z: 4.47
+g_cov P-value: 7.7375e-06
+     
+Calculating genetic covariance [91/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1167577 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: -0.0759
+Cross trait Intercept: -0.0107 (0.0067)
+Total Observed Scale Genetic Covariance (g_cov): -0.0146 (0.0035)
+g_cov Z: -4.19
+g_cov P-value: 2.7769e-05
+     
+Calculating genetic covariance [92/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1131651 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: -0.075
+Cross trait Intercept: -0.0094 (0.0067)
+Total Observed Scale Genetic Covariance (g_cov): -0.0148 (0.0033)
+g_cov Z: -4.41
+g_cov P-value: 1.0175e-05
+     
+Calculating genetic covariance [93/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1131651 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: -0.078
+Cross trait Intercept: -0.024 (0.0054)
+Total Observed Scale Genetic Covariance (g_cov): -0.0097 (0.0018)
+g_cov Z: -5.27
+g_cov P-value: 1.3713e-07
+          
+Estimating heritability [94/171] for: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.1212
+Lambda GC: 1.1016
+Intercept: 1.0036 (0.0067)
+Ratio: 0.0297 (0.0553)
+Total Observed Scale h2: 0.0376 (0.0035)
+h2 Z: 10.7
+     
+Calculating genetic covariance [95/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+1175450 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+Mean Z*Z: -0.0969
+Cross trait Intercept: -0.0605 (0.0054)
+Total Observed Scale Genetic Covariance (g_cov): -0.0124 (0.0031)
+g_cov Z: -4
+g_cov P-value: 6.2587e-05
+     
+Calculating genetic covariance [96/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+1175877 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+Mean Z*Z: 0.1655
+Cross trait Intercept: 0.1108 (0.005)
+Total Observed Scale Genetic Covariance (g_cov): 0.0174 (0.0028)
+g_cov Z: 6.3
+g_cov P-value: 2.9792e-10
+     
+Calculating genetic covariance [97/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+1139714 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+Mean Z*Z: 0.2894
+Cross trait Intercept: 0.1959 (0.0057)
+Total Observed Scale Genetic Covariance (g_cov): 0.0304 (0.0035)
+g_cov Z: 8.64
+g_cov P-value: 5.8342e-18
+     
+Calculating genetic covariance [98/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+1169320 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+Mean Z*Z: 0.0399
+Cross trait Intercept: -0.0027 (0.0049)
+Total Observed Scale Genetic Covariance (g_cov): 0.0092 (0.002)
+g_cov Z: 4.61
+g_cov P-value: 4.0074e-06
+     
+Calculating genetic covariance [99/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+1169408 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Mean Z*Z: 0.0128
+Cross trait Intercept: -0.0031 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): 0.0031 (0.0018)
+g_cov Z: 1.72
+g_cov P-value: 0.08486
+     
+Calculating genetic covariance [100/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+1169534 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Mean Z*Z: 0.0047
+Cross trait Intercept: 0.0043 (0.0053)
+Total Observed Scale Genetic Covariance (g_cov): 1e-04 (0.002)
+g_cov Z: 0.0599
+g_cov P-value: 0.95224
+     
+Calculating genetic covariance [101/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+1169333 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Z*Z: 0.0383
+Cross trait Intercept: 0.006 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): 0.0075 (0.002)
+g_cov Z: 3.69
+g_cov P-value: 0.00022558
+     
+Calculating genetic covariance [102/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1169540 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: -0.0383
+Cross trait Intercept: -0.0083 (0.0074)
+Total Observed Scale Genetic Covariance (g_cov): -0.0051 (0.0023)
+g_cov Z: -2.17
+g_cov P-value: 0.029743
+     
+Calculating genetic covariance [103/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1167636 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: 0.0536
+Cross trait Intercept: 0.0137 (0.0062)
+Total Observed Scale Genetic Covariance (g_cov): 0.0092 (0.0031)
+g_cov Z: 2.93
+g_cov P-value: 0.0034393
+     
+Calculating genetic covariance [104/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1131711 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: 0.0534
+Cross trait Intercept: 0.0139 (0.0064)
+Total Observed Scale Genetic Covariance (g_cov): 0.009 (0.0031)
+g_cov Z: 2.95
+g_cov P-value: 0.0031855
+     
+Calculating genetic covariance [105/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1131711 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: 0.123
+Cross trait Intercept: 0.0245 (0.0052)
+Total Observed Scale Genetic Covariance (g_cov): 0.0182 (0.0018)
+g_cov Z: 9.94
+g_cov P-value: 2.8549e-23
+          
+Estimating heritability [106/171] for: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.3027
+Lambda GC: 1.2461
+Intercept: 0.9917 (0.009)
+Ratio: -0.0276 (0.0297)
+Total Observed Scale h2: 0.0971 (0.0057)
+h2 Z: 17
+     
+Calculating genetic covariance [107/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+1175423 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+Mean Z*Z: -0.2055
+Cross trait Intercept: -0.1062 (0.0062)
+Total Observed Scale Genetic Covariance (g_cov): -0.0329 (0.0043)
+g_cov Z: -7.71
+g_cov P-value: 1.2389e-14
+     
+Calculating genetic covariance [108/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+1139275 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+Mean Z*Z: -0.1025
+Cross trait Intercept: -0.0086 (0.0063)
+Total Observed Scale Genetic Covariance (g_cov): -0.0302 (0.0044)
+g_cov Z: -6.88
+g_cov P-value: 6.1361e-12
+     
+Calculating genetic covariance [109/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+1169324 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+Mean Z*Z: -0.068
+Cross trait Intercept: 0.0127 (0.0055)
+Total Observed Scale Genetic Covariance (g_cov): -0.016 (0.0024)
+g_cov Z: -6.69
+g_cov P-value: 2.2269e-11
+     
+Calculating genetic covariance [110/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+1169412 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Mean Z*Z: -0.054
+Cross trait Intercept: -0.014 (0.0058)
+Total Observed Scale Genetic Covariance (g_cov): -0.0072 (0.0023)
+g_cov Z: -3.19
+g_cov P-value: 0.0014113
+     
+Calculating genetic covariance [111/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+1169538 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Mean Z*Z: -0.0374
+Cross trait Intercept: -0.006 (0.0058)
+Total Observed Scale Genetic Covariance (g_cov): -0.0066 (0.0023)
+g_cov Z: -2.89
+g_cov P-value: 0.0038854
+     
+Calculating genetic covariance [112/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+1169337 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Z*Z: -0.0148
+Cross trait Intercept: -0.0021 (0.0066)
+Total Observed Scale Genetic Covariance (g_cov): -7e-04 (0.0029)
+g_cov Z: -0.255
+g_cov P-value: 0.79883
+     
+Calculating genetic covariance [113/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1169544 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: 0.1528
+Cross trait Intercept: 0.026 (0.0098)
+Total Observed Scale Genetic Covariance (g_cov): 0.0153 (0.0036)
+g_cov Z: 4.29
+g_cov P-value: 1.7607e-05
+     
+Calculating genetic covariance [114/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1167640 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: 0.0386
+Cross trait Intercept: -0.0046 (0.0062)
+Total Observed Scale Genetic Covariance (g_cov): 0.0096 (0.0036)
+g_cov Z: 2.67
+g_cov P-value: 0.007662
+     
+Calculating genetic covariance [115/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1131713 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: 0.039
+Cross trait Intercept: -0.005 (0.0061)
+Total Observed Scale Genetic Covariance (g_cov): 0.0098 (0.0036)
+g_cov Z: 2.72
+g_cov P-value: 0.0066148
+     
+Calculating genetic covariance [116/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1131713 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: -0.098
+Cross trait Intercept: -0.0196 (0.0055)
+Total Observed Scale Genetic Covariance (g_cov): -0.0133 (0.0021)
+g_cov Z: -6.33
+g_cov P-value: 2.3894e-10
+          
+Estimating heritability [117/171] for: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.2327
+Lambda GC: 1.1893
+Intercept: 1.0025 (0.0072)
+Ratio: 0.0106 (0.0309)
+Total Observed Scale h2: 0.0736 (0.0051)
+h2 Z: 14.6
+     
+Calculating genetic covariance [118/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+1139687 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+Mean Z*Z: 0.6563
+Cross trait Intercept: 0.4275 (0.0067)
+Total Observed Scale Genetic Covariance (g_cov): 0.0736 (0.0051)
+g_cov Z: 14.3
+g_cov P-value: 1.6889e-46
+     
+Calculating genetic covariance [119/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+1169293 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+Mean Z*Z: 0.1287
+Cross trait Intercept: 0.0076 (0.0055)
+Total Observed Scale Genetic Covariance (g_cov): 0.0249 (0.0024)
+g_cov Z: 10.5
+g_cov P-value: 7.8314e-26
+     
+Calculating genetic covariance [120/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+1169381 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Mean Z*Z: -0.067
+Cross trait Intercept: 0.0074 (0.0058)
+Total Observed Scale Genetic Covariance (g_cov): -0.0142 (0.0023)
+g_cov Z: -6.21
+g_cov P-value: 5.2237e-10
+     
+Calculating genetic covariance [121/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+1169507 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Mean Z*Z: 0.0272
+Cross trait Intercept: 9e-04 (0.0057)
+Total Observed Scale Genetic Covariance (g_cov): 0.0049 (0.0025)
+g_cov Z: 1.96
+g_cov P-value: 0.050038
+     
+Calculating genetic covariance [122/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+1169306 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Z*Z: -0.0053
+Cross trait Intercept: 0.0035 (0.0057)
+Total Observed Scale Genetic Covariance (g_cov): -0.0017 (0.0023)
+g_cov Z: -0.728
+g_cov P-value: 0.46677
+     
+Calculating genetic covariance [123/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1169513 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: -0.1008
+Cross trait Intercept: -0.0351 (0.0082)
+Total Observed Scale Genetic Covariance (g_cov): -0.0092 (0.0027)
+g_cov Z: -3.35
+g_cov P-value: 0.00079672
+     
+Calculating genetic covariance [124/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1167609 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: 0.1693
+Cross trait Intercept: 0.0362 (0.0064)
+Total Observed Scale Genetic Covariance (g_cov): 0.0315 (0.0038)
+g_cov Z: 8.29
+g_cov P-value: 1.1646e-16
+     
+Calculating genetic covariance [125/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1131682 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: 0.1685
+Cross trait Intercept: 0.0362 (0.0064)
+Total Observed Scale Genetic Covariance (g_cov): 0.0313 (0.0037)
+g_cov Z: 8.53
+g_cov P-value: 1.4034e-17
+     
+Calculating genetic covariance [126/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1131682 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: 0.1183
+Cross trait Intercept: 0.0202 (0.0055)
+Total Observed Scale Genetic Covariance (g_cov): 0.0185 (0.0021)
+g_cov Z: 9.01
+g_cov P-value: 2.0038e-19
+          
+Estimating heritability [127/171] for: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.4746
+Lambda GC: 1.362
+Intercept: 0.9953 (0.0093)
+Ratio: -0.0099 (0.0196)
+Total Observed Scale h2: 0.1561 (0.0078)
+h2 Z: 20
+     
+Calculating genetic covariance [128/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+1134158 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+Mean Z*Z: 0.1593
+Cross trait Intercept: 0.0107 (0.0061)
+Total Observed Scale Genetic Covariance (g_cov): 0.0312 (0.003)
+g_cov Z: 10.4
+g_cov P-value: 1.9134e-25
+     
+Calculating genetic covariance [129/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+1134183 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Mean Z*Z: -0.0673
+Cross trait Intercept: 0.0036 (0.0063)
+Total Observed Scale Genetic Covariance (g_cov): -0.0134 (0.0027)
+g_cov Z: -4.9
+g_cov P-value: 9.5396e-07
+     
+Calculating genetic covariance [130/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+1134226 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Mean Z*Z: 0.1107
+Cross trait Intercept: 0.0015 (0.0068)
+Total Observed Scale Genetic Covariance (g_cov): 0.0202 (0.003)
+g_cov Z: 6.73
+g_cov P-value: 1.6655e-11
+     
+Calculating genetic covariance [131/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+1134158 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Z*Z: 0.0608
+Cross trait Intercept: -3e-04 (0.0054)
+Total Observed Scale Genetic Covariance (g_cov): 0.0116 (0.0026)
+g_cov Z: 4.53
+g_cov P-value: 5.7832e-06
+     
+Calculating genetic covariance [132/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1134229 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: -0.1035
+Cross trait Intercept: -0.023 (0.0075)
+Total Observed Scale Genetic Covariance (g_cov): -0.0105 (0.0026)
+g_cov Z: -4.01
+g_cov P-value: 6.1785e-05
+     
+Calculating genetic covariance [133/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1131868 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: 0.1209
+Cross trait Intercept: 0.0316 (0.0066)
+Total Observed Scale Genetic Covariance (g_cov): 0.0206 (0.0044)
+g_cov Z: 4.66
+g_cov P-value: 3.1742e-06
+     
+Calculating genetic covariance [134/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1098247 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: 0.12
+Cross trait Intercept: 0.0311 (0.0065)
+Total Observed Scale Genetic Covariance (g_cov): 0.0205 (0.0041)
+g_cov Z: 5
+g_cov P-value: 5.8256e-07
+     
+Calculating genetic covariance [135/171] for traits: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1098247 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: 0.1766
+Cross trait Intercept: 0.0381 (0.0061)
+Total Observed Scale Genetic Covariance (g_cov): 0.0267 (0.0024)
+g_cov Z: 11
+g_cov P-value: 4.0429e-28
+          
+Estimating heritability [136/171] for: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.5945
+Lambda GC: 1.4628
+Intercept: 1.0214 (0.0089)
+Ratio: 0.0361 (0.015)
+Total Observed Scale h2: 0.0742 (0.0028)
+h2 Z: 26.3
+     
+Calculating genetic covariance [137/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+1175498 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Mean Z*Z: -0.0304
+Cross trait Intercept: 0.0685 (0.0061)
+Total Observed Scale Genetic Covariance (g_cov): -0.0136 (0.0016)
+g_cov Z: -8.45
+g_cov P-value: 2.9521e-17
+     
+Calculating genetic covariance [138/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+1175507 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Mean Z*Z: 0.2717
+Cross trait Intercept: 0.1416 (0.0054)
+Total Observed Scale Genetic Covariance (g_cov): 0.0156 (0.0016)
+g_cov Z: 9.69
+g_cov P-value: 3.2931e-22
+     
+Calculating genetic covariance [139/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+1175508 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Z*Z: 0.1316
+Cross trait Intercept: 0.0968 (0.0053)
+Total Observed Scale Genetic Covariance (g_cov): 0.004 (0.0015)
+g_cov Z: 2.64
+g_cov P-value: 0.0084136
+     
+Calculating genetic covariance [140/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1175467 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: -0.1013
+Cross trait Intercept: -0.0535 (0.0065)
+Total Observed Scale Genetic Covariance (g_cov): -0.0043 (0.0013)
+g_cov Z: -3.32
+g_cov P-value: 0.00090888
+     
+Calculating genetic covariance [141/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1170545 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: 0.2487
+Cross trait Intercept: 2e-04 (0.007)
+Total Observed Scale Genetic Covariance (g_cov): 0.0397 (0.0029)
+g_cov Z: 13.5
+g_cov P-value: 2.0736e-41
+     
+Calculating genetic covariance [142/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1133272 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: 0.2483
+Cross trait Intercept: 0 (0.0068)
+Total Observed Scale Genetic Covariance (g_cov): 0.0397 (0.0029)
+g_cov Z: 13.8
+g_cov P-value: 3.0471e-43
+     
+Calculating genetic covariance [143/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1133272 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: 0.2728
+Cross trait Intercept: 0.0218 (0.0063)
+Total Observed Scale Genetic Covariance (g_cov): 0.0291 (0.0017)
+g_cov Z: 16.9
+g_cov P-value: 4.1445e-64
+          
+Estimating heritability [144/171] for: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.6135
+Lambda GC: 1.4781
+Intercept: 1.0268 (0.0086)
+Ratio: 0.0437 (0.014)
+Total Observed Scale h2: 0.0684 (0.0023)
+h2 Z: 29.2
+     
+Calculating genetic covariance [145/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+1175615 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Mean Z*Z: 0.2836
+Cross trait Intercept: 0.1488 (0.0062)
+Total Observed Scale Genetic Covariance (g_cov): 0.0159 (0.0017)
+g_cov Z: 9.33
+g_cov P-value: 1.0716e-20
+     
+Calculating genetic covariance [146/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+1175509 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Z*Z: 0.262
+Cross trait Intercept: 0.1664 (0.0062)
+Total Observed Scale Genetic Covariance (g_cov): 0.0119 (0.0015)
+g_cov Z: 7.81
+g_cov P-value: 5.8863e-15
+     
+Calculating genetic covariance [147/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1175583 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: -0.3656
+Cross trait Intercept: -0.2019 (0.0072)
+Total Observed Scale Genetic Covariance (g_cov): -0.014 (0.0015)
+g_cov Z: -9.47
+g_cov P-value: 2.8324e-21
+     
+Calculating genetic covariance [148/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1170635 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: -0.1642
+Cross trait Intercept: -0.0053 (0.0064)
+Total Observed Scale Genetic Covariance (g_cov): -0.0225 (0.0025)
+g_cov Z: -9.12
+g_cov P-value: 7.6841e-20
+     
+Calculating genetic covariance [149/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1133323 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: -0.1634
+Cross trait Intercept: -0.0046 (0.0065)
+Total Observed Scale Genetic Covariance (g_cov): -0.0225 (0.0025)
+g_cov Z: -9.05
+g_cov P-value: 1.3685e-19
+     
+Calculating genetic covariance [150/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1133323 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: 0.0516
+Cross trait Intercept: 0.0043 (0.0062)
+Total Observed Scale Genetic Covariance (g_cov): 0.005 (0.0014)
+g_cov Z: 3.49
+g_cov P-value: 0.0004807
+          
+Estimating heritability [151/171] for: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.7629
+Lambda GC: 1.5662
+Intercept: 0.9919 (0.0083)
+Ratio: -0.0106 (0.0108)
+Total Observed Scale h2: 0.0867 (0.0025)
+h2 Z: 34.9
+     
+Calculating genetic covariance [152/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+1175517 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Z*Z: 0.2148
+Cross trait Intercept: 0.1245 (0.0057)
+Total Observed Scale Genetic Covariance (g_cov): 0.0105 (0.0015)
+g_cov Z: 6.99
+g_cov P-value: 2.6634e-12
+     
+Calculating genetic covariance [153/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1175723 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: -0.4693
+Cross trait Intercept: -0.188 (0.0075)
+Total Observed Scale Genetic Covariance (g_cov): -0.022 (0.0017)
+g_cov Z: -12.6
+g_cov P-value: 1.1474e-36
+     
+Calculating genetic covariance [154/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1170771 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: -0.1312
+Cross trait Intercept: 0.0036 (0.0066)
+Total Observed Scale Genetic Covariance (g_cov): -0.0204 (0.0024)
+g_cov Z: -8.56
+g_cov P-value: 1.1659e-17
+     
+Calculating genetic covariance [155/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1133420 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: -0.1306
+Cross trait Intercept: 0.0044 (0.0064)
+Total Observed Scale Genetic Covariance (g_cov): -0.0204 (0.0022)
+g_cov Z: -9.12
+g_cov P-value: 7.7468e-20
+     
+Calculating genetic covariance [156/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1133420 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: 0.0906
+Cross trait Intercept: 0.0053 (0.006)
+Total Observed Scale Genetic Covariance (g_cov): 0.0094 (0.0014)
+g_cov Z: 6.62
+g_cov P-value: 3.6285e-11
+          
+Estimating heritability [157/171] for: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.3835
+Lambda GC: 1.3146
+Intercept: 1.0047 (0.0081)
+Ratio: 0.0122 (0.0212)
+Total Observed Scale h2: 0.0461 (0.0024)
+h2 Z: 19.4
+     
+Calculating genetic covariance [158/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+1175488 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Z*Z: -0.459
+Cross trait Intercept: -0.1451 (0.0098)
+Total Observed Scale Genetic Covariance (g_cov): -0.023 (0.0022)
+g_cov Z: -10.5
+g_cov P-value: 1.2094e-25
+     
+Calculating genetic covariance [159/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1170557 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: 0.025
+Cross trait Intercept: -5e-04 (0.0066)
+Total Observed Scale Genetic Covariance (g_cov): 0.0026 (0.0023)
+g_cov Z: 1.12
+g_cov P-value: 0.26182
+     
+Calculating genetic covariance [160/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1133274 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: 0.025
+Cross trait Intercept: -4e-04 (0.0066)
+Total Observed Scale Genetic Covariance (g_cov): 0.0025 (0.0024)
+g_cov Z: 1.04
+g_cov P-value: 0.29734
+     
+Calculating genetic covariance [161/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1133274 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: 0.0822
+Cross trait Intercept: 0.0027 (0.0056)
+Total Observed Scale Genetic Covariance (g_cov): 0.009 (0.0014)
+g_cov Z: 6.39
+g_cov P-value: 1.7064e-10
+          
+Estimating heritability [162/171] for: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz
+Mean Chi^2 across remaining SNPs: 2.5659
+Lambda GC: 1.9953
+Intercept: 0.985 (0.0141)
+Ratio: -0.0096 (0.009)
+Total Observed Scale h2: 0.0832 (0.0029)
+h2 Z: 28.8
+     
+Calculating genetic covariance [163/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+1170780 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz and D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Z*Z: -0.2277
+Cross trait Intercept: -0.0198 (0.0086)
+Total Observed Scale Genetic Covariance (g_cov): -0.022 (0.0026)
+g_cov Z: -8.44
+g_cov P-value: 3.0592e-17
+     
+Calculating genetic covariance [164/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1133427 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: -0.2275
+Cross trait Intercept: -0.0198 (0.0089)
+Total Observed Scale Genetic Covariance (g_cov): -0.0221 (0.0025)
+g_cov Z: -8.85
+g_cov P-value: 8.9647e-19
+     
+Calculating genetic covariance [165/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1133427 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: -0.1888
+Cross trait Intercept: -0.0285 (0.0073)
+Total Observed Scale Genetic Covariance (g_cov): -0.0126 (0.0013)
+g_cov Z: -9.82
+g_cov P-value: 9.3578e-23
+          
+Estimating heritability [166/171] for: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz
+Mean Chi^2 across remaining SNPs: 2.0172
+Lambda GC: 1.7084
+Intercept: 0.9971 (0.0124)
+Ratio: -0.0029 (0.0122)
+Total Observed Scale h2: 0.1996 (0.0067)
+h2 Z: 29.6
+     
+Calculating genetic covariance [167/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+1134018 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Z*Z: 2.0166
+Cross trait Intercept: 0.9964 (0.0127)
+Total Observed Scale Genetic Covariance (g_cov): 0.1996 (0.0067)
+g_cov Z: 29.8
+g_cov P-value: 4.8687e-195
+     
+Calculating genetic covariance [168/171] for traits: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1134018 SNPs remain after merging D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: -0.5973
+Cross trait Intercept: -0.59 (0.0076)
+Total Observed Scale Genetic Covariance (g_cov): -1e-04 (0.0023)
+g_cov Z: -0.0319
+g_cov P-value: 0.97455
+          
+Estimating heritability [169/171] for: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz
+Mean Chi^2 across remaining SNPs: 2.0136
+Lambda GC: 1.7079
+Intercept: 0.9962 (0.0127)
+Ratio: -0.0037 (0.0125)
+Total Observed Scale h2: 0.1992 (0.0067)
+h2 Z: 29.8
+     
+Calculating genetic covariance [170/171] for traits: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+1134018 SNPs remain after merging D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz summary statistics
+Results for genetic covariance between: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz and D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Z*Z: -0.5968
+Cross trait Intercept: -0.5897 (0.0076)
+Total Observed Scale Genetic Covariance (g_cov): 0 (0.0023)
+g_cov Z: -0.0179
+g_cov P-value: 0.98572
+          
+Estimating heritability [171/171] for: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Heritability Results for trait: D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz
+Mean Chi^2 across remaining SNPs: 1.5686
+Lambda GC: 1.449
+Intercept: 0.9859 (0.0102)
+Ratio: -0.0248 (0.0179)
+Total Observed Scale h2: 0.0587 (0.0024)
+h2 Z: 24.9
+     
+      
+Genetic Correlation Results
+Genetic Correlation between edu and G738: -0.338 (0.0271)
+     
+Genetic Correlation between edu and G855: -0.3434 (0.0308)
+     
+Genetic Correlation between edu and G740: -0.2406 (0.0287)
+     
+Genetic Correlation between edu and G741: 0.3805 (0.0278)
+     
+Genetic Correlation between edu and G857: -0.2411 (0.0322)
+     
+Genetic Correlation between edu and G858: 0.3456 (0.0324)
+     
+Genetic Correlation between edu and G854: -0.0682 (0.024)
+     
+Genetic Correlation between edu and G706: 0.3687 (0.0273)
+     
+Genetic Correlation between edu and G791: 0.2777 (0.0209)
+     
+Genetic Correlation between edu and openness: 0.525 (0.0231)
+     
+Genetic Correlation between edu and conscientiousness: -0.0643 (0.0156)
+     
+Genetic Correlation between edu and extraversion: -0.017 (0.0166)
+     
+Genetic Correlation between edu and agreeableness: 0.1475 (0.0207)
+     
+Genetic Correlation between edu and neuroticism: -0.245 (0.017)
+     
+Genetic Correlation between edu and cp: 0.7007 (0.0252)
+     
+Genetic Correlation between edu and cog: 0.6996 (0.0235)
+     
+Genetic Correlation between edu and noncog: 0.7107 (0.0254)
+     
+Genetic Correlation between G738 and G855: 0.8731 (0.0645)
+     
+Genetic Correlation between G738 and G740: 0.9201 (0.0591)
+     
+Genetic Correlation between G738 and G741: -0.9336 (0.0605)
+     
+Genetic Correlation between G738 and G857: 0.9314 (0.0619)
+     
+Genetic Correlation between G738 and G858: -0.5974 (0.0631)
+     
+Genetic Correlation between G738 and G854: 0.2823 (0.0444)
+     
+Genetic Correlation between G738 and G706: -0.4547 (0.0471)
+     
+Genetic Correlation between G738 and G791: -0.4016 (0.041)
+     
+Genetic Correlation between G738 and openness: -0.1029 (0.0292)
+     
+Genetic Correlation between G738 and conscientiousness: -0.0132 (0.0317)
+     
+Genetic Correlation between G738 and extraversion: -0.0246 (0.026)
+     
+Genetic Correlation between G738 and agreeableness: -0.1467 (0.0406)
+     
+Genetic Correlation between G738 and neuroticism: 0.1935 (0.0383)
+     
+Genetic Correlation between G738 and cp: -0.1771 (0.03)
+     
+Genetic Correlation between G738 and cog: -0.1776 (0.0288)
+     
+Genetic Correlation between G738 and noncog: -0.3121 (0.0307)
+     
+Genetic Correlation between G855 and G740: 0.8397 (0.0661)
+     
+Genetic Correlation between G855 and G741: -0.7822 (0.0632)
+     
+Genetic Correlation between G855 and G857: 0.8649 (0.0788)
+     
+Genetic Correlation between G855 and G858: -0.8755 (0.0851)
+     
+Genetic Correlation between G855 and G854: 0.2672 (0.0464)
+     
+Genetic Correlation between G855 and G706: -0.3636 (0.0527)
+     
+Genetic Correlation between G855 and G791: -0.3587 (0.0462)
+     
+Genetic Correlation between G855 and openness: -0.124 (0.0344)
+     
+Genetic Correlation between G855 and conscientiousness: -0.0527 (0.0333)
+     
+Genetic Correlation between G855 and extraversion: 4e-04 (0.0309)
+     
+Genetic Correlation between G855 and agreeableness: -0.1371 (0.043)
+     
+Genetic Correlation between G855 and neuroticism: 0.1398 (0.0339)
+     
+Genetic Correlation between G855 and cp: -0.1489 (0.0348)
+     
+Genetic Correlation between G855 and cog: -0.1487 (0.0339)
+     
+Genetic Correlation between G855 and noncog: -0.3315 (0.0343)
+     
+Genetic Correlation between G740 and G741: -0.7185 (0.0535)
+     
+Genetic Correlation between G740 and G857: 0.9529 (0.066)
+     
+Genetic Correlation between G740 and G858: -0.5235 (0.064)
+     
+Genetic Correlation between G740 and G854: 0.3237 (0.0429)
+     
+Genetic Correlation between G740 and G706: -0.3302 (0.05)
+     
+Genetic Correlation between G740 and G791: -0.1965 (0.0397)
+     
+Genetic Correlation between G740 and openness: -0.0236 (0.0322)
+     
+Genetic Correlation between G740 and conscientiousness: -0.0694 (0.0313)
+     
+Genetic Correlation between G740 and extraversion: -0.0086 (0.028)
+     
+Genetic Correlation between G740 and agreeableness: -0.0689 (0.0387)
+     
+Genetic Correlation between G740 and neuroticism: 0.1499 (0.0358)
+     
+Genetic Correlation between G740 and cp: -0.1234 (0.0321)
+     
+Genetic Correlation between G740 and cog: -0.1253 (0.0299)
+     
+Genetic Correlation between G740 and noncog: -0.2155 (0.0336)
+     
+Genetic Correlation between G741 and G857: -0.7808 (0.06)
+     
+Genetic Correlation between G741 and G858: 0.5835 (0.0638)
+     
+Genetic Correlation between G741 and G854: -0.2144 (0.048)
+     
+Genetic Correlation between G741 and G706: 0.5103 (0.0494)
+     
+Genetic Correlation between G741 and G791: 0.5316 (0.0457)
+     
+Genetic Correlation between G741 and openness: 0.1629 (0.0309)
+     
+Genetic Correlation between G741 and conscientiousness: -0.0423 (0.0352)
+     
+Genetic Correlation between G741 and extraversion: 0.0391 (0.028)
+     
+Genetic Correlation between G741 and agreeableness: 0.1899 (0.0448)
+     
+Genetic Correlation between G741 and neuroticism: -0.2053 (0.043)
+     
+Genetic Correlation between G741 and cp: 0.1994 (0.0327)
+     
+Genetic Correlation between G741 and cog: 0.1983 (0.0325)
+     
+Genetic Correlation between G741 and noncog: 0.3585 (0.0321)
+     
+Genetic Correlation between G857 and G858: -0.5168 (0.0684)
+     
+Genetic Correlation between G857 and G854: 0.2565 (0.044)
+     
+Genetic Correlation between G857 and G706: -0.3055 (0.0555)
+     
+Genetic Correlation between G857 and G791: -0.2211 (0.0439)
+     
+Genetic Correlation between G857 and openness: -0.0331 (0.0325)
+     
+Genetic Correlation between G857 and conscientiousness: -0.0317 (0.0325)
+     
+Genetic Correlation between G857 and extraversion: 0.008 (0.0301)
+     
+Genetic Correlation between G857 and agreeableness: -0.0465 (0.0388)
+     
+Genetic Correlation between G857 and neuroticism: 0.1391 (0.0311)
+     
+Genetic Correlation between G857 and cp: -0.148 (0.0353)
+     
+Genetic Correlation between G857 and cog: -0.1496 (0.0339)
+     
+Genetic Correlation between G857 and noncog: -0.1803 (0.0342)
+     
+Genetic Correlation between G858 and G854: -0.206 (0.0515)
+     
+Genetic Correlation between G858 and G706: 0.3303 (0.0524)
+     
+Genetic Correlation between G858 and G791: 0.397 (0.046)
+     
+Genetic Correlation between G858 and openness: 0.1741 (0.0378)
+     
+Genetic Correlation between G858 and conscientiousness: 0.0618 (0.0359)
+     
+Genetic Correlation between G858 and extraversion: 0.0021 (0.0352)
+     
+Genetic Correlation between G858 and agreeableness: 0.1799 (0.0488)
+     
+Genetic Correlation between G858 and neuroticism: -0.0911 (0.0419)
+     
+Genetic Correlation between G858 and cp: 0.1059 (0.0362)
+     
+Genetic Correlation between G858 and cog: 0.1041 (0.0353)
+     
+Genetic Correlation between G858 and noncog: 0.3871 (0.039)
+     
+Genetic Correlation between G854 and G706: -0.3888 (0.0504)
+     
+Genetic Correlation between G854 and G791: -0.2457 (0.0357)
+     
+Genetic Correlation between G854 and openness: -0.1887 (0.0282)
+     
+Genetic Correlation between G854 and conscientiousness: -0.0888 (0.0278)
+     
+Genetic Correlation between G854 and extraversion: -0.0724 (0.0251)
+     
+Genetic Correlation between G854 and agreeableness: -0.0109 (0.0428)
+     
+Genetic Correlation between G854 and neuroticism: 0.1704 (0.0397)
+     
+Genetic Correlation between G854 and cp: 0.0689 (0.0258)
+     
+Genetic Correlation between G854 and cog: 0.0704 (0.0259)
+     
+Genetic Correlation between G854 and noncog: -0.1761 (0.0278)
+     
+Genetic Correlation between G706 and G791: 0.6866 (0.048)
+     
+Genetic Correlation between G706 and openness: 0.3369 (0.0321)
+     
+Genetic Correlation between G706 and conscientiousness: -0.1998 (0.0322)
+     
+Genetic Correlation between G706 and extraversion: 0.062 (0.0316)
+     
+Genetic Correlation between G706 and agreeableness: -0.0286 (0.0393)
+     
+Genetic Correlation between G706 and neuroticism: -0.1173 (0.035)
+     
+Genetic Correlation between G706 and cp: 0.2602 (0.0314)
+     
+Genetic Correlation between G706 and cog: 0.2586 (0.0303)
+     
+Genetic Correlation between G706 and noncog: 0.2814 (0.0312)
+     
+Genetic Correlation between G791 and openness: 0.2899 (0.0278)
+     
+Genetic Correlation between G791 and conscientiousness: -0.13 (0.0265)
+     
+Genetic Correlation between G791 and extraversion: 0.1739 (0.0258)
+     
+Genetic Correlation between G791 and agreeableness: 0.1369 (0.0302)
+     
+Genetic Correlation between G791 and neuroticism: -0.0924 (0.0231)
+     
+Genetic Correlation between G791 and cp: 0.1166 (0.025)
+     
+Genetic Correlation between G791 and cog: 0.1161 (0.0232)
+     
+Genetic Correlation between G791 and noncog: 0.2787 (0.0254)
+     
+Genetic Correlation between openness and conscientiousness: -0.1913 (0.0226)
+     
+Genetic Correlation between openness and extraversion: 0.1949 (0.0201)
+     
+Genetic Correlation between openness and agreeableness: 0.068 (0.0258)
+     
+Genetic Correlation between openness and neuroticism: -0.0543 (0.0164)
+     
+Genetic Correlation between openness and cp: 0.3263 (0.0242)
+     
+Genetic Correlation between openness and cog: 0.3267 (0.0237)
+     
+Genetic Correlation between openness and noncog: 0.4414 (0.0261)
+     
+Genetic Correlation between conscientiousness and extraversion: 0.206 (0.0221)
+     
+Genetic Correlation between conscientiousness and agreeableness: 0.2123 (0.0272)
+     
+Genetic Correlation between conscientiousness and neuroticism: -0.1859 (0.0196)
+     
+Genetic Correlation between conscientiousness and cp: -0.1926 (0.0211)
+     
+Genetic Correlation between conscientiousness and cog: -0.1929 (0.0213)
+     
+Genetic Correlation between conscientiousness and noncog: 0.0782 (0.0224)
+     
+Genetic Correlation between extraversion and agreeableness: 0.166 (0.0237)
+     
+Genetic Correlation between extraversion and neuroticism: -0.2591 (0.0205)
+     
+Genetic Correlation between extraversion and cp: -0.1549 (0.0181)
+     
+Genetic Correlation between extraversion and cog: -0.1555 (0.0171)
+     
+Genetic Correlation between extraversion and noncog: 0.1312 (0.0198)
+     
+Genetic Correlation between agreeableness and neuroticism: -0.3707 (0.0354)
+     
+Genetic Correlation between agreeableness and cp: 0.0266 (0.0237)
+     
+Genetic Correlation between agreeableness and cog: 0.0264 (0.0254)
+     
+Genetic Correlation between agreeableness and noncog: 0.1732 (0.0271)
+     
+Genetic Correlation between neuroticism and cp: -0.1711 (0.0203)
+     
+Genetic Correlation between neuroticism and cog: -0.1715 (0.0194)
+     
+Genetic Correlation between neuroticism and noncog: -0.1807 (0.0184)
+     
+Genetic Correlation between cp and cog: 1.0011 (0.0336)
+     
+Genetic Correlation between cp and noncog: -7e-04 (0.0212)
+     
+Genetic Correlation between cog and noncog: -4e-04 (0.0211)
+     
+     
+LDSC finished running at 2026-12-27 22:34:16.462151
+Running LDSC for all files took 10 minutes and 1 seconds
+     

@@ -1,0 +1,2 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,error
+flt/G858,ses/cog,forward,flt/G858,ses/cog,6,no IV left after thresholding

@@ -1,0 +1,12 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,family,stage,exposure,outcome,exposure_group,outcome_group,id.exposure,id.outcome,snp_r2.exposure,snp_r2.outcome,correct_causal_direction,steiger_pval,nsnp,nsnp_mr,status,message,supports_direction
+flt/G738,ses/cog,forward,flt/G738,ses/cog,1,ses/cog,uvmr,G738,cog,flt,ses,flt/G738,ses/cog,0.00151224030350014,6.30740986715238e-05,TRUE,3.64982881665631e-22,5,5,ok,"",TRUE
+flt/G740,ses/cog,forward,flt/G740,ses/cog,2,ses/cog,uvmr,G740,cog,flt,ses,flt/G740,ses/cog,0.000748006716876287,1.5930573923624e-05,TRUE,2.56292042401844e-13,3,3,ok,"",TRUE
+flt/G741,ses/cog,forward,flt/G741,ses/cog,3,ses/cog,uvmr,G741,cog,flt,ses,flt/G741,ses/cog,0.00191036152911597,3.64404793252474e-05,TRUE,3.72703957437123e-32,5,5,ok,"",TRUE
+flt/G855,ses/cog,forward,flt/G855,ses/cog,4,ses/cog,uvmr,G855,cog,flt,ses,flt/G855,ses/cog,0.000355078643422374,1.09191994694279e-05,TRUE,1.19054491252855e-06,1,1,ok,"",TRUE
+flt/G857,ses/cog,forward,flt/G857,ses/cog,5,ses/cog,uvmr,G857,cog,flt,ses,flt/G857,ses/cog,0.00160150146692659,0.000232953764263858,TRUE,8.74451066553848e-15,6,6,ok,"",TRUE
+flt/G738,ses/cog,reverse,ses/cog,flt/G738,7,ses/cog,reverse,cog,G738,ses,flt,ses/cog,flt/G738,0.0191501935843432,0.0014859199894432,TRUE,1.39747677032787e-217,114,114,ok,"",TRUE
+flt/G740,ses/cog,reverse,ses/cog,flt/G740,8,ses/cog,reverse,cog,G740,ses,flt,ses/cog,flt/G740,0.0191501935843432,0.00129436797554298,TRUE,2.03221710363508e-229,114,114,ok,"",TRUE
+flt/G741,ses/cog,reverse,ses/cog,flt/G741,9,ses/cog,reverse,cog,G741,ses,flt,ses/cog,flt/G741,0.0191501935843432,0.00143830160411463,TRUE,6.21036878878779e-221,114,114,ok,"",TRUE
+flt/G855,ses/cog,reverse,ses/cog,flt/G855,10,ses/cog,reverse,cog,G855,ses,flt,ses/cog,flt/G855,0.0191501935843432,0.0012256384695036,TRUE,7.10992530896816e-233,114,114,ok,"",TRUE
+flt/G857,ses/cog,reverse,ses/cog,flt/G857,11,ses/cog,reverse,cog,G857,ses,flt,ses/cog,flt/G857,0.0191501935843432,0.00123057789745599,TRUE,2.48937394148784e-233,114,114,ok,"",TRUE
+flt/G858,ses/cog,reverse,ses/cog,flt/G858,12,ses/cog,reverse,cog,G858,ses,flt,ses/cog,flt/G858,0.0191501935843432,0.00119207171142147,TRUE,1.00824096279064e-235,114,114,ok,"",TRUE

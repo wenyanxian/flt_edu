@@ -1,0 +1,157 @@
+﻿pair	trait_class	analysis_scope	n_records	n_leads	n_loci	n_traits	n_sources
+Cog_Coffee	Cognition	phenotype	304	70	64	30	2
+Cog_Coffee	Education / socioeconomic	phenotype	537	59	54	38	2
+Cog_Coffee	Body size / composition	phenotype	1927	54	48	71	2
+Cog_Coffee	Unclassified	unclassified	749	52	45	479	2
+Cog_Coffee	Activity / lifestyle / environment	phenotype	377	49	43	81	2
+Cog_Coffee	Gene expression	molecular	308	46	40	273	1
+Cog_Coffee	Reproduction	phenotype	248	44	40	20	2
+Cog_Coffee	Blood cells / haematology	phenotype	1107	42	37	79	2
+Cog_Coffee	Glycaemia / lipids / metabolites	phenotype	1269	42	37	339	2
+Cog_Coffee	Diet / food preference	phenotype	229	41	35	68	2
+Cog_Coffee	Other clinical phenotypes	phenotype	212	40	35	72	2
+Cog_Coffee	Psychiatric / mental health	phenotype	429	39	35	74	2
+Cog_Coffee	Brain imaging	phenotype	1478	38	33	1110	2
+Cog_Coffee	Cardiovascular	phenotype	309	34	31	47	2
+Cog_Coffee	Administrative / participation	administrative	89	32	30	36	2
+Cog_Coffee	Gastrointestinal / liver	phenotype	217	32	28	25	2
+Cog_Coffee	Composite / multivariate	composite	46	29	26	21	2
+Cog_Coffee	Respiratory	phenotype	227	30	26	30	2
+Cog_Coffee	Endocrine	phenotype	125	27	24	17	1
+Cog_Coffee	Musculoskeletal	phenotype	161	26	23	31	2
+Cog_Coffee	Renal / urinary	phenotype	132	23	21	22	2
+Cog_Coffee	Immune / inflammation	phenotype	66	21	19	12	1
+Cog_Coffee	Proteins / molecular traits	molecular	105	23	18	30	2
+Cog_Coffee	Sleep / circadian rhythm	phenotype	72	19	17	12	2
+Cog_Coffee	Cancer	phenotype	66	11	10	39	1
+Cog_Coffee	Neurological	phenotype	24	11	10	16	1
+Cog_Tea	Cognition	phenotype	191	40	36	28	2
+Cog_Tea	Gene expression	molecular	245	36	32	222	1
+Cog_Tea	Unclassified	unclassified	738	34	30	486	2
+Cog_Tea	Body size / composition	phenotype	1029	33	29	57	2
+Cog_Tea	Glycaemia / lipids / metabolites	phenotype	1007	33	29	435	2
+Cog_Tea	Education / socioeconomic	phenotype	275	32	27	31	2
+Cog_Tea	Activity / lifestyle / environment	phenotype	162	29	26	55	2
+Cog_Tea	Brain imaging	phenotype	655	26	24	543	2
+Cog_Tea	Blood cells / haematology	phenotype	642	25	23	74	2
+Cog_Tea	Reproduction	phenotype	118	27	23	20	1
+Cog_Tea	Diet / food preference	phenotype	96	23	20	43	2
+Cog_Tea	Other clinical phenotypes	phenotype	81	19	18	37	2
+Cog_Tea	Psychiatric / mental health	phenotype	120	18	18	39	2
+Cog_Tea	Administrative / participation	administrative	27	16	15	8	1
+Cog_Tea	Respiratory	phenotype	64	17	15	25	1
+Cog_Tea	Cardiovascular	phenotype	120	15	14	32	1
+Cog_Tea	Composite / multivariate	composite	16	14	13	8	2
+Cog_Tea	Renal / urinary	phenotype	64	14	13	16	2
+Cog_Tea	Gastrointestinal / liver	phenotype	115	15	12	19	2
+Cog_Tea	Proteins / molecular traits	molecular	53	14	12	19	1
+Cog_Tea	Endocrine	phenotype	74	11	11	13	1
+Cog_Tea	Musculoskeletal	phenotype	62	10	10	22	2
+Cog_Tea	Sleep / circadian rhythm	phenotype	36	10	10	9	2
+Cog_Tea	Neurological	phenotype	16	7	6	9	1
+Cog_Tea	Immune / inflammation	phenotype	19	5	5	5	1
+Cog_Tea	Cancer	phenotype	10	4	4	7	2
+EA_Coffee	Education / socioeconomic	phenotype	903	114	94	34	2
+EA_Coffee	Body size / composition	phenotype	1525	75	63	65	2
+EA_Coffee	Activity / lifestyle / environment	phenotype	442	76	60	86	2
+EA_Coffee	Unclassified	unclassified	614	72	60	396	2
+EA_Coffee	Gene expression	molecular	353	69	57	304	1
+EA_Coffee	Diet / food preference	phenotype	249	63	53	63	2
+EA_Coffee	Other clinical phenotypes	phenotype	220	56	49	65	2
+EA_Coffee	Reproduction	phenotype	246	58	47	19	1
+EA_Coffee	Blood cells / haematology	phenotype	1273	56	46	79	2
+EA_Coffee	Brain imaging	phenotype	1446	47	41	807	2
+EA_Coffee	Psychiatric / mental health	phenotype	507	50	40	58	2
+EA_Coffee	Glycaemia / lipids / metabolites	phenotype	767	48	39	230	2
+EA_Coffee	Cognition	phenotype	174	44	38	27	2
+EA_Coffee	Administrative / participation	administrative	65	34	31	30	2
+EA_Coffee	Gastrointestinal / liver	phenotype	140	31	26	22	2
+EA_Coffee	Cardiovascular	phenotype	240	30	25	40	1
+EA_Coffee	Musculoskeletal	phenotype	121	22	21	32	2
+EA_Coffee	Renal / urinary	phenotype	131	23	21	19	2
+EA_Coffee	Respiratory	phenotype	167	23	21	23	2
+EA_Coffee	Endocrine	phenotype	102	26	20	8	1
+EA_Coffee	Proteins / molecular traits	molecular	102	26	20	29	1
+EA_Coffee	Composite / multivariate	composite	41	21	19	24	2
+EA_Coffee	Immune / inflammation	phenotype	53	20	18	7	1
+EA_Coffee	Sleep / circadian rhythm	phenotype	86	24	18	15	2
+EA_Coffee	Cancer	phenotype	89	13	12	48	2
+EA_Coffee	Neurological	phenotype	29	12	11	13	1
+EA_Tea	Education / socioeconomic	phenotype	753	95	84	31	2
+EA_Tea	Unclassified	unclassified	265	60	55	207	2
+EA_Tea	Activity / lifestyle / environment	phenotype	288	59	53	72	2
+EA_Tea	Body size / composition	phenotype	1186	61	52	48	2
+EA_Tea	Gene expression	molecular	285	53	44	243	1
+EA_Tea	Reproduction	phenotype	177	50	43	14	1
+EA_Tea	Other clinical phenotypes	phenotype	142	42	41	60	2
+EA_Tea	Glycaemia / lipids / metabolites	phenotype	282	44	40	62	2
+EA_Tea	Blood cells / haematology	phenotype	717	46	39	77	2
+EA_Tea	Brain imaging	phenotype	546	38	35	464	2
+EA_Tea	Diet / food preference	phenotype	138	38	34	42	2
+EA_Tea	Gastrointestinal / liver	phenotype	130	30	28	24	2
+EA_Tea	Cardiovascular	phenotype	180	30	27	42	1
+EA_Tea	Psychiatric / mental health	phenotype	245	30	27	53	2
+EA_Tea	Respiratory	phenotype	98	27	26	27	2
+EA_Tea	Cognition	phenotype	89	30	25	18	2
+EA_Tea	Renal / urinary	phenotype	107	26	24	17	1
+EA_Tea	Administrative / participation	administrative	42	23	23	25	1
+EA_Tea	Endocrine	phenotype	78	18	17	13	2
+EA_Tea	Sleep / circadian rhythm	phenotype	48	18	16	10	2
+EA_Tea	Immune / inflammation	phenotype	42	15	15	8	1
+EA_Tea	Composite / multivariate	composite	41	16	14	24	2
+EA_Tea	Musculoskeletal	phenotype	45	12	12	25	1
+EA_Tea	Proteins / molecular traits	molecular	42	12	10	16	1
+EA_Tea	Neurological	phenotype	20	9	8	13	1
+EA_Tea	Cancer	phenotype	43	7	7	35	2
+NonCog_Coffee	Body size / composition	phenotype	1076	29	25	66	3
+NonCog_Coffee	Education / socioeconomic	phenotype	264	31	25	33	3
+NonCog_Coffee	Gene expression	molecular	167	30	25	134	1
+NonCog_Coffee	Diet / food preference	phenotype	117	27	22	40	3
+NonCog_Coffee	Glycaemia / lipids / metabolites	phenotype	274	25	21	99	3
+NonCog_Coffee	Activity / lifestyle / environment	phenotype	163	24	20	57	3
+NonCog_Coffee	Blood cells / haematology	phenotype	508	24	20	68	3
+NonCog_Coffee	Unclassified	unclassified	119	23	20	93	2
+NonCog_Coffee	Psychiatric / mental health	phenotype	203	17	17	48	3
+NonCog_Coffee	Cardiovascular	phenotype	159	20	16	39	1
+NonCog_Coffee	Reproduction	phenotype	67	17	15	20	3
+NonCog_Coffee	Other clinical phenotypes	phenotype	74	16	14	37	2
+NonCog_Coffee	Brain imaging	phenotype	157	14	13	155	1
+NonCog_Coffee	Renal / urinary	phenotype	43	13	12	15	1
+NonCog_Coffee	Respiratory	phenotype	88	13	12	25	2
+NonCog_Coffee	Administrative / participation	administrative	29	11	11	18	1
+NonCog_Coffee	Composite / multivariate	composite	19	12	11	15	2
+NonCog_Coffee	Gastrointestinal / liver	phenotype	53	12	11	22	2
+NonCog_Coffee	Musculoskeletal	phenotype	64	13	11	24	3
+NonCog_Coffee	Endocrine	phenotype	50	13	10	14	1
+NonCog_Coffee	Immune / inflammation	phenotype	43	14	10	7	2
+NonCog_Coffee	Cancer	phenotype	20	8	7	12	1
+NonCog_Coffee	Cognition	phenotype	26	7	7	11	3
+NonCog_Coffee	Proteins / molecular traits	molecular	14	8	6	10	1
+NonCog_Coffee	Neurological	phenotype	11	5	5	5	1
+NonCog_Coffee	Sleep / circadian rhythm	phenotype	18	5	3	9	3
+NonCog_Tea	Education / socioeconomic	phenotype	245	34	33	25	2
+NonCog_Tea	Body size / composition	phenotype	544	31	31	46	2
+NonCog_Tea	Activity / lifestyle / environment	phenotype	129	25	24	49	2
+NonCog_Tea	Gene expression	molecular	97	25	24	96	1
+NonCog_Tea	Unclassified	unclassified	201	24	23	161	2
+NonCog_Tea	Diet / food preference	phenotype	82	23	22	40	2
+NonCog_Tea	Reproduction	phenotype	75	21	20	16	2
+NonCog_Tea	Other clinical phenotypes	phenotype	63	18	18	37	1
+NonCog_Tea	Blood cells / haematology	phenotype	360	18	17	65	2
+NonCog_Tea	Psychiatric / mental health	phenotype	170	18	17	43	2
+NonCog_Tea	Glycaemia / lipids / metabolites	phenotype	485	16	16	257	2
+NonCog_Tea	Gastrointestinal / liver	phenotype	58	15	15	20	1
+NonCog_Tea	Cardiovascular	phenotype	86	14	14	30	1
+NonCog_Tea	Respiratory	phenotype	52	14	14	22	1
+NonCog_Tea	Brain imaging	phenotype	229	12	12	220	2
+NonCog_Tea	Composite / multivariate	composite	27	12	11	16	2
+NonCog_Tea	Endocrine	phenotype	52	11	11	13	1
+NonCog_Tea	Administrative / participation	administrative	14	11	10	10	1
+NonCog_Tea	Renal / urinary	phenotype	36	9	8	15	2
+NonCog_Tea	Sleep / circadian rhythm	phenotype	21	8	7	6	1
+NonCog_Tea	Immune / inflammation	phenotype	18	6	6	4	1
+NonCog_Tea	Cognition	phenotype	12	5	5	8	2
+NonCog_Tea	Musculoskeletal	phenotype	16	5	5	11	1
+NonCog_Tea	Cancer	phenotype	17	4	4	11	1
+NonCog_Tea	Neurological	phenotype	7	4	4	6	1
+NonCog_Tea	Proteins / molecular traits	molecular	10	4	4	6	1

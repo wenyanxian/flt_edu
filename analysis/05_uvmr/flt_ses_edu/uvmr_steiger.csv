@@ -1,0 +1,12 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,family,stage,exposure,outcome,exposure_group,outcome_group,id.exposure,id.outcome,snp_r2.exposure,snp_r2.outcome,correct_causal_direction,steiger_pval,nsnp,nsnp_mr,status,message,supports_direction
+flt/G738,ses/edu,forward,flt/G738,ses/edu,1,ses/edu,uvmr,G738,edu,flt,ses,flt/G738,ses/edu,0.00151224030350014,1.2883780479082e-05,TRUE,2.6540462905389e-37,5,5,ok,"",TRUE
+flt/G740,ses/edu,forward,flt/G740,ses/edu,2,ses/edu,uvmr,G740,edu,flt,ses,flt/G740,ses/edu,0.000950737258722058,5.74524338231272e-05,TRUE,3.64904365950344e-17,4,4,ok,"",TRUE
+flt/G741,ses/edu,forward,flt/G741,ses/edu,3,ses/edu,uvmr,G741,edu,flt,ses,flt/G741,ses/edu,0.00165406541644769,8.27007378922712e-06,TRUE,1.10412454392827e-42,5,5,ok,"",TRUE
+flt/G855,ses/edu,forward,flt/G855,ses/edu,4,ses/edu,uvmr,G855,edu,flt,ses,flt/G855,ses/edu,0.000355078643422374,5.43797293978527e-06,TRUE,2.44393894848947e-09,1,1,ok,"",TRUE
+flt/G857,ses/edu,forward,flt/G857,ses/edu,5,ses/edu,uvmr,G857,edu,flt,ses,flt/G857,ses/edu,0.00160150146692659,0.000123585798095704,TRUE,1.17626326789381e-25,6,6,ok,"",TRUE
+flt/G738,ses/edu,reverse,ses/edu,flt/G738,7,ses/edu,reverse,edu,G738,ses,flt,ses/edu,flt/G738,0.0275704018707869,0.00571342795961954,TRUE,1.226391034312e-241,404,404,ok,"",TRUE
+flt/G740,ses/edu,reverse,ses/edu,flt/G740,8,ses/edu,reverse,edu,G740,ses,flt,ses/edu,flt/G740,0.0275704018707869,0.00428365662369746,TRUE,6.75704974155243e-299,404,404,ok,"",TRUE
+flt/G741,ses/edu,reverse,ses/edu,flt/G741,9,ses/edu,reverse,edu,G741,ses,flt,ses/edu,flt/G741,0.0275704018707869,0.00602870679702607,TRUE,6.48067549941811e-232,404,404,ok,"",TRUE
+flt/G855,ses/edu,reverse,ses/edu,flt/G855,10,ses/edu,reverse,edu,G855,ses,flt,ses/edu,flt/G855,0.0275704018707869,0.00429358650336301,TRUE,4.92170617049573e-297,404,404,ok,"",TRUE
+flt/G857,ses/edu,reverse,ses/edu,flt/G857,11,ses/edu,reverse,edu,G857,ses,flt,ses/edu,flt/G857,0.0275704018707869,0.00453940138206948,TRUE,1.17833744744068e-287,404,404,ok,"",TRUE
+flt/G858,ses/edu,reverse,ses/edu,flt/G858,12,ses/edu,reverse,edu,G858,ses,flt,ses/edu,flt/G858,0.0275704018707869,0.00383622452777881,TRUE,1.11253692926175e-308,404,404,ok,"",TRUE

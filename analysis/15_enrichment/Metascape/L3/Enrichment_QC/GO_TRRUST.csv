@@ -1,0 +1,2 @@
+_MEMBER_hits,_LogP_hits,GO,_PATTERN_,_RANK_,GiniIndex,Category,CategoryID,Description,PARENT_GO,LogP,Enrichment,Z-score,#TotalGeneInLibrary,#GeneInGO,#GeneInHitList,#GeneInGOAndHitList,%InGO,STDV %InGO,GeneID,Hits,Log(q-value),EvidenceCutoff
+1,-2.1,TRR00136,M1,1,0,TRRUST,34,Regulated by: CTCF,,-2.1,7.5,4.2,30650,30,406,3,0.74,0.43,1951|5934|9670,CELSR3|RBL2|IPO13,-0.28,0

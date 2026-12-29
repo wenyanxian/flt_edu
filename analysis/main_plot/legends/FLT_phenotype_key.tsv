@@ -1,0 +1,7 @@
+Display label	Individual raw UKB fields	GWAS ID	Accession	GWAS Catalog trait	Initial N	GWAS sign for Fig2
+Unsweetened coffee	20644	G741	GCST90094741	Coffee without sugar liking	158240	1
+Sweetened coffee	20643	G740	GCST90094740	Coffee with sugar liking	158219	1
+Unsweetened tea	20735	G858	GCST90094858	Tea without sugar liking	158072	1
+Sweetened tea	20734	G857	GCST90094857	Tea with sugar liking	158151	1
+Coffee difference (sweetened minus unsweetened)	20643 minus 20644	G738	GCST90094738	Coffee difference liking	157453	1
+Tea difference (sweetened minus unsweetened)	20734 minus 20735	G855	GCST90094855	Tea difference liking	157305	1

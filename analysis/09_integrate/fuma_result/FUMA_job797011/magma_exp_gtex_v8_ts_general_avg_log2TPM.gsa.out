@@ -1,0 +1,35 @@
+# TOTAL_GENES = 17085
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+# CONDITIONED_INTERNAL = gene size, gene density, inverse mac, log(gene size), log(gene density), log(inverse mac)
+# CONDITIONED_HIDDEN = Average (covar)
+VARIABLE             TYPE  NGENES         BETA     BETA_STD           SE            P
+Adipose_Tissue      COVAR   17085    -0.034062    -0.066678     0.014787      0.98937
+Adrenal_Gland       COVAR   17085     0.019734     0.038001     0.011358     0.041157
+Bladder             COVAR   17085    -0.018621    -0.036163     0.017845      0.85163
+Blood               COVAR   17085   -0.0052841   -0.0094814    0.0068082      0.78116
+Blood_Vessel        COVAR   17085     0.021288     0.043085     0.012915      0.04965
+Brain               COVAR   17085     0.049703     0.086053     0.007555    2.445e-11
+Breast              COVAR   17085      -0.0538     -0.10309     0.017564       0.9989
+Cervix_Uteri        COVAR   17085     0.011732     0.022962     0.015684      0.22723
+Colon               COVAR   17085     0.019302     0.036012     0.017512      0.13518
+Esophagus           COVAR   17085    -0.034158     -0.06415     0.018968      0.96413
+Fallopian_Tube      COVAR   17085    0.0030239    0.0058422     0.015361      0.42197
+Heart               COVAR   17085   -0.0018087   -0.0031066     0.010497       0.5684
+Kidney              COVAR   17085    -0.026061    -0.045719     0.010403      0.99387
+Liver               COVAR   17085    -0.011788    -0.021198    0.0072105      0.94895
+Lung                COVAR   17085    -0.034202    -0.065885     0.011722      0.99823
+Muscle              COVAR   17085     0.010491     0.019835    0.0075584     0.082575
+Nerve               COVAR   17085     0.016206     0.032503     0.011404     0.077658
+Ovary               COVAR   17085     0.038248     0.077312     0.011309   0.00036067
+Pancreas            COVAR   17085   -0.0087839    -0.014669    0.0095763      0.82049
+Pituitary           COVAR   17085     0.053631     0.099573    0.0091248    2.124e-09
+Prostate            COVAR   17085    -0.027106     -0.05122     0.015304      0.96172
+Salivary_Gland      COVAR   17085     -0.05897     -0.10937     0.011936            1
+Skin                COVAR   17085    -0.022387    -0.042556     0.011047      0.97864
+Small_Intestine     COVAR   17085    -0.039451    -0.072265     0.011834      0.99957
+Spleen              COVAR   17085    -0.014088    -0.027847    0.0086871      0.94755
+Stomach             COVAR   17085    -0.032364    -0.058616     0.014812      0.98554
+Testis              COVAR   17085     0.013163     0.022639    0.0061007     0.015485
+Thyroid             COVAR   17085    -0.010653    -0.021023      0.01186      0.81546
+Uterus              COVAR   17085      0.03433     0.069722     0.013238    0.0047566
+Vagina              COVAR   17085    -0.047539    -0.090574     0.014008      0.99965

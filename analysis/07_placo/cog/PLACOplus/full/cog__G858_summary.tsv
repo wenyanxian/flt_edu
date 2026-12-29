@@ -1,0 +1,2 @@
+trait1	trait2	label	method	pilot	exact	n_tested	n_null	var1	var2	rho_null	max_rel_error	n_suggestive	n_gws	n_strict	n_primary	n_suggestive_mapped	n_four_pairs
+cog	G858	tea_without_sugar	PLACOplus	FALSE	FALSE	5961933	5900427	1.83311602424723	1.10592810693932	0.0324286293205262	3.22543746067439e-06	1658	194	37	143	1658	69

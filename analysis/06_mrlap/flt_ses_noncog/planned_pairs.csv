@@ -1,0 +1,13 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id
+flt/G738,ses/noncog,forward,flt/G738,ses/noncog,1
+flt/G740,ses/noncog,forward,flt/G740,ses/noncog,2
+flt/G741,ses/noncog,forward,flt/G741,ses/noncog,3
+flt/G855,ses/noncog,forward,flt/G855,ses/noncog,4
+flt/G857,ses/noncog,forward,flt/G857,ses/noncog,5
+flt/G858,ses/noncog,forward,flt/G858,ses/noncog,6
+flt/G738,ses/noncog,reverse,ses/noncog,flt/G738,7
+flt/G740,ses/noncog,reverse,ses/noncog,flt/G740,8
+flt/G741,ses/noncog,reverse,ses/noncog,flt/G741,9
+flt/G855,ses/noncog,reverse,ses/noncog,flt/G855,10
+flt/G857,ses/noncog,reverse,ses/noncog,flt/G857,11
+flt/G858,ses/noncog,reverse,ses/noncog,flt/G858,12

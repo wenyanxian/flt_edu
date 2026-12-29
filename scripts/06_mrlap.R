@@ -288,7 +288,7 @@ main <- function() {
   message('Results: ',run_dir)
   invisible(res)
 }
-# 汇总本步骤的计划、结果和失败记录。保留原始效应，另列无糖减加糖方向。
+# 汇总本步骤的计划、结果和失败记录。保留原始效应，差值始终为加糖减无糖。
 summarize_mrlap <- function() {
   library(data.table)
   parts <- lapply(c("edu","cog","noncog"), function(y) {
@@ -314,11 +314,11 @@ summarize_mrlap <- function() {
   })
   tab <- rbindlist(parts,fill=TRUE)
   stopifnot(nrow(tab)==36L, !anyDuplicated(tab,by=c("exposure_key","outcome_key")))
-  tab[,sign_multiplier:=fifelse(trait1_key %in% c("flt/G738","flt/G855"),-1,1)]
+  tab[,sign_multiplier:=1L]
   tab[,`:=`(observed_beta_aligned=sign_multiplier*observed_effect,
              corrected_beta_aligned=sign_multiplier*corrected_effect,
-             corrected_lo_aligned=fifelse(sign_multiplier==1,corrected_ci_lower,-corrected_ci_upper),
-             corrected_hi_aligned=fifelse(sign_multiplier==1,corrected_ci_upper,-corrected_ci_lower))]
+             corrected_lo_aligned=corrected_ci_lower,
+             corrected_hi_aligned=corrected_ci_upper)]
   fwrite(tab,file.path(outdir,"mrlap36.csv"))
   print(tab[,.N,by=status])
 }

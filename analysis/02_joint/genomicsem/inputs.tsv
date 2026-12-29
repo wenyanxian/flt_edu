@@ -1,0 +1,19 @@
+id	path	n_snp	median_N	fallback_N
+edu	D:/projects/flt_edu/analysis/01_rg/ldsc/ses__edu.sumstats.gz	1191539	765283	765283
+G738	D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G738.sumstats.gz	1198648	157453	
+G855	D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G855.sumstats.gz	1198204	157305	
+G740	D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G740.sumstats.gz	1198624	158219	
+G741	D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G741.sumstats.gz	1198671	158240	
+G857	D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G857.sumstats.gz	1198619	158151	
+G858	D:/projects/flt_edu/analysis/01_rg/ldsc/flt__G858.sumstats.gz	1198680	158072	
+G854	D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G854.sumstats.gz	1198225	159527	
+G706	D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G706.sumstats.gz	1198652	157485	
+G791	D:/projects/flt_edu/analysis/02_joint/specificity/inputs/flt__G791.sumstats.gz	1146256	156638.9235	
+openness	D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__openness.sumstats.gz	1190747	467660	
+conscientiousness	D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__conscientiousness.sumstats.gz	1190981	497583	
+extraversion	D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__extraversion.sumstats.gz	1191602	513426	
+agreeableness	D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__agreeableness.sumstats.gz	1190862	476948	
+neuroticism	D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ocean__neuroticism.sumstats.gz	1191410	981473	
+cp	D:/projects/flt_edu/analysis/02_joint/genomicsem/inputs/ses__cp.sumstats.gz	1201378	257828	257828
+cog	D:/projects/flt_edu/analysis/01_rg/ldsc/ses__cog.sumstats.gz	1139579	257700	257700
+noncog	D:/projects/flt_edu/analysis/01_rg/ldsc/ses__noncog.sumstats.gz	1139579	510795	510795

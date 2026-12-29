@@ -1,0 +1,13 @@
+component	ensg	symbol	drinks	pairs
+"Cog"	"ENSG00000166037"	"CEP57"	2	"Cog_Coffee;Cog_Tea"
+"Cog"	"ENSG00000168488"	"ATXN2L"	2	"Cog_Coffee;Cog_Tea"
+"Cog"	"ENSG00000172260"	"NEGR1"	2	"Cog_Coffee;Cog_Tea"
+"Cog"	"ENSG00000178188"	"SH2B1"	2	"Cog_Coffee;Cog_Tea"
+"Cog"	"ENSG00000178952"	"TUFM"	2	"Cog_Coffee;Cog_Tea"
+"EA"	"ENSG00000077458"	"FAM76B"	2	"EA_Coffee;EA_Tea"
+"EA"	"ENSG00000087053"	"MTMR2"	2	"EA_Coffee;EA_Tea"
+"EA"	"ENSG00000164061"	"BSN"	2	"EA_Coffee;EA_Tea"
+"EA"	"ENSG00000166037"	"CEP57"	2	"EA_Coffee;EA_Tea"
+"EA"	"ENSG00000178035"	"IMPDH2"	2	"EA_Coffee;EA_Tea"
+"EA"	"ENSG00000188315"	"C3orf62"	2	"EA_Coffee;EA_Tea"
+"NonCog"	"ENSG00000158406"	"HIST1H4H"	2	"NonCog_Coffee;NonCog_Tea"

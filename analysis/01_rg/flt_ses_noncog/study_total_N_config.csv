@@ -1,0 +1,16 @@
+trait_key,N,fill_enabled
+ses/edu_age,307897,TRUE
+ses/edu_degree,470941,TRUE
+ses/occupation,279644,TRUE
+ses/income,497413,TRUE
+ses/tdi,462464,TRUE
+ses/ea,766345,TRUE
+ses/cp,257828,TRUE
+ses/cog,257700,TRUE
+ses/noncog,510795,TRUE
+ses/edu,765283,TRUE
+ocean/openness,568491,TRUE
+ocean/conscientiousness,608424,TRUE
+ocean/extraversion,619416,TRUE
+ocean/agreeableness,567557,TRUE
+ocean/neuroticism,1098209,TRUE

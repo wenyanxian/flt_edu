@@ -1,0 +1,3 @@
+Supplementary figure. Local genetic correlations estimated with LAVA.
+a. Unsweetened coffee. b. Unsweetened tea. Columns show EA, NonCogEA and CogEA. Each point represents a tested region.
+Bonferroni and BH corrections span all 408 tests across six pairs. Dashed lines show the Bonferroni threshold. Red indicates Bonferroni significance, green indicates additional BH FDR discoveries and grey denotes other tested regions.

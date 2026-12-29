@@ -1,0 +1,13 @@
+label	step	n
+edu	read	10980678
+edu	unique_autosomal_rsid	10980677
+edu	valid_nonpalindromic	9332647
+edu	maf	6568809
+G741	read	10763429
+G741	unique_autosomal_rsid	10762873
+G741	valid_nonpalindromic	8499124
+G741	maf	7226806
+pair	shared_id_position	6303625
+pair	alleles_aligned	6303625
+pair	flag_abs_eaf_diff_gt_0.2	270
+pair	tested	6298657

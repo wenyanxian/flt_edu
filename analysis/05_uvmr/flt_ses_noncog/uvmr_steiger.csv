@@ -1,0 +1,12 @@
+trait1_key,trait2_key,direction,exposure_key,outcome_key,pair_id,family,stage,exposure,outcome,exposure_group,outcome_group,id.exposure,id.outcome,snp_r2.exposure,snp_r2.outcome,correct_causal_direction,steiger_pval,nsnp,nsnp_mr,status,message,supports_direction
+flt/G738,ses/noncog,forward,flt/G738,ses/noncog,1,ses/noncog,uvmr,G738,noncog,flt,ses,flt/G738,ses/noncog,0.00151224030350014,3.52977317720173e-05,TRUE,2.74894814289777e-30,5,5,ok,"",TRUE
+flt/G740,ses/noncog,forward,flt/G740,ses/noncog,2,ses/noncog,uvmr,G740,noncog,flt,ses,flt/G740,ses/noncog,0.000748006716876287,2.74987113972981e-05,TRUE,1.52430722856103e-14,3,3,ok,"",TRUE
+flt/G741,ses/noncog,forward,flt/G741,ses/noncog,3,ses/noncog,uvmr,G741,noncog,flt,ses,flt/G741,ses/noncog,0.00191036152911597,3.09113831077166e-05,TRUE,3.49897040755027e-40,5,5,ok,"",TRUE
+flt/G855,ses/noncog,forward,flt/G855,ses/noncog,4,ses/noncog,uvmr,G855,noncog,flt,ses,flt/G855,ses/noncog,0.000355078643422374,9.82005973228103e-09,TRUE,7.96748750049475e-11,1,1,ok,"",TRUE
+flt/G857,ses/noncog,forward,flt/G857,ses/noncog,5,ses/noncog,uvmr,G857,noncog,flt,ses,flt/G857,ses/noncog,0.00160150146692659,1.08454066236113e-05,TRUE,2.42056531453735e-37,6,6,ok,"",TRUE
+flt/G738,ses/noncog,reverse,ses/noncog,flt/G738,7,ses/noncog,reverse,noncog,G738,ses,flt,ses/noncog,flt/G738,0.00335316068540817,0.000815808471537052,TRUE,1.98683579447309e-24,45,45,ok,"",TRUE
+flt/G740,ses/noncog,reverse,ses/noncog,flt/G740,8,ses/noncog,reverse,noncog,G740,ses,flt,ses/noncog,flt/G740,0.00335316068540817,0.000614392994699404,TRUE,9.11662602734998e-31,45,45,ok,"",TRUE
+flt/G741,ses/noncog,reverse,ses/noncog,flt/G741,9,ses/noncog,reverse,noncog,G741,ses,flt,ses/noncog,flt/G741,0.00335316068540817,0.000797043742758092,TRUE,4.93643233773509e-25,45,45,ok,"",TRUE
+flt/G855,ses/noncog,reverse,ses/noncog,flt/G855,10,ses/noncog,reverse,noncog,G855,ses,flt,ses/noncog,flt/G855,0.00335316068540817,0.000624868021427499,TRUE,2.84936735978e-30,45,45,ok,"",TRUE
+flt/G857,ses/noncog,reverse,ses/noncog,flt/G857,11,ses/noncog,reverse,noncog,G857,ses,flt,ses/noncog,flt/G857,0.00335316068540817,0.000481179866825552,TRUE,5.71066006924558e-36,45,45,ok,"",TRUE
+flt/G858,ses/noncog,reverse,ses/noncog,flt/G858,12,ses/noncog,reverse,noncog,G858,ses,flt,ses/noncog,flt/G858,0.00335316068540817,0.000692659323116117,TRUE,4.02497882759257e-28,45,45,ok,"",TRUE

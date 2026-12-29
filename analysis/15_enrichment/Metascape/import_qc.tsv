@@ -1,0 +1,7 @@
+﻿list_id	pair	n	input_matched	hit_list	returned	q_lt_05	clusters	largest_cluster	top	top_q
+L1	EA_Coffee	508	True	477	468	172	30	109	16p11 2 distal deletion syndrome	1.07298378856398e-06
+L2	EA_Tea	448	True	418	462	177	27	116	mitotic cell cycle process	0.00144679362094128
+L3	Cog_Coffee	445	True	406	515	241	38	147	Smith Magenis and Potocki Lupski syndrome copy number variation	7.22664681318646e-11
+L4	Cog_Tea	260	True	252	254	5	5	1	16p11 2 distal deletion syndrome	1.94712487461075e-09
+L5	NonCog_Coffee	249	True	226	216	128	5	116	RNA Polymerase I Promoter Opening	1.93651554784478e-05
+L6	NonCog_Tea	170	True	148	244	158	10	133	Defective pyroptosis	1.54348228179172e-06

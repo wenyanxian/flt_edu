@@ -1,10 +1,9 @@
 # RStudio 中可直接 Source 任一编号分析脚本，也可在这里选中下面的命令分段运行。
 
 
-# 1. 全局相关、配对差异和局部相关
+# 1. 当前文稿的全局相关和配对差异
 # run_step("01_rg")
 # run_step("02_joint")
-# run_step("03_lava")
 
 # 2. 六组 PLACO+、准备网站输入。按 analysis/08_export/upload.tsv 手动提交。
 # run_step("07_placo", "08_export")
@@ -13,7 +12,8 @@
 # run_step("05_uvmr")
 # run_step("06_mrlap")  # 可先于 05，也可在另一个 R 会话并行运行
 # run_step("mr_compare") # 可选，两项完成后仅合并结果
-# run_step("13_individual")
+# run_step("13_paper")       # 当前文稿，跳过 MRI
+# run_step("13_individual")  # 完整个体分析，含 MRI
 # run_step("13_profiles")  # 复用 13 的基础结果，重跑摄入和行为分析及绘图
 # run_step("13_mri")       # 仅 MRI 分析与绘图
 # run_step("13_anatomy")  # 参考图谱，需 MRI 绘图环境
@@ -23,9 +23,11 @@
 # 4. 网站返回后，解压目录见 README.md
 # run_step("09_integrate", "10_phewas")
 # run_step("11_magma")
+# run_step("16_region5q14")  # 07 PLACO+, tabix, PLINK 1.9 and EUR LD reference
 # run_step("15_enrichment")  # 09 和 11 完成后
 
-# 5. 可选补充
+# 5. 保留的探索性分析，当前文稿未使用
+# run_step("03_lava")  # 可选绘图见 scripts/fig_lava.R
 # run_step("04_mixer_prep")
 # run_step("04_mixer_check")
 # run_step("04_mixer_uni")
@@ -51,7 +53,7 @@ dir0 <- sub("/$","",dirname(dirname(edu_root)))
 message("Project: ",edu_root,"\nData: ",file.path(dir0,"data"))
 steps <- c("check","01_rg","02_joint","03_lava","04_mixer_status","04_mixer_report","04_mixer_check","04_mixer_prep","04_mixer_uni","04_mixer_bi",
            "05_uvmr","06_mrlap","mr_compare","07_placo","08_export","09_integrate","10_phewas","10_local",
-           "11_magma","12_coloc","13_individual","14_bitter","15_enrichment","13_profiles","13_plots","13_mri","13_mri_plots","13_anatomy")
+           "11_magma","12_coloc","13_individual","13_paper","14_bitter","15_enrichment","16_region5q14","13_profiles","13_plots","13_mri","13_mri_plots","13_anatomy")
 run_step <- function(..., y=c("edu","cog","noncog")){
  stages <- unlist(list(...))
  if(!length(stages)) stages <- "check"
@@ -146,6 +148,7 @@ run_step <- function(..., y=c("edu","cog","noncog")){
    "11_magma"=py("magma"),
    "12_coloc"={linux("extract","bash scripts/lib/extract.sh");py("blood");R("12_coloc")},
    "13_individual"=R("13_individual"),
+   "13_paper"=R("13_individual","--paper",tag="13_paper"),
    "14_bitter"=R("14_bitter"),
    "13_mri"=R("13_individual","--mri",tag="13_mri"),
    "13_anatomy"={
@@ -160,7 +163,8 @@ run_step <- function(..., y=c("edu","cog","noncog")){
    "13_mri_plots"=R("13_individual","--mri-plots",tag="13_mri_plots"),
    "13_profiles"=R("13_individual","--profiles",tag="13_profiles"),
    "13_plots"=R("13_individual","--plots",tag="13_plots"),
-   "15_enrichment"=R("15_enrichment")
+   "15_enrichment"=R("15_enrichment"),
+   "16_region5q14"=R("16_region5q14",tag="16_region5q14")
   )
   message("Finished ",stage)
  }

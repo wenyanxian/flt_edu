@@ -1,0 +1,7 @@
+﻿job	folder	input	leadP	matched	lead_5e8
+EA_Coffee_PLACOplus_1e-5	D:\projects\flt_edu\analysis\09_integrate\fuma_result\FUMA_job797010	edu__G741_FUMA.txt.gz	1e-5	118	17
+EA_Tea_PLACOplus_1e-5	D:\projects\flt_edu\analysis\09_integrate\fuma_result\FUMA_job797013	edu__G858_FUMA.txt.gz	1e-5	99	8
+Cog_Coffee_PLACOplus_1e-5	D:\projects\flt_edu\analysis\09_integrate\fuma_result\FUMA_job797011	cog__G741_FUMA.txt.gz	1e-5	83	13
+Cog_Tea_PLACOplus_1e-5	D:\projects\flt_edu\analysis\09_integrate\fuma_result\FUMA_job797014	cog__G858_FUMA.txt.gz	1e-5	50	7
+NonCog_Coffee_PLACOplus_1e-5	D:\projects\flt_edu\analysis\09_integrate\fuma_result\FUMA_job797012	noncog__G741_FUMA.txt.gz	1e-5	56	10
+NonCog_Tea_PLACOplus_1e-5	D:\projects\flt_edu\analysis\09_integrate\fuma_result\FUMA_job797015	noncog__G858_FUMA.txt.gz	1e-5	46	5

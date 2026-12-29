@@ -1,0 +1,4 @@
+Report: 2026-12-28 16:41:07.182835
+All-source complete SNPs: 1 / 404
+Lead SNPs plus marked Catalog fallback. Positions are lead positions. Coordinates are FUMA GRCh37; queries use rsID. Effects remain source-reported.
+Association records are retained by source. Phenotype and category summaries count distinct FUMA loci.

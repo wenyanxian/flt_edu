@@ -1,3 +1,0 @@
-Cross-beverage genetic correlations with pointwise 95% confidence intervals.
-Relative preference is the contrast between unsweetened and sweetened ratings. General liking combines both ratings. Both are derived from the item-level genetic covariance matrix.
-Shaded rows compare the two correlations above them. P values use the original cross5 Holm correction.

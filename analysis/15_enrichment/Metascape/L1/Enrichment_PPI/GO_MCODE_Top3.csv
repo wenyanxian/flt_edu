@@ -1,0 +1,9 @@
+Network,Annotation
+hits,WP4950|16p11 2 distal deletion syndrome|-10.2;R-HSA-9859713|Regulation of the circadian clock|-8.6;R-HSA-68616|Assembly of the ORC complex at the origin of replication|-8.4
+hits_MCODE_ALL,R-HSA-9859713|Regulation of the circadian clock|-17.4;R-HSA-68867|Assembly of the pre-replicative complex|-17.0;R-HSA-68616|Assembly of the ORC complex at the origin of replication|-16.4
+hits_SUB1_MCODE_1,R-HSA-1221632|Meiotic synapsis|-9.0;R-HSA-1500620|Meiosis|-8.1;R-HSA-2559580|Oxidative Stress Induced Senescence|-8.0
+hits_SUB1_MCODE_2,R-HSA-68867|Assembly of the pre-replicative complex|-14.9;R-HSA-69002|DNA Replication Pre-Initiation|-14.5;R-HSA-69306|DNA Replication|-13.7
+hits_SUB1_MCODE_3,R-HSA-6799198|Complex I biogenesis|-13.3;R-HSA-611105|Respiratory electron transport|-11.5;GO:0032981|mitochondrial respiratory chain complex I assembly|-10.9
+hits_SUB1_MCODE_4,R-HSA-9663891|Selective autophagy|-12.7;R-HSA-1632852|Macroautophagy|-11.7;R-HSA-9612973|Autophagy|-11.4
+hits_SUB1_MCODE_5,GO:0044057|regulation of system process|-7.0;R-HSA-9855142|Cellular responses to mechanical stimuli|-6.8;GO:0006937|regulation of muscle contraction|-6.1
+hits_SUB1_MCODE_6,CORUM:5450|Mediator complex|-9.2;CORUM:230|Mediator complex|-9.0;GO:0032968|positive regulation of transcription elongation by RNA polymerase II|-8.3

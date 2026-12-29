@@ -1,0 +1,13 @@
+id,label,method,rg,rg_se,rg_p,source
+G738,Coffee difference,ldsc,-0.338028716040258,0.0270771781618168,9.14006605224506e-36,D:/projects/flt_edu/analysis/01_rg/flt_ses_edu/ldsc_hdl_results.csv
+G738,Coffee difference,hdl,-0.333343811941905,0.0172322574152352,2.28225063422568e-83,D:/projects/flt_edu/analysis/01_rg/flt_ses_edu/ldsc_hdl_results.csv
+G740,Coffee with sugar,ldsc,-0.240642467696874,0.0286615455290132,4.61927610232808e-17,D:/projects/flt_edu/analysis/01_rg/flt_ses_edu/ldsc_hdl_results.csv
+G740,Coffee with sugar,hdl,-0.223985055762916,0.0166927581427387,4.73719038143458e-41,D:/projects/flt_edu/analysis/01_rg/flt_ses_edu/ldsc_hdl_results.csv
+G741,Coffee without sugar,ldsc,0.380544535998491,0.0277944122752769,1.1427904964499e-42,D:/projects/flt_edu/analysis/01_rg/flt_ses_edu/ldsc_hdl_results.csv
+G741,Coffee without sugar,hdl,0.382175962402927,0.019028322904289,1.00661673973048e-89,D:/projects/flt_edu/analysis/01_rg/flt_ses_edu/ldsc_hdl_results.csv
+G855,Tea difference,ldsc,-0.343387701553578,0.0307627462452762,6.22500483620231e-29,D:/projects/flt_edu/analysis/01_rg/flt_ses_edu/ldsc_hdl_results.csv
+G855,Tea difference,hdl,-0.344880040799571,0.0202789955772721,7.31723581671519e-65,D:/projects/flt_edu/analysis/01_rg/flt_ses_edu/ldsc_hdl_results.csv
+G857,Tea with sugar,ldsc,-0.241137842381365,0.0321834810624524,6.75241708941088e-14,D:/projects/flt_edu/analysis/01_rg/flt_ses_edu/ldsc_hdl_results.csv
+G857,Tea with sugar,hdl,-0.230734096946883,0.0202513004723012,4.50290982474756e-30,D:/projects/flt_edu/analysis/01_rg/flt_ses_edu/ldsc_hdl_results.csv
+G858,Tea without sugar,ldsc,0.345636525689039,0.0323769179129025,1.32685877098856e-26,D:/projects/flt_edu/analysis/01_rg/flt_ses_edu/ldsc_hdl_results.csv
+G858,Tea without sugar,hdl,0.362056450783132,0.024864388718091,4.95472981759768e-48,D:/projects/flt_edu/analysis/01_rg/flt_ses_edu/ldsc_hdl_results.csv

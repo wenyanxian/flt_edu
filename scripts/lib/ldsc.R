@@ -110,15 +110,15 @@ analyse <- function(fit,groups=drinks){
    add("rg","panel",y,NA_character_,function(R) R["edu",y])
  for(nm in names(groups)){
    a <- groups[[nm]]
-   # 主分析: 不加糖减加糖。与原始 diff 的方向相反，二者量纲不同。
-   add("primary_without_minus_with",nm,a[2],a[1],function(R) R["edu",a[2]]-R["edu",a[1]])
+   # 主分析: 加糖减不加糖。相关系数之差与差值表型的相关系数是两个检验。
+   add("primary_with_minus_without",nm,a[1],a[2],function(R) R["edu",a[1]]-R["edu",a[2]])
    if(length(a)<4){
      if("G854" %in% colnames(S))
        for(y in a) add("partial_sweet",nm,y,"G854",function(R) partial(R,y,"G854"))
      next
    }
-   # 正值表示相对不加糖方向的相关大于最高评分相关，不是绝对值检验。
-   add("secondary_negdiff_minus_max",nm,a[3],a[4],function(R) -R["edu",a[3]]-R["edu",a[4]])
+   # 正值表示相对加糖方向的相关大于最高评分相关，不是绝对值检验。
+   add("secondary_diff_minus_max",nm,a[3],a[4],function(R) R["edu",a[3]]-R["edu",a[4]])
    add("secondary_diff_vs_sweet",nm,a[3],"G854",function(R) R["edu",a[3]]-R["edu","G854"])
    for(y in a[1:3]){
      for(z in c("G854",a[4])){
@@ -130,7 +130,7 @@ analyse <- function(fit,groups=drinks){
  tab <- rbindlist(rows)
  tab[, ':='(label=unname(labels[target]),lo=estimate-qnorm(.975)*se,hi=estimate+qnorm(.975)*se,
             p=2*pnorm(-abs(estimate/se)))]
- tab[,p_adj:=p.adjust(p,if(family[1]=="primary_without_minus_with") "holm" else "BH",n=.N),by=family]
+ tab[,p_adj:=p.adjust(p,if(family[1]=="primary_with_minus_without") "holm" else "BH",n=.N),by=family]
  tab[]
 }
 self_test <- function(){
@@ -144,9 +144,9 @@ self_test <- function(){
  V <- diag(10)*.001
  V[3,9] <- V[9,3] <- .0003
  f <- list(S=S,V=V)
- a <- analyse(f,list(coffee=c("G740","G741")))[family=="primary_without_minus_with"]
- g <- c(-.1,0,-1,0,0,0,0,-.25,1,-.15)
- stopifnot(abs(a$estimate-.5)<1e-8,abs(a$se-sqrt(sum(g*(V%*%g))))<1e-7,
+ a <- analyse(f,list(coffee=c("G740","G741")))[family=="primary_with_minus_without"]
+ g <- -c(-.1,0,-1,0,0,0,0,-.25,1,-.15)
+ stopifnot(abs(a$estimate+.5)<1e-8,abs(a$se-sqrt(sum(g*(V%*%g))))<1e-7,
    abs(partial(S,"G741","G854")-.28/sqrt(.99*.96))<1e-9)
  S[1,1] <- -1
  stopifnot(test_fun(list(S=S,V=V),c("edu","G740"),sum)$status=="invalid_h2_or_covariance")
@@ -158,7 +158,7 @@ self_test <- function(){
  S[2,4] <- S[4,2] <- .3
  test <- analyse(list(S=S,V=diag(sum(lower.tri(S,diag=TRUE)))*.001))
  stopifnot(nrow(test)==35L,all(test$status=="ok"),
-    all(abs(test[family=="primary_without_minus_with",estimate]-.3)<1e-8))
+    all(abs(test[family=="primary_with_minus_without",estimate]+.3)<1e-8))
  message("delta method / partial rg / invalid h2: OK")
 }
 if("--self-test" %in% args){self_test();quit(save="no")}
@@ -221,6 +221,15 @@ run <- function(){
  dir.create(out,recursive=TRUE,showWarnings=FALSE)
  if("--panel" %in% args) return(panel())
  self_test()
+ if("--reuse"%in%args && !pilot){
+   fit <- readRDS(file.path(out,"ldsc_S_V.rds"))
+   stopifnot(identical(colnames(fit$S),ids))
+   tab <- analyse(fit,drinks)
+   fwrite(tab,file.path(out,"specificity_tests.csv"))
+   fwrite(tab[family=="primary_with_minus_without"],file.path(out,"primary.csv"))
+   forest(tab,file.path(out,"specificity.pdf"))
+   return(panel())
+ }
  fun <- engine()
  files <- inputs(ids)
  if(pilot){
@@ -241,8 +250,8 @@ run <- function(){
  fwrite(data.table(id=ids,h2=h,h2_se=se,h2_z=h/se,intercept=diag(fit$I)),file.path(out,"h2_qc.csv"))
  tab <- analyse(fit,if(pilot) list(coffee=drinks$coffee[1:2]) else drinks)
  fwrite(tab,file.path(out,"specificity_tests.csv"))
- fwrite(tab[family=="primary_without_minus_with"],file.path(out,"primary.csv"))
- print(tab[family=="primary_without_minus_with"])
+ fwrite(tab[family=="primary_with_minus_without"],file.path(out,"primary.csv"))
+ print(tab[family=="primary_with_minus_without"])
  forest(tab,file.path(out,"specificity.pdf"))
  writeLines(c(paste("source",if(is.null(attr(fun,"source_path"))) "GenomicSEM" else attr(fun,"source_path")),capture.output(sessionInfo())),file.path(out,"sessionInfo.txt"))
  if(!pilot) panel()

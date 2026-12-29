@@ -1,0 +1,6 @@
+id	file	input_rows	conflicting_ids	before_freq	palindromic_removed	other_freq_excluded	written	freq_source	missing_n
+edu	edu.txt.gz	10980678	0	10980677	0	0	10980677	GWAS	0
+G741	G741.txt.gz	10763429	238	10762901	0	4	10762897	GWAS	0
+G858	G858.txt.gz	10763444	238	10762916	0	4	10762912	GWAS	0
+cog	cog_1000G_EUR_proxy.txt.gz	7301490	0	7301490	1083291	44828	6173371	1000G_EUR_proxy	6173371
+noncog	noncog_1000G_EUR_proxy.txt.gz	7301490	0	7301490	1083291	44828	6173371	1000G_EUR_proxy	6173371

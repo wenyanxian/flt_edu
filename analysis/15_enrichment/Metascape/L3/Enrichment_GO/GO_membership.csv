@@ -1,0 +1,516 @@
+_MEMBER_hits,_LogP_hits,GO,Description,_PATTERN_,_RANK_,GiniIndex
+1,-11,R-HSA-9859713,Regulation of the circadian clock,M1,1,0
+1,-2.9,GO:0031344,regulation of cell projection organization,M1,1,0
+1,-2.7,GO:0120032,regulation of plasma membrane bounded cell projection assembly,M1,1,0
+1,-8.1,R-HSA-201681,TCF dependent signaling in response to WNT,M1,1,0
+1,-3.6,GO:0048167,regulation of synaptic plasticity,M1,1,0
+1,-4,R-HSA-1500931,Cell-Cell communication,M1,1,0
+1,-7.4,R-HSA-9764725,Negative Regulation of CDH1 Gene Transcription,M1,1,0
+1,-2.3,R-HSA-5628897,TP53 Regulates Metabolic Genes,M1,1,0
+1,-2.3,R-HSA-9006934,Signaling by Receptor Tyrosine Kinases,M1,1,0
+1,-2.2,GO:0009749,response to glucose,M1,1,0
+1,-3.1,GO:0021953,central nervous system neuron differentiation,M1,1,0
+1,-2.9,GO:0001101,response to acid chemical,M1,1,0
+1,-7.2,hsa05322,Systemic lupus erythematosus,M1,1,0
+1,-3.4,GO:0034063,cytoplasmic stress granule assembly,M1,1,0
+1,-3.1,R-HSA-381340,Transcriptional regulation of white adipocyte differentiation,M1,1,0
+1,-4.1,GO:0050852,T cell receptor signaling pathway,M1,1,0
+1,-2.5,R-HSA-3108232,SUMO E3 ligases SUMOylate target proteins,M1,1,0
+1,-2.7,GO:0006520,amino acid metabolic process,M1,1,0
+1,-9.4,R-HSA-9943962,"CHD6, CHD7, CHD8, CHD9 subfamily",M1,1,0
+1,-2,hsa05217,Basal cell carcinoma,M1,1,0
+1,-6.6,R-HSA-5250941,Negative epigenetic regulation of rRNA expression,M1,1,0
+1,-2.7,GO:0071345,cellular response to cytokine stimulus,M1,1,0
+1,-2.1,GO:0009219,pyrimidine deoxyribonucleotide metabolic process,M1,1,0
+1,-2.6,GO:0006351,DNA-templated transcription,M1,1,0
+1,-3.8,GO:0051174,regulation of phosphorus metabolic process,M1,1,0
+1,-2.3,GO:0006399,tRNA metabolic process,M1,1,0
+1,-3.3,GO:0031399,regulation of protein modification process,M1,1,0
+1,-7.2,R-HSA-9821993,Replacement of protamines by nucleosomes in the male pronucleus,M1,1,0
+1,-3,R-HSA-948021,Transport to the Golgi and subsequent modification,M1,1,0
+1,-5.6,R-HSA-68875,Mitotic Prophase,M1,1,0
+1,-3.3,GO:0031346,positive regulation of cell projection organization,M1,1,0
+1,-14,WP5381,Smith Magenis and Potocki Lupski syndrome copy number variation,M1,1,0
+1,-5.4,R-HSA-9764274,Regulation of Expression and Function of Type I Classical Cadherins,M1,1,0
+1,-3.5,GO:0060322,head development,M1,1,0
+1,-2.3,GO:0043523,regulation of neuron apoptotic process,M1,1,0
+1,-2.1,R-HSA-380320,Recruitment of NuMA to mitotic centrosomes,M1,1,0
+1,-7,R-HSA-9943965,"CHD3, CHD4, CHD5 subfamily",M1,1,0
+1,-7.4,R-HSA-110330,Recognition and association of DNA glycosylase with site containing an affected purine,M1,1,0
+1,-3.1,hsa00630,Glyoxylate and dicarboxylate metabolism,M1,1,0
+1,-2,GO:0015701,bicarbonate transport,M1,1,0
+1,-2.2,GO:0002456,T cell mediated immunity,M1,1,0
+1,-2.5,WP5124,Alzheimer 39 s disease,M1,1,0
+1,-2.5,GO:0015031,protein transport,M1,1,0
+1,-4.5,GO:0050804,modulation of chemical synaptic transmission,M1,1,0
+1,-2.6,GO:0045981,positive regulation of nucleotide metabolic process,M1,1,0
+1,-2.8,R-HSA-5689901,Metalloprotease DUBs,M1,1,0
+1,-2.1,GO:0140694,membraneless organelle assembly,M1,1,0
+1,-4.6,GO:0010506,regulation of autophagy,M1,1,0
+1,-8.1,R-HSA-73929,"Base-Excision Repair, AP Site Formation",M1,1,0
+1,-3.3,GO:0007215,glutamate receptor signaling pathway,M1,1,0
+1,-2.2,GO:0050808,synapse organization,M1,1,0
+1,-3.7,R-HSA-421270,Cell-cell junction organization,M1,1,0
+1,-4.3,GO:0002768,immune response-regulating cell surface receptor signaling pathway,M1,1,0
+1,-7.4,R-HSA-4839726,Chromatin organization,M1,1,0
+1,-7,R-HSA-9018519,Estrogen-dependent gene expression,M1,1,0
+1,-7.4,R-HSA-73927,Depurination,M1,1,0
+1,-3,WP143,Fatty acid beta oxidation,M1,1,0
+1,-2.1,GO:0006066,alcohol metabolic process,M1,1,0
+1,-4.2,R-HSA-418990,Adherens junctions interactions,M1,1,0
+1,-2.5,GO:0046649,lymphocyte activation,M1,1,0
+1,-2.1,GO:0008219,cell death,M1,1,0
+1,-2.9,GO:0071826,protein-RNA complex organization,M1,1,0
+1,-2,WP3995,Prion disease pathway,M1,1,0
+1,-2,GO:0062237,protein localization to postsynapse,M1,1,0
+1,-8,R-HSA-8878171,Transcriptional regulation by RUNX1,M1,1,0
+1,-4.9,R-HSA-5693567,HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA),M1,1,0
+1,-3.4,hsa04916,Melanogenesis,M1,1,0
+1,-3.3,GO:0060070,canonical Wnt signaling pathway,M1,1,0
+1,-2,GO:0009267,cellular response to starvation,M1,1,0
+1,-2.5,M87,PID LKB1 PATHWAY,M1,1,0
+1,-4.1,hsa05022,Pathways of neurodegeneration - multiple diseases,M1,1,0
+1,-3.6,GO:0071322,cellular response to carbohydrate stimulus,M1,1,0
+1,-3.4,R-HSA-983231,Factors involved in megakaryocyte development and platelet production,M1,1,0
+1,-2.6,hsa05010,Alzheimer disease,M1,1,0
+1,-13,WP5346,8p23 1 copy number variation syndrome,M1,1,0
+1,-7.6,R-HSA-68867,Assembly of the pre-replicative complex,M1,1,0
+1,-2.6,GO:0001934,positive regulation of protein phosphorylation,M1,1,0
+1,-2.5,R-HSA-1632852,Macroautophagy,M1,1,0
+1,-3.3,R-HSA-3214842,HDMs demethylate histones,M1,1,0
+1,-6.5,R-HSA-9932444,ATP-dependent chromatin remodelers,M1,1,0
+1,-4.7,R-HSA-73886,Chromosome Maintenance,M1,1,0
+1,-2.4,M268,PID S1P S1P2 PATHWAY,M1,1,0
+1,-2.6,GO:1900544,positive regulation of purine nucleotide metabolic process,M1,1,0
+1,-2.2,GO:0045599,negative regulation of fat cell differentiation,M1,1,0
+1,-2.3,GO:0051336,regulation of hydrolase activity,M1,1,0
+1,-2.7,M159,PID AMB2 NEUTROPHILS PATHWAY,M1,1,0
+1,-3.4,GO:0008283,cell population proliferation,M1,1,0
+1,-2.9,GO:0031669,cellular response to nutrient levels,M1,1,0
+1,-3.3,GO:0034284,response to monosaccharide,M1,1,0
+1,-2.2,GO:0006611,protein export from nucleus,M1,1,0
+1,-2.3,R-HSA-913531,Interferon Signaling,M1,1,0
+1,-2.1,GO:0019725,cellular homeostasis,M1,1,0
+1,-2.2,GO:0046488,phosphatidylinositol metabolic process,M1,1,0
+1,-2,WP4553,FBXL10 enhancement of MAP ERK signaling in diffuse large B cell lymphoma,M1,1,0
+1,-4.1,GO:0072521,purine-containing compound metabolic process,M1,1,0
+1,-9.7,R-HSA-9616222,Transcriptional regulation of granulopoiesis,M1,1,0
+1,-3.3,GO:0018205,peptidyl-lysine modification,M1,1,0
+1,-9.1,R-HSA-3247509,Chromatin modifying enzymes,M1,1,0
+1,-2.2,GO:0033674,positive regulation of kinase activity,M1,1,0
+1,-8.2,R-HSA-110329,Cleavage of the damaged pyrimidine,M1,1,0
+1,-3,GO:0006220,pyrimidine nucleotide metabolic process,M1,1,0
+1,-4.3,GO:0045637,regulation of myeloid cell differentiation,M1,1,0
+1,-2.4,hsa04714,Thermogenesis,M1,1,0
+1,-2.4,GO:0080135,regulation of cellular response to stress,M1,1,0
+1,-2.3,GO:0009129,pyrimidine nucleoside monophosphate metabolic process,M1,1,0
+1,-2.3,GO:0042327,positive regulation of phosphorylation,M1,1,0
+1,-8.2,R-HSA-110328,Recognition and association of DNA glycosylase with site containing an affected pyrimidine,M1,1,0
+1,-3.2,GO:0048172,regulation of short-term neuronal synaptic plasticity,M1,1,0
+1,-2.8,GO:0043467,regulation of generation of precursor metabolites and energy,M1,1,0
+1,-2.3,R-HSA-3238698,WNT ligand biogenesis and trafficking,M1,1,0
+1,-3.3,GO:0071542,dopaminergic neuron differentiation,M1,1,0
+1,-4.4,GO:0002253,activation of immune response,M1,1,0
+1,-3.5,R-HSA-446203,Asparagine N-linked glycosylation,M1,1,0
+1,-2.2,hsa00601,Glycosphingolipid biosynthesis - lacto and neolacto series,M1,1,0
+1,-4,hsa03440,Homologous recombination,M1,1,0
+1,-4.8,GO:0070647,protein modification by small protein conjugation or removal,M1,1,0
+1,-2.2,R-HSA-983168,Antigen processing: Ubiquitination & Proteasome degradation,M1,1,0
+1,-2.1,GO:0044092,negative regulation of molecular function,M1,1,0
+1,-3.4,R-HSA-5620920,Cargo trafficking to the periciliary membrane,M1,1,0
+1,-2.3,GO:0007416,synapse assembly,M1,1,0
+1,-3.3,GO:0071230,cellular response to amino acid stimulus,M1,1,0
+1,-5.6,hsa04613,Neutrophil extracellular trap formation,M1,1,0
+1,-7.7,R-HSA-9970672,FXIIa activates plasma kallikrein-kinin system,M1,1,0
+1,-7.6,R-HSA-9841922,MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis,M1,1,0
+1,-4.4,GO:0002385,mucosal immune response,M1,1,0
+1,-5.8,R-HSA-9937848,CHD chromatin remodelers,M1,1,0
+1,-5.1,R-HSA-9759476,Regulation of Homotypic Cell-Cell Adhesion,M1,1,0
+1,-2.3,GO:0062012,regulation of small molecule metabolic process,M1,1,0
+1,-8.7,R-HSA-9821002,Chromatin modifications during the maternal to zygotic transition (MZT),M1,1,0
+1,-8.2,R-HSA-1912408,Pre-NOTCH Transcription and Translation,M1,1,0
+1,-2.5,R-HSA-9659379,Sensory processing of sound,M1,1,0
+1,-2.4,GO:0002694,regulation of leukocyte activation,M1,1,0
+1,-2.4,GO:0033123,positive regulation of purine nucleotide catabolic process,M1,1,0
+1,-2.9,GO:0042325,regulation of phosphorylation,M1,1,0
+1,-6.7,R-HSA-9843940,Regulation of endogenous retroelements by KRAB-ZFP proteins,M1,1,0
+1,-2.4,GO:0001932,regulation of protein phosphorylation,M1,1,0
+1,-7.1,R-HSA-9918481,Dengue Virus-Host Interactions,M1,1,0
+1,-2.3,R-HSA-9660826,Purinergic signaling in leishmaniasis infection,M1,1,0
+1,-5.9,R-HSA-5688426,Deubiquitination,M1,1,0
+1,-7.5,R-HSA-2559582,Senescence-Associated Secretory Phenotype (SASP),M1,1,0
+1,-6.5,R-HSA-5693571,Nonhomologous End-Joining (NHEJ),M1,1,0
+1,-4,GO:0030261,chromosome condensation,M1,1,0
+1,-4.3,R-HSA-1640170,Cell Cycle,M1,1,0
+1,-7.5,R-HSA-389948,Co-inhibition by PD-1,M1,1,0
+1,-9.5,WP4950,16p11 2 distal deletion syndrome,M1,1,0
+1,-8.3,R-HSA-5578749,Transcriptional regulation by small RNAs,M1,1,0
+1,-2.3,GO:0040007,growth,M1,1,0
+1,-4.1,GO:1903578,regulation of ATP metabolic process,M1,1,0
+1,-2.5,R-HSA-1445148,Translocation of SLC2A4 (GLUT4) to the plasma membrane,M1,1,0
+1,-2.4,R-HSA-9933387,"RORA,B,C and NR1D1 (REV-ERBA) regulate gene expression",M1,1,0
+1,-3.9,WP2571,Polycystic kidney disease pathway,M1,1,0
+1,-2.1,WP2355,Corticotropin releasing hormone signaling,M1,1,0
+1,-2.8,GO:0045937,positive regulation of phosphate metabolic process,M1,1,0
+1,-2.2,GO:0009259,ribonucleotide metabolic process,M1,1,0
+1,-2.9,hsa04934,Cushing syndrome,M1,1,0
+1,-4.2,GO:0033121,regulation of purine nucleotide catabolic process,M1,1,0
+1,-6.3,R-HSA-977225,Amyloid fiber formation,M1,1,0
+1,-2.8,GO:0045165,cell fate commitment,M1,1,0
+1,-7.6,R-HSA-9818564,Epigenetic regulation of gene expression by MLL3 and MLL4 complexes,M1,1,0
+1,-6.9,R-HSA-9943411,CHD1 and CHD2 subfamily,M1,1,0
+1,-2.4,GO:0120034,positive regulation of plasma membrane bounded cell projection assembly,M1,1,0
+1,-2.2,GO:0006893,Golgi to plasma membrane transport,M1,1,0
+1,-2,GO:0007283,spermatogenesis,M1,1,0
+1,-2.1,GO:0043277,apoptotic cell clearance,M1,1,0
+1,-3.2,GO:0043200,response to amino acid,M1,1,0
+1,-3.6,R-HSA-442755,Activation of NMDA receptors and postsynaptic events,M1,1,0
+1,-2.3,R-HSA-9664424,Cell recruitment (pro-inflammatory response),M1,1,0
+1,-5.4,hsa05203,Viral carcinogenesis,M1,1,0
+1,-2.3,GO:0007281,germ cell development,M1,1,0
+1,-6.3,R-HSA-9842860,Regulation of endogenous retroelements,M1,1,0
+1,-3.8,GO:0006140,regulation of nucleotide metabolic process,M1,1,0
+1,-8.4,R-HSA-427389,ERCC6 (CSB) and EHMT2 (G9a) positively regulate rRNA expression,M1,1,0
+1,-4,GO:0055086,nucleobase-containing small molecule metabolic process,M1,1,0
+1,-7,GO:0034728,nucleosome organization,M1,1,0
+1,-2.7,GO:0001775,cell activation,M1,1,0
+1,-4.1,R-HSA-8852135,Protein ubiquitination,M1,1,0
+1,-3.9,GO:0006897,endocytosis,M1,1,0
+1,-2.1,hsa00052,Galactose metabolism,M1,1,0
+1,-2.1,GO:0070646,protein modification by small protein removal,M1,1,0
+1,-2.7,GO:1903580,positive regulation of ATP metabolic process,M1,1,0
+1,-9.1,R-HSA-9909649,Regulation of PD-L1(CD274) transcription,M1,1,0
+1,-2.7,R-HSA-112314,Neurotransmitter receptors and postsynaptic signal transmission,M1,1,0
+1,-8.5,R-HSA-9710421,Defective pyroptosis,M1,1,0
+1,-9.3,R-HSA-9609690,HCMV Early Events,M1,1,0
+1,-6,R-HSA-5693565,Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks,M1,1,0
+1,-2,GO:0070936,protein K48-linked ubiquitination,M1,1,0
+1,-2.9,R-HSA-556833,Metabolism of lipids,M1,1,0
+1,-3.9,WP4150,Wnt signaling in kidney disease,M1,1,0
+1,-5.8,GO:0071824,protein-DNA complex organization,M1,1,0
+1,-3.1,GO:0070661,leukocyte proliferation,M1,1,0
+1,-2,GO:0031667,response to nutrient levels,M1,1,0
+1,-2.8,GO:0032535,regulation of cellular component size,M1,1,0
+1,-7.4,WP3391,Senescence associated secretory phenotype SASP,M1,1,0
+1,-2.3,GO:0033500,carbohydrate homeostasis,M1,1,0
+1,-7.3,R-HSA-1500620,Meiosis,M1,1,0
+1,-8.7,R-HSA-912446,Meiotic recombination,M1,1,0
+1,-2.7,WP236,Adipogenesis,M1,1,0
+1,-2.3,R-HSA-400206,Regulation of lipid metabolism by PPARalpha,M1,1,0
+1,-2.7,GO:0099111,microtubule-based transport,M1,1,0
+1,-2.4,R-HSA-422356,Regulation of insulin secretion,M1,1,0
+1,-8.2,R-HSA-73928,Depyrimidination,M1,1,0
+1,-2.9,WP5483,Hallmark of cancer non mutational epigenetic reprogramming,M1,1,0
+1,-6.2,R-HSA-68886,M Phase,M1,1,0
+1,-7.2,R-HSA-9937850,NuRD complex assembly,M1,1,0
+1,-5.2,GO:0002227,innate immune response in mucosa,M1,1,0
+1,-4.7,R-HSA-5689880,Ub-specific processing proteases,M1,1,0
+1,-7.4,R-HSA-774815,Nucleosome assembly,M1,1,0
+1,-6.8,R-HSA-427413,NoRC negatively regulates rRNA expression,M1,1,0
+1,-3.3,GO:0090407,organophosphate biosynthetic process,M1,1,0
+1,-2.4,GO:0097120,receptor localization to synapse,M1,1,0
+1,-3.2,WP710,DNA damage response only ATM dependent,M1,1,0
+1,-2.1,GO:0000578,embryonic axis specification,M1,1,0
+1,-2.1,WP3915,Angiopoietin like protein 8 regulatory pathway,M1,1,0
+1,-9.4,R-HSA-9958957,NAD+ and Sirtuins regulate the circadian clock,M1,1,0
+1,-3.5,WP1982,Sterol regulatory element binding proteins SREBP signaling,M1,1,0
+1,-3.2,GO:0009880,embryonic pattern specification,M1,1,0
+1,-3.1,R-HSA-109582,Hemostasis,M1,1,0
+1,-3,GO:0010970,transport along microtubule,M1,1,0
+1,-5.4,R-HSA-5693606,DNA Double Strand Break Response,M1,1,0
+1,-7.7,R-HSA-171306,Packaging Of Telomere Ends,M1,1,0
+1,-8,R-HSA-5617472,Activation of anterior HOX genes in hindbrain development during early embryogenesis,M1,1,0
+1,-2.2,GO:0012501,programmed cell death,M1,1,0
+1,-2.7,R-HSA-166520,Signaling by NTRKs,M1,1,0
+1,-2.2,R-HSA-9658195,Leishmania infection,M1,1,0
+1,-4.7,R-HSA-5693538,Homology Directed Repair,M1,1,0
+1,-2.5,GO:0045910,negative regulation of DNA recombination,M1,1,0
+1,-3.4,GO:0030901,midbrain development,M1,1,0
+1,-8,WP5565,Transcription activation RNA polymerase I and KAT2A B and inhibition NuRD complex,M1,1,0
+1,-2.3,R-HSA-6811436,COPI-independent Golgi-to-ER retrograde traffic,M1,1,0
+1,-7.5,R-HSA-73772,RNA Polymerase I Promoter Escape,M1,1,0
+1,-2.7,GO:1901699,cellular response to nitrogen compound,M1,1,0
+1,-4.4,R-HSA-9619483,Activation of AMPK downstream of NMDARs,M1,1,0
+1,-3.8,GO:0050790,regulation of catalytic activity,M1,1,0
+1,-6.9,R-HSA-9764560,Regulation of CDH1 Gene Transcription,M1,1,0
+1,-2.3,GO:0048168,regulation of neuronal synaptic plasticity,M1,1,0
+1,-11,R-HSA-9909396,Circadian clock,M1,1,0
+1,-5.1,GO:0040029,epigenetic regulation of gene expression,M1,1,0
+1,-2.6,GO:0016567,protein ubiquitination,M1,1,0
+1,-2.5,GO:0070534,protein K63-linked ubiquitination,M1,1,0
+1,-2.5,GO:0043038,amino acid activation,M1,1,0
+1,-8.5,R-HSA-9609646,HCMV Infection,M1,1,0
+1,-2.2,M77,PID WNT SIGNALING PATHWAY,M1,1,0
+1,-2.2,WP4336,ncRNAs in Wnt signaling in hepatocellular carcinoma,M1,1,0
+1,-8.3,R-HSA-8939236,RUNX1 regulates transcription of genes involved in differentiation of HSCs,M1,1,0
+1,-2.2,WP2272,Pathogenic Escherichia coli infection,M1,1,0
+1,-2.8,R-HSA-9938027,Affinity selection of immunoglobulins,M1,1,0
+1,-3.8,GO:0035418,protein localization to synapse,M1,1,0
+1,-9,GO:0006338,chromatin remodeling,M1,1,0
+1,-3.7,GO:0032446,protein modification by small protein conjugation,M1,1,0
+1,-2.1,R-HSA-168898,Toll-like Receptor Cascades,M1,1,0
+1,-2,GO:0055082,intracellular chemical homeostasis,M1,1,0
+1,-9.2,R-HSA-9645723,Diseases of programmed cell death,M1,1,0
+1,-9.2,R-HSA-73728,RNA Polymerase I Promoter Opening,M1,1,0
+1,-3.6,hsa04921,Oxytocin signaling pathway,M1,1,0
+1,-2.4,GO:0045821,positive regulation of glycolytic process,M1,1,0
+1,-6.9,R-HSA-73894,DNA Repair,M1,1,0
+1,-2.4,WP5426,HDAC6 interactions in the central nervous system,M1,1,0
+1,-2.1,GO:1905897,regulation of response to endoplasmic reticulum stress,M1,1,0
+1,-7.6,GO:0006334,nucleosome assembly,M1,1,0
+1,-9.5,R-HSA-1912422,Pre-NOTCH Expression and Processing,M1,1,0
+1,-7,R-HSA-2559580,Oxidative Stress Induced Senescence,M1,1,0
+1,-3.4,WP1541,Energy metabolism,M1,1,0
+1,-8,R-HSA-5619507,Activation of HOX genes during differentiation,M1,1,0
+1,-4.7,R-HSA-157579,Telomere Maintenance,M1,1,0
+1,-5.8,R-HSA-212165,Epigenetic regulation of gene expression,M1,1,0
+1,-2.8,GO:0000244,spliceosomal tri-snRNP complex assembly,M1,1,0
+1,-2,R-HSA-975871,MyD88 cascade initiated on plasma membrane,M1,1,0
+1,-2.7,WP5492,AMPK regulation of mammary milk protein synthesis,M1,1,0
+1,-8.2,hsa05034,Alcoholism,M1,1,0
+1,-2.1,R-HSA-418360,Platelet calcium homeostasis,M1,1,0
+1,-3,hsa04710,Circadian rhythm,M1,1,0
+1,-2.3,GO:0070201,regulation of establishment of protein localization,M1,1,0
+1,-2.1,GO:0048511,rhythmic process,M1,1,0
+1,-7.8,R-HSA-5250913,Positive epigenetic regulation of rRNA expression,M1,1,0
+1,-2.6,GO:0045663,positive regulation of myoblast differentiation,M1,1,0
+1,-8.8,R-HSA-68616,Assembly of the ORC complex at the origin of replication,M1,1,0
+1,-2,R-HSA-9614085,FOXO-mediated transcription,M1,1,0
+1,-2.8,R-HSA-9975921,Assembly of the 9+0 primary cilium,M1,1,0
+1,-2.7,WP3680,Physico chemical features and toxicity associated pathways,M1,1,0
+1,-2.7,GO:0072657,protein localization to membrane,M1,1,0
+1,-3.8,GO:0043470,regulation of carbohydrate catabolic process,M1,1,0
+1,-4.1,WP4900,Purinergic signaling,M1,1,0
+1,-2.8,GO:0043549,regulation of kinase activity,M1,1,0
+1,-2.1,GO:0045814,"negative regulation of gene expression, epigenetic",M1,1,0
+1,-2,hsa04310,Wnt signaling pathway,M1,1,0
+1,-2.1,GO:0045321,leukocyte activation,M1,1,0
+1,-2.5,GO:0051249,regulation of lymphocyte activation,M1,1,0
+1,-2.9,hsa04211,Longevity regulating pathway,M1,1,0
+1,-2.4,GO:0001678,intracellular glucose homeostasis,M1,1,0
+1,-2.7,WP5474,Catabolism of skeletal muscle in cachexia,M1,1,0
+1,-2.1,M108,PID NETRIN PATHWAY,M1,1,0
+1,-3.2,WP4923,Autophagy,M1,1,0
+1,-2.2,GO:0090313,regulation of protein targeting to membrane,M1,1,0
+1,-2.5,WP2059,Alzheimer 39 s disease and miRNA effects,M1,1,0
+1,-5.1,GO:0016055,Wnt signaling pathway,M1,1,0
+1,-7.7,R-HSA-211000,Gene Silencing by RNA,M1,1,0
+1,-2.4,GO:0030813,positive regulation of nucleotide catabolic process,M1,1,0
+1,-2.5,GO:0072527,pyrimidine-containing compound metabolic process,M1,1,0
+1,-3.3,GO:0006974,DNA damage response,M1,1,0
+1,-3.1,M64,PID S1P S1P4 PATHWAY,M1,1,0
+1,-2.5,R-HSA-449147,Signaling by Interleukins,M1,1,0
+1,-6.1,R-HSA-1221632,Meiotic synapsis,M1,1,0
+1,-2.3,GO:0051276,chromosome organization,M1,1,0
+1,-3.4,M32,PID HDAC CLASSIII PATHWAY,M1,1,0
+1,-7.4,R-HSA-606279,Deposition of new CENPA-containing nucleosomes at the centromere,M1,1,0
+1,-2.7,WP1403,AMP activated protein kinase signaling,M1,1,0
+1,-2,hsa04213,Longevity regulating pathway - multiple species,M1,1,0
+1,-8.1,R-HSA-9909648,Regulation of PD-L1(CD274) expression,M1,1,0
+1,-2.8,WP722,Serotonin HTR1 group and FOS pathway,M1,1,0
+1,-6.3,R-HSA-9006931,Signaling by Nuclear Receptors,M1,1,0
+1,-2.5,GO:0045859,regulation of protein kinase activity,M1,1,0
+1,-2.5,GO:0043039,tRNA aminoacylation,M1,1,0
+1,-2.9,GO:0006366,transcription by RNA polymerase II,M1,1,0
+1,-2.4,R-HSA-5617833,Cilium Assembly,M1,1,0
+1,-2.1,GO:0141137,"positive regulation of gene expression, epigenetic",M1,1,0
+1,-2.9,GO:0006109,regulation of carbohydrate metabolic process,M1,1,0
+1,-9.2,R-HSA-3214847,HATs acetylate histones,M1,1,0
+1,-6.5,R-HSA-73864,RNA Polymerase I Transcription,M1,1,0
+1,-6.5,R-HSA-8939211,ESR-mediated signaling,M1,1,0
+1,-2.2,M55,PID S1P S1P3 PATHWAY,M1,1,0
+1,-3.3,GO:0021544,subpallium development,M1,1,0
+1,-3.9,GO:0065009,regulation of molecular function,M1,1,0
+1,-4.2,WP5526,Age related macular degeneration,M1,1,0
+1,-6.7,R-HSA-69306,DNA Replication,M1,1,0
+1,-2.9,R-HSA-9663891,Selective autophagy,M1,1,0
+1,-8.6,R-HSA-5250924,B-WICH complex positively regulates rRNA expression,M1,1,0
+1,-2.5,WP4874,CAMKK2 pathway,M1,1,0
+1,-3.5,R-HSA-112315,Transmission across Chemical Synapses,M1,1,0
+1,-4.2,GO:0030811,regulation of nucleotide catabolic process,M1,1,0
+1,-6.1,R-HSA-2262752,Cellular responses to stress,M1,1,0
+1,-7.1,R-HSA-9816359,Maternal to zygotic transition (MZT),M1,1,0
+1,-4,R-HSA-438064,Post NMDA receptor activation events,M1,1,0
+1,-2.6,GO:1901652,response to peptide,M1,1,0
+1,-3.5,GO:0030705,cytoskeleton-dependent intracellular transport,M1,1,0
+1,-2.3,R-HSA-9612973,Autophagy,M1,1,0
+1,-2.2,R-HSA-400042,"Adrenaline,noradrenaline inhibits insulin secretion",M1,1,0
+1,-9.3,R-HSA-9940465,ChAHP complex assembly,M1,1,0
+1,-3.1,GO:0035235,ionotropic glutamate receptor signaling pathway,M1,1,0
+1,-2.9,R-HSA-112316,Neuronal System,M1,1,0
+1,-2.8,R-HSA-9938026,Immunoglobulin maturation,M1,1,0
+1,-2.5,GO:0035567,non-canonical Wnt signaling pathway,M1,1,0
+1,-2.1,GO:0006909,phagocytosis,M1,1,0
+1,-2.1,GO:0007032,endosome organization,M1,1,0
+1,-3.2,GO:0007420,brain development,M1,1,0
+1,-2.8,GO:0141124,intracellular signaling cassette,M1,1,0
+1,-2.7,GO:0034097,response to cytokine,M1,1,0
+1,-2.3,WP5495,Targeting YAP in pancreatic ductal adenocarcinoma PDAC,M1,1,0
+1,-6.3,R-HSA-157118,Signaling by NOTCH,M1,1,0
+1,-2.5,R-HSA-9843745,Adipogenesis,M1,1,0
+1,-8.3,R-HSA-9917777,Epigenetic regulation by WDR5-containing histone modifying complexes,M1,1,0
+1,-8.2,R-HSA-9845323,Regulation of endogenous retroelements by Piwi-interacting RNAs (piRNAs),M1,1,0
+1,-7,R-HSA-69002,DNA Replication Pre-Initiation,M1,1,0
+1,-3.6,GO:0042118,endothelial cell activation,M1,1,0
+1,-8.4,R-HSA-212300,PRC2 methylates histones and DNA,M1,1,0
+1,-4.6,GO:0002757,immune response-activating signaling pathway,M1,1,0
+1,-2.2,R-HSA-380972,Energy dependent regulation of mTOR by LKB1-AMPK,M1,1,0
+1,-4.2,GO:0006110,regulation of glycolytic process,M1,1,0
+1,-4,R-HSA-9716542,"Signaling by Rho GTPases, Miro GTPases and RHOBTB3",M1,1,0
+1,-2.7,M237,PID VEGFR1 2 PATHWAY,M1,1,0
+1,-4.5,GO:0099177,regulation of trans-synaptic signaling,M1,1,0
+1,-3.9,GO:0071331,cellular response to hexose stimulus,M1,1,0
+1,-3.7,WP2369,Histone modifications,M1,1,0
+1,-7,R-HSA-195258,RHO GTPase Effectors,M1,1,0
+1,-2.9,GO:1900452,regulation of long-term synaptic depression,M1,1,0
+1,-2.7,GO:0034599,cellular response to oxidative stress,M1,1,0
+1,-7.9,R-HSA-195721,Signaling by WNT,M1,1,0
+1,-2.3,R-HSA-383280,Nuclear Receptor transcription pathway,M1,1,0
+1,-2.3,GO:1901293,nucleoside phosphate biosynthetic process,M1,1,0
+1,-2.1,GO:0006259,DNA metabolic process,M1,1,0
+1,-2.7,WP4540,Hippo signaling regulation,M1,1,0
+1,-3.8,GO:0071326,cellular response to monosaccharide stimulus,M1,1,0
+1,-2.5,GO:0072089,stem cell proliferation,M1,1,0
+1,-5.4,R-HSA-9764265,Regulation of CDH1 Expression and Function,M1,1,0
+1,-2.3,hsa01200,Carbon metabolism,M1,1,0
+1,-3,GO:1902414,protein localization to cell junction,M1,1,0
+1,-6.6,R-HSA-9670095,Inhibition of DNA recombination at telomere,M1,1,0
+1,-2.9,GO:0099545,trans-synaptic signaling by trans-synaptic complex,M1,1,0
+1,-2.1,hsa04140,Autophagy - animal,M1,1,0
+1,-3.1,GO:0120035,regulation of plasma membrane bounded cell projection organization,M1,1,0
+1,-2.6,GO:1990778,protein localization to cell periphery,M1,1,0
+1,-4.9,R-HSA-8866654,E3 ubiquitin ligases ubiquitinate target proteins,M1,1,0
+1,-8.3,R-HSA-8851680,Butyrophilin (BTN) family interactions,M1,1,0
+1,-3.1,GO:0071333,cellular response to glucose stimulus,M1,1,0
+1,-2.2,GO:0050863,regulation of T cell activation,M1,1,0
+1,-3.6,GO:0060284,regulation of cell development,M1,1,0
+1,-8.5,R-HSA-201722,Formation of the beta-catenin:TCF transactivating complex,M1,1,0
+1,-2.4,R-HSA-2990846,SUMOylation,M1,1,0
+1,-3.3,GO:0060071,"Wnt signaling pathway, planar cell polarity pathway",M1,1,0
+1,-4.1,R-HSA-194315,Signaling by Rho GTPases,M1,1,0
+1,-9,R-HSA-5625886,Activated PKN1 stimulates transcription of AR (androgen receptor) regulated genes KLK2 and KLK3,M1,1,0
+1,-2.1,WP4149,White fat cell differentiation,M1,1,0
+1,-2.3,GO:0051338,regulation of transferase activity,M1,1,0
+1,-2.2,GO:0006886,intracellular protein transport,M1,1,0
+1,-2.5,WP5573,Tessadori Bicknell van Haaften syndrome variants nucleosome assembly,M1,1,0
+1,-2.2,GO:0045815,transcription initiation-coupled chromatin remodeling,M1,1,0
+1,-7.5,R-HSA-9610379,HCMV Late Events,M1,1,0
+1,-2.1,R-HSA-9979719,Processing of antigen in germinal center B cells,M1,1,0
+1,-7.6,R-HSA-9851695,Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes,M1,1,0
+1,-3.4,R-HSA-6807878,COPI-mediated anterograde transport,M1,1,0
+1,-2.6,GO:0032012,regulation of ARF protein signal transduction,M1,1,0
+1,-2.4,M141,PID PI3KCI PATHWAY,M1,1,0
+1,-2.1,GO:0045070,positive regulation of viral genome replication,M1,1,0
+1,-2.2,GO:0006984,ER-nucleus signaling pathway,M1,1,0
+1,-3.7,GO:0050778,positive regulation of immune response,M1,1,0
+1,-2.5,GO:0006892,post-Golgi vesicle-mediated transport,M1,1,0
+1,-4.3,R-HSA-69481,G2/M Checkpoints,M1,1,0
+1,-2.7,hsa05410,Hypertrophic cardiomyopathy,M1,1,0
+1,-4.2,GO:0002251,organ or tissue specific immune response,M1,1,0
+1,-5.3,R-HSA-69278,"Cell Cycle, Mitotic",M1,1,0
+1,-2.7,GO:0000966,RNA 5'-end processing,M1,1,0
+1,-2.1,GO:0007623,circadian rhythm,M1,1,0
+1,-2.2,R-HSA-3371497,HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand,M1,1,0
+1,-3.1,GO:0019731,antibacterial humoral response,M1,1,0
+1,-3.3,WP2380,Brain derived neurotrophic factor BDNF signaling,M1,1,0
+1,-3.1,GO:1904948,midbrain dopaminergic neuron differentiation,M1,1,0
+1,-4.3,GO:0043201,response to L-leucine,M1,1,0
+1,-3.7,GO:1903706,regulation of hemopoiesis,M1,1,0
+1,-8.5,R-HSA-2299718,Condensation of Prophase Chromosomes,M1,1,0
+1,-2.2,WP3965,Lipid metabolism pathway,M1,1,0
+1,-6.2,R-HSA-5693607,Processing of DNA double-strand break ends,M1,1,0
+1,-2.7,GO:1905244,regulation of modification of synaptic structure,M1,1,0
+1,-2.3,GO:0048589,developmental growth,M1,1,0
+1,-2.4,GO:0045069,regulation of viral genome replication,M1,1,0
+1,-8.9,R-HSA-427359,SIRT1 negatively regulates rRNA expression,M1,1,0
+1,-8.7,R-HSA-9843970,Regulation of endogenous retroelements by the Human Silencing Hub (HUSH) complex,M1,1,0
+1,-2.7,GO:0008361,regulation of cell size,M1,1,0
+1,-2.7,R-HSA-9662360,Sensory processing of sound by inner hair cells of the cochlea,M1,1,0
+1,-7.5,R-HSA-9940951,Interaction of NuRD complexes with transcription factors,M1,1,0
+1,-2.8,GO:0043085,positive regulation of catalytic activity,M1,1,0
+1,-2.7,hsa04142,Lysosome biogenesis,M1,1,0
+1,-2.7,GO:0009617,response to bacterium,M1,1,0
+1,-5.3,R-HSA-5693532,DNA Double-Strand Break Repair,M1,1,0
+1,-3.4,R-HSA-1852241,Organelle biogenesis and maintenance,M1,1,0
+1,-2.2,GO:1903533,regulation of protein targeting,M1,1,0
+1,-2.6,M103,PID S1P S1P1 PATHWAY,M1,1,0
+1,-2,GO:0099565,"chemical synaptic transmission, postsynaptic",M1,1,0
+1,-5.3,GO:0050851,antigen receptor-mediated signaling pathway,M1,1,0
+1,-4.7,GO:0071233,cellular response to L-leucine,M1,1,0
+1,-8.4,R-HSA-5625740,RHO GTPases activate PKNs,M1,1,0
+1,-3.1,GO:0071229,cellular response to acid chemical,M1,1,0
+1,-3,GO:0009117,nucleotide metabolic process,M1,1,0
+1,-7.4,R-HSA-110331,Cleavage of the damaged purine,M1,1,0
+1,-3.7,GO:0002764,immune response-regulating signaling pathway,M1,1,0
+1,-2.2,GO:0016050,vesicle organization,M1,1,0
+1,-5.3,GO:0002429,immune response-activating cell surface receptor signaling pathway,M1,1,0
+1,-2.6,GO:0060341,regulation of cellular localization,M1,1,0
+1,-3.6,GO:0098657,import into cell,M1,1,0
+1,-6.8,R-HSA-1474165,Reproduction,M1,1,0
+1,-5.8,R-HSA-2559583,Cellular Senescence,M1,1,0
+1,-9.4,R-HSA-8936459,RUNX1 regulates genes involved in megakaryocyte differentiation and platelet function,M1,1,0
+1,-2.3,GO:0051491,positive regulation of filopodium assembly,M1,1,0
+1,-3.9,GO:0006753,nucleoside phosphate metabolic process,M1,1,0
+1,-2.5,WP5366,NF1 copy number variation syndrome,M1,1,0
+1,-2.2,R-HSA-9824443,Parasitic Infection Pathways,M1,1,0
+1,-2.3,GO:1903747,regulation of protein localization to mitochondrion,M1,1,0
+1,-6.3,GO:0065004,protein-DNA complex assembly,M1,1,0
+1,-2.2,GO:0006163,purine nucleotide metabolic process,M1,1,0
+1,-2.8,R-HSA-373080,Class B/2 (Secretin family receptors),M1,1,0
+1,-3.2,GO:0016925,protein sumoylation,M1,1,0
+1,-2.9,R-HSA-199977,ER to Golgi Anterograde Transport,M1,1,0
+1,-3.3,GO:0021756,striatum development,M1,1,0
+1,-6.2,R-HSA-388841,Regulation of T cell activation by CD28 family,M1,1,0
+1,-6.9,R-HSA-9839923,Dengue Virus Infection,M1,1,0
+1,-3.2,GO:0031647,regulation of protein stability,M1,1,0
+1,-5.3,R-HSA-69473,G2/M DNA damage checkpoint,M1,1,0
+1,-2.6,GO:0046651,lymphocyte proliferation,M1,1,0
+1,-2.2,GO:0031401,positive regulation of protein modification process,M1,1,0
+1,-3.8,GO:1900542,regulation of purine nucleotide metabolic process,M1,1,0
+1,-2.2,GO:0045087,innate immune response,M1,1,0
+1,-2.6,GO:0032943,mononuclear cell proliferation,M1,1,0
+1,-2.6,WP399,Wnt signaling and pluripotency,M1,1,0
+1,-2.3,GO:0045860,positive regulation of protein kinase activity,M1,1,0
+1,-3.9,GO:0044093,positive regulation of molecular function,M1,1,0
+1,-7.9,WP5567,Telomere end packaging and neurodevelopmental disorders,M1,1,0
+1,-3,GO:0062197,cellular response to chemical stress,M1,1,0
+1,-2.1,hsa04730,Long-term depression,M1,1,0
+1,-3.5,R-HSA-3214841,PKMTs methylate histone lysines,M1,1,0
+1,-8.4,R-HSA-3214815,HDACs deacetylate histones,M1,1,0
+1,-5,R-HSA-3214858,RMTs methylate histone arginines,M1,1,0
+1,-2.9,WP4542,Leukocyte intrinsic Hippo pathway functions,M1,1,0
+1,-2.5,GO:0006915,apoptotic process,M1,1,0
+1,-2.9,R-HSA-9931509,"Expression of BMAL (ARNTL), CLOCK, and NPAS2",M1,1,0
+1,-2.3,GO:0035590,purinergic nucleotide receptor signaling pathway,M1,1,0
+1,-2.4,M136,PID FOXO PATHWAY,M1,1,0
+1,-6.5,R-HSA-73884,Base Excision Repair,M1,1,0
+1,-2.1,GO:1903539,protein localization to postsynaptic membrane,M1,1,0
+1,-2,R-HSA-168176,Toll Like Receptor 5 (TLR5) Cascade,M1,1,0
+1,-2,GO:0050684,regulation of mRNA processing,M1,1,0
+1,-4.6,WP3651,Pathways affected in adenoid cystic carcinoma,M1,1,0
+1,-2.8,GO:0061644,protein localization to CENP-A containing chromatin,M1,1,0
+1,-3,GO:0022618,protein-RNA complex assembly,M1,1,0
+1,-2.7,R-HSA-8856688,Golgi-to-ER retrograde transport,M1,1,0
+1,-2.2,WP5510,16p12 2 copy number variation syndrome 520kb,M1,1,0
+1,-2,WP4963,p53 transcriptional gene network,M1,1,0
+1,-6.3,R-HSA-2559586,DNA Damage/Telomere Stress Induced Senescence,M1,1,0
+1,-2.2,GO:0008610,lipid biosynthetic process,M1,1,0
+1,-9.1,R-HSA-5334118,DNA methylation,M1,1,0
+1,-3.5,R-HSA-1660517,Synthesis of PIPs at the late endosome membrane,M1,1,0
+1,-2.4,R-HSA-9707616,Heme signaling,M1,1,0
+1,-3.5,GO:0007417,central nervous system development,M1,1,0
+1,-2.2,GO:0060079,excitatory postsynaptic potential,M1,1,0
+1,-2.1,R-HSA-1169410,Antimicrobial mechanism of IFN-stimulated genes,M1,1,0
+1,-2,R-HSA-168142,Toll Like Receptor 10 (TLR10) Cascade,M1,1,0
+1,-3.8,GO:0010507,negative regulation of autophagy,M1,1,0
+1,-2.2,GO:0019693,ribose phosphate metabolic process,M1,1,0
+1,-3.4,R-HSA-446728,Cell junction organization,M1,1,0
+1,-2.9,GO:1990806,ligand-gated ion channel signaling pathway,M1,1,0
+1,-2.4,GO:0050821,protein stabilization,M1,1,0
+1,-2.8,hsa05014,Amyotrophic lateral sclerosis,M1,1,0
+1,-2.9,GO:0009743,response to carbohydrate,M1,1,0
+1,-2.7,GO:0060491,regulation of cell projection assembly,M1,1,0
+1,-3.8,R-HSA-69620,Cell Cycle Checkpoints,M1,1,0
+1,-2.3,R-HSA-1989781,PPARA activates gene expression,M1,1,0
+1,-2.9,hsa04152,AMPK signaling pathway,M1,1,0
+1,-3.4,GO:0009746,response to hexose,M1,1,0

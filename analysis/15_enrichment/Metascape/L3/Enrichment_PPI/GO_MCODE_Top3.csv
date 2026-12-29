@@ -1,0 +1,9 @@
+Network,Annotation
+hits,R-HSA-9859713|Regulation of the circadian clock|-13.4;R-HSA-9909396|Circadian clock|-13.0;R-HSA-3247509|Chromatin modifying enzymes|-11.9
+hits_MCODE_ALL,R-HSA-9859713|Regulation of the circadian clock|-20.1;R-HSA-9909396|Circadian clock|-19.6;R-HSA-8936459|RUNX1 regulates genes involved in megakaryocyte differentiation and platelet function|-19.4
+hits_SUB1_MCODE_1,R-HSA-3247509|Chromatin modifying enzymes|-28.8;R-HSA-4839726|Chromatin organization|-26.7;R-HSA-8936459|RUNX1 regulates genes involved in megakaryocyte differentiation and platelet function|-26.6
+hits_SUB1_MCODE_2,R-HSA-6791226|Major pathway of rRNA processing in the nucleolus and cytosol|-5.4;R-HSA-8953854|Metabolism of RNA|-5.3;R-HSA-8868773|rRNA processing in the nucleus and cytosol|-5.3
+hits_SUB1_MCODE_5,GO:0030261|chromosome condensation|-8.8;GO:0045910|negative regulation of DNA recombination|-8.5;GO:0006334|nucleosome assembly|-7.4
+hits_SUB1_MCODE_6,R-HSA-9663891|Selective autophagy|-7.6;R-HSA-1632852|Macroautophagy|-7.0;R-HSA-9612973|Autophagy|-6.9
+hits_SUB1_MCODE_9,R-HSA-6807878|COPI-mediated anterograde transport|-7.4;R-HSA-8856688|Golgi-to-ER retrograde transport|-7.1;R-HSA-199977|ER to Golgi Anterograde Transport|-6.9
+hits_SUB1_MCODE_10,GO:0009062|fatty acid catabolic process|-7.8;GO:0072329|monocarboxylic acid catabolic process|-7.4;GO:0046395|carboxylic acid catabolic process|-6.4

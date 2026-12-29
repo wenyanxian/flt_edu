@@ -12,7 +12,10 @@ if(mode=="main"){
  exposures <- "edu"
 }else if(mode=="alternative"){
  exposures <- c("edu_age","edu_degree")
- f <- fit5(new5(c(exposures,traits)),"ukb_alternatives")
+ if("--reuse"%in%commandArgs(TRUE)){
+   f <- readRDS(file.path(dest,"ukb_alternatives.rds"))
+   check5(f,c(exposures,traits))
+ } else f <- fit5(new5(c(exposures,traits)),"ukb_alternatives")
 }else{
  exposures <- "edu_ext"
  files <- external5(traits)
@@ -32,27 +35,26 @@ for(x in exposures)for(y in targets){
    residual_var_education=left,near_dependency=left<.05||min(e)<.01,
    beta_cog=w[1],beta_noncog=w[2])
  # Direct signed contrasts require only the drink and both components.
- # Positive aligned_direct means stronger NonCog association in the hypothesized direction.
- sign_y <- if(y%in%c("G741","G858"))1 else -1
+ # Preserve the original phenotype orientation for signed contrasts.
  functions <- list(
   rg_cog=function(B)B[y,"cog"],
   rg_noncog=function(B)B[y,"noncog"],
-  aligned_direct=function(B)sign_y*(B[y,"noncog"]-B[y,"cog"]),
+  signed_direct=function(B)(B[y,"noncog"]-B[y,"cog"]),
   raw=function(B)B[x,y],
   adjust_cog=function(B)partial5(B,x,y,"cog"),
   adjust_noncog=function(B)partial5(B,x,y,"noncog"),
-  aligned_attenuation=function(B)sign_y*(partial5(B,x,y,"cog")-partial5(B,x,y,"noncog")),
+  signed_partial_difference=function(B)(partial5(B,x,y,"cog")-partial5(B,x,y,"noncog")),
   projection_cog=function(B)solve(B[parts,parts],B[parts,x])[1]*B["cog",y],
   projection_noncog=function(B)solve(B[parts,parts],B[parts,x])[2]*B["noncog",y],
   residual_cov=function(B)B[x,y]-sum(solve(B[parts,parts],B[parts,x])*B[parts,y]),
-  aligned_projection_diff=function(B){
+  signed_projection_diff=function(B){
     u <- solve(B[parts,parts],B[parts,x])*B[parts,y]
-    sign_y*(u[2]-u[1])
+    (u[2]-u[1])
   })
  for(k in names(functions)){
-   independent_x <- k%in%c("rg_cog","rg_noncog","aligned_direct")
+   independent_x <- k%in%c("rg_cog","rg_noncog","signed_direct")
    if(independent_x&&x!=exposures[1])next
-   need <- switch(k,rg_cog=c(y,"cog"),rg_noncog=c(y,"noncog"),aligned_direct=c(y,parts),
+   need <- switch(k,rg_cog=c(y,"cog"),rg_noncog=c(y,"noncog"),signed_direct=c(y,parts),
      raw=c(x,y),adjust_cog=c(x,y,"cog"),adjust_noncog=c(x,y,"noncog"),xyz)
    t <- test_fun(f,need,functions[[k]])
    rows[[length(rows)+1L]] <- cbind(data.table(panel=if(independent_x)"components_only" else x,
@@ -61,7 +63,7 @@ for(x in exposures)for(y in targets){
 }
 save5(rbindlist(qc),"dependency_qc")
 ans <- finish5(rows,"decomposition")
-print(ans[family%in%c("aligned_direct","aligned_attenuation"),.(panel,trait,estimate,se,q,status)])
+print(ans[family%in%c("signed_direct","signed_partial_difference"),.(panel,trait,estimate,se,q,status)])
 # No EA residual correlation after conditioning jointly on Cog and NonCog:
 # the denominator is almost zero by construction.
 if(mode=="main"){

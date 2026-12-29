@@ -5,8 +5,10 @@ bar <- "#E3EAF0"; ink <- "#192329"
 pal <- colorRampPalette(c("#29365F","#80ACD3","#FFFFFF","#EA8582","#852121"))(201)
 px <- function(x) unit(x,"bigpts")
 py <- function(y) unit(1,"npc")-px(y)
+style_family <- "sans"
+style_size <- identity
 txt <- function(x,y,s,size=9,align="centre",bold=FALSE,color=ink,rot=0)
- grid.text(s,px(x),py(y),just=c(align,"centre"),rot=rot,gp=gpar(fontfamily="sans",fontsize=size,fontface=if(bold)2 else 1,col=color,lineheight=.98))
+ grid.text(s,px(x),py(y),just=c(align,"centre"),rot=rot,gp=gpar(fontfamily=style_family,fontsize=style_size(size),fontface=if(bold)2 else 1,col=color,lineheight=.98))
 boxx <- function(x,y,w,h,fill=NA,border=NA,lw=.55)
  grid.rect(px(x),py(y),px(w),px(h),just=c("left","top"),gp=gpar(fill=fill,col=border,lwd=lw))
 ln <- function(x,y,u,v,col=ink,lw=.7,lty=1)
@@ -41,5 +43,5 @@ block <- function(fun,top,h){
  pushViewport(viewport(x=px(0),y=py(top),width=px(720),height=px(h),just=c("left","top")))
  fun();popViewport()
 }
-pref <- c("Coffee, no sugar","Coffee, sugar","Tea, no sugar","Tea, sugar","Coffee difference","Tea difference")
+pref <- c("Unsweetened coffee","Sweetened coffee","Unsweetened tea","Sweetened tea","Coffee difference","Tea difference")
 pcols <- c(blue,green,blue,green,orange,orange)

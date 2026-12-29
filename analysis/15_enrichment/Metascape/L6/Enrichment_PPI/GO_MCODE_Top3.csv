@@ -1,0 +1,6 @@
+Network,Annotation
+hits,R-HSA-9859713|Regulation of the circadian clock|-12.7;R-HSA-9940465|ChAHP complex assembly|-12.0;R-HSA-73728|RNA Polymerase I Promoter Opening|-11.9
+hits_MCODE_ALL,R-HSA-9940465|ChAHP complex assembly|-15.0;R-HSA-73728|RNA Polymerase I Promoter Opening|-14.9;R-HSA-5334118|DNA methylation|-14.9
+hits_SUB1_MCODE_1,R-HSA-9940465|ChAHP complex assembly|-17.5;R-HSA-73728|RNA Polymerase I Promoter Opening|-17.4;R-HSA-5334118|DNA methylation|-17.4
+hits_SUB2_MCODE_2,R-HSA-375276|Peptide ligand-binding receptors|-8.7;GO:0042119|neutrophil activation|-8.7;GO:0036230|granulocyte activation|-8.4
+hits_SUB1_MCODE_3,GO:0006334|nucleosome assembly|-7.4;GO:0034728|nucleosome organization|-7.2;GO:0065004|protein-DNA complex assembly|-6.6

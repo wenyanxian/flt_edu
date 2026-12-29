@@ -1,0 +1,17 @@
+﻿job	service	input	N	perform_MAGMA
+EA_Coffee_PLACOplus_1e-5	FUMA_PLACOplus	D:\projects\flt_edu\analysis\07_placo\PLACOplus\full\edu__G741_FUMA.txt.gz	158240	NO
+EA_Tea_PLACOplus_1e-5	FUMA_PLACOplus	D:\projects\flt_edu\analysis\07_placo\PLACOplus\full\edu__G858_FUMA.txt.gz	158072	NO
+Cog_Coffee_PLACOplus_1e-5	FUMA_PLACOplus	D:\projects\flt_edu\analysis\07_placo\cog\PLACOplus\full\cog__G741_FUMA.txt.gz	158240	NO
+Cog_Tea_PLACOplus_1e-5	FUMA_PLACOplus	D:\projects\flt_edu\analysis\07_placo\cog\PLACOplus\full\cog__G858_FUMA.txt.gz	158072	NO
+NonCog_Coffee_PLACOplus_1e-5	FUMA_PLACOplus	D:\projects\flt_edu\analysis\07_placo\noncog\PLACOplus\full\noncog__G741_FUMA.txt.gz	158240	NO
+NonCog_Tea_PLACOplus_1e-5	FUMA_PLACOplus	D:\projects\flt_edu\analysis\07_placo\noncog\PLACOplus\full\noncog__G858_FUMA.txt.gz	158072	NO
+edu	MAGMA	D:\projects\flt_edu\analysis\08_export\MAGMA_input\edu_GWAS_SNP_P.txt.gz	765283	YES
+edu	SMR	D:\projects\flt_edu\analysis\08_export\SMR_input\edu.txt.gz		
+cog	MAGMA	D:\projects\flt_edu\analysis\08_export\MAGMA_input\cog_GWAS_SNP_P.txt.gz	257700	YES
+cog	SMR	D:\projects\flt_edu\analysis\08_export\SMR_input\cog_1000G_EUR_proxy.txt.gz		
+noncog	MAGMA	D:\projects\flt_edu\analysis\08_export\MAGMA_input\noncog_GWAS_SNP_P.txt.gz	510795	YES
+noncog	SMR	D:\projects\flt_edu\analysis\08_export\SMR_input\noncog_1000G_EUR_proxy.txt.gz		
+G741	MAGMA	D:\projects\flt_edu\analysis\08_export\MAGMA_input\G741_GWAS_SNP_P.txt.gz	158240	YES
+G741	SMR	D:\projects\flt_edu\analysis\08_export\SMR_input\G741.txt.gz		
+G858	MAGMA	D:\projects\flt_edu\analysis\08_export\MAGMA_input\G858_GWAS_SNP_P.txt.gz	158072	YES
+G858	SMR	D:\projects\flt_edu\analysis\08_export\SMR_input\G858.txt.gz		

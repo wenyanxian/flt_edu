@@ -1,0 +1,1399 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<graph label="hits_MCODE_ALL" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cy="http://www.cytoscape.org" xmlns="http://www.cs.rpi.edu/XGMML" >
+  <att name="documentVersion" value="1.1"/>
+  <att name="networkMetadata">
+    <rdf:RDF>
+      <rdf:Description rdf:about="http://www.cytoscape.org/">
+        <dc:type>Protein-Protein Interaction</dc:type>
+        <dc:description>N/A</dc:description>
+        <dc:identifier>N/A</dc:identifier>
+        <dc:date>2026-12-27 22:53:28</dc:date>
+        <dc:title>Cytoscape Network</dc:title>
+        <dc:source>http://www.cytoscape.org/</dc:source>
+        <dc:format>Cytoscape-XGMML</dc:format>
+      </rdf:Description>
+    </rdf:RDF>
+  </att>
+  <att type="string" name="backgroundColor" value="#ffffff"/>
+  <att type="real" name="GRAPH_VIEW_ZOOM" value="1.0"/>
+  <att type="real" name="GRAPH_VIEW_CENTER_X" value="300.0"/>
+  <att type="real" name="GRAPH_VIEW_CENTER_Y" value="300.0"/>
+  <node label="H2AC7" id="1">
+    <att type="string" name="canonicalName" value="H2AC7"/>
+    <att type="string" name="Gene" value="3013"/>
+    <att type="string" name="Symbol" value="H2AC7"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="10"/>
+    <graphics type="CIRCLE" x="375.6804686500314" y="362.8246874242542"/>
+  </node>
+  <node label="MDH2" id="2">
+    <att type="string" name="canonicalName" value="MDH2"/>
+    <att type="string" name="Gene" value="4191"/>
+    <att type="string" name="Symbol" value="MDH2"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="5"/>
+    <graphics type="CIRCLE" x="281.4366396767575" y="347.6334237765019"/>
+  </node>
+  <node label="NSF" id="3">
+    <att type="string" name="canonicalName" value="NSF"/>
+    <att type="string" name="Gene" value="4905"/>
+    <att type="string" name="Symbol" value="NSF"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="4"/>
+    <graphics type="CIRCLE" x="284.2126586345587" y="303.7517565859231"/>
+  </node>
+  <node label="PPIA" id="4">
+    <att type="string" name="canonicalName" value="PPIA"/>
+    <att type="string" name="Gene" value="5478"/>
+    <att type="string" name="Symbol" value="PPIA"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="7"/>
+    <graphics type="CIRCLE" x="383.0475701531577" y="221.09398048155217"/>
+  </node>
+  <node label="RNF4" id="5">
+    <att type="string" name="canonicalName" value="RNF4"/>
+    <att type="string" name="Gene" value="6047"/>
+    <att type="string" name="Symbol" value="RNF4"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="6"/>
+    <graphics type="CIRCLE" x="361.962004467164" y="273.50025051883176"/>
+  </node>
+  <node label="RPL13" id="6">
+    <att type="string" name="canonicalName" value="RPL13"/>
+    <att type="string" name="Gene" value="6137"/>
+    <att type="string" name="Symbol" value="RPL13"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="9"/>
+    <graphics type="CIRCLE" x="154.2518126219644" y="289.26653274468845"/>
+  </node>
+  <node label="IFRD2" id="7">
+    <att type="string" name="canonicalName" value="IFRD2"/>
+    <att type="string" name="Gene" value="7866"/>
+    <att type="string" name="Symbol" value="IFRD2"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="4"/>
+    <graphics type="CIRCLE" x="153.98278025122525" y="345.4436894568996"/>
+  </node>
+  <node label="MAPKAPK3" id="8">
+    <att type="string" name="canonicalName" value="MAPKAPK3"/>
+    <att type="string" name="Gene" value="7867"/>
+    <att type="string" name="Symbol" value="MAPKAPK3"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="3"/>
+    <graphics type="CIRCLE" x="266.27976633054055" y="364.16574786262134"/>
+  </node>
+  <node label="H2BC4" id="9">
+    <att type="string" name="canonicalName" value="H2BC4"/>
+    <att type="string" name="Gene" value="8347"/>
+    <att type="string" name="Symbol" value="H2BC4"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="5"/>
+    <graphics type="CIRCLE" x="321.66185530455004" y="345.8072789214889"/>
+  </node>
+  <node label="OASL" id="10">
+    <att type="string" name="canonicalName" value="OASL"/>
+    <att type="string" name="Gene" value="8638"/>
+    <att type="string" name="Symbol" value="OASL"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="7"/>
+    <graphics type="CIRCLE" x="332.39755700343414" y="177.3899405932287"/>
+  </node>
+  <node label="H2BC11" id="11">
+    <att type="string" name="canonicalName" value="H2BC11"/>
+    <att type="string" name="Gene" value="8970"/>
+    <att type="string" name="Symbol" value="H2BC11"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="10"/>
+    <graphics type="CIRCLE" x="357.5911561064828" y="344.7190469318999"/>
+  </node>
+  <node label="EFTUD2" id="12">
+    <att type="string" name="canonicalName" value="EFTUD2"/>
+    <att type="string" name="Gene" value="9343"/>
+    <att type="string" name="Symbol" value="EFTUD2"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="8"/>
+    <graphics type="CIRCLE" x="419.79790356275174" y="352.7498965637209"/>
+  </node>
+  <node label="HMGN4" id="13">
+    <att type="string" name="canonicalName" value="HMGN4"/>
+    <att type="string" name="Gene" value="10473"/>
+    <att type="string" name="Symbol" value="HMGN4"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="7"/>
+    <graphics type="CIRCLE" x="179.70741435342828" y="385.09158854118846"/>
+  </node>
+  <node label="STAG3" id="14">
+    <att type="string" name="canonicalName" value="STAG3"/>
+    <att type="string" name="Gene" value="10734"/>
+    <att type="string" name="Symbol" value="STAG3"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Seed"/>
+    <att type="integer" name="DEGREE" value="3"/>
+    <graphics type="CIRCLE" x="320.7349027278294" y="349.10590798124065"/>
+  </node>
+  <node label="RSRC1" id="15">
+    <att type="string" name="canonicalName" value="RSRC1"/>
+    <att type="string" name="Gene" value="51319"/>
+    <att type="string" name="Symbol" value="RSRC1"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="7"/>
+    <graphics type="CIRCLE" x="433.6263114235859" y="206.0646179940805"/>
+  </node>
+  <node label="IMP3" id="16">
+    <att type="string" name="canonicalName" value="IMP3"/>
+    <att type="string" name="Gene" value="55272"/>
+    <att type="string" name="Symbol" value="IMP3"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="8"/>
+    <graphics type="CIRCLE" x="379.4381781279134" y="288.01734564404785"/>
+  </node>
+  <node label="MEPCE" id="17">
+    <att type="string" name="canonicalName" value="MEPCE"/>
+    <att type="string" name="Gene" value="56257"/>
+    <att type="string" name="Symbol" value="MEPCE"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="8"/>
+    <graphics type="CIRCLE" x="177.2874972670558" y="162.74044170079875"/>
+  </node>
+  <node label="H2BC12" id="18">
+    <att type="string" name="canonicalName" value="H2BC12"/>
+    <att type="string" name="Gene" value="85236"/>
+    <att type="string" name="Symbol" value="H2BC12"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="10"/>
+    <graphics type="CIRCLE" x="242.31391014565796" y="151.42964130851362"/>
+  </node>
+  <node label="GFM1" id="19">
+    <att type="string" name="canonicalName" value="GFM1"/>
+    <att type="string" name="Gene" value="85476"/>
+    <att type="string" name="Symbol" value="GFM1"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="1"/>
+    <att type="real" name="MCODE_SCORE" value="3.3157894736842106"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="5"/>
+    <graphics type="CIRCLE" x="236.4060580383376" y="206.94607050129537"/>
+  </node>
+  <node label="BARD1" id="20">
+    <att type="string" name="canonicalName" value="BARD1"/>
+    <att type="string" name="Gene" value="580"/>
+    <att type="string" name="Symbol" value="BARD1"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="4"/>
+    <graphics type="CIRCLE" x="200.11526251180578" y="347.4919815261428"/>
+  </node>
+  <node label="H2BC5" id="21">
+    <att type="string" name="canonicalName" value="H2BC5"/>
+    <att type="string" name="Gene" value="3017"/>
+    <att type="string" name="Symbol" value="H2BC5"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="10"/>
+    <graphics type="CIRCLE" x="286.6771699672504" y="430.54215599758027"/>
+  </node>
+  <node label="MCM7" id="22">
+    <att type="string" name="canonicalName" value="MCM7"/>
+    <att type="string" name="Gene" value="4176"/>
+    <att type="string" name="Symbol" value="MCM7"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="5"/>
+    <graphics type="CIRCLE" x="441.9858820508165" y="200.15902430867416"/>
+  </node>
+  <node label="PRKAR2A" id="23">
+    <att type="string" name="canonicalName" value="PRKAR2A"/>
+    <att type="string" name="Gene" value="5576"/>
+    <att type="string" name="Symbol" value="PRKAR2A"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="5"/>
+    <graphics type="CIRCLE" x="337.945508442103" y="297.8775383269956"/>
+  </node>
+  <node label="RAD23A" id="24">
+    <att type="string" name="canonicalName" value="RAD23A"/>
+    <att type="string" name="Gene" value="5886"/>
+    <att type="string" name="Symbol" value="RAD23A"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="4"/>
+    <graphics type="CIRCLE" x="196.11767634537364" y="319.33682461572687"/>
+  </node>
+  <node label="PRDX2" id="25">
+    <att type="string" name="canonicalName" value="PRDX2"/>
+    <att type="string" name="Gene" value="7001"/>
+    <att type="string" name="Symbol" value="PRDX2"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="5"/>
+    <graphics type="CIRCLE" x="371.27878266608354" y="311.5163460586058"/>
+  </node>
+  <node label="KMT2D" id="26">
+    <att type="string" name="canonicalName" value="KMT2D"/>
+    <att type="string" name="Gene" value="8085"/>
+    <att type="string" name="Symbol" value="KMT2D"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Seed"/>
+    <att type="integer" name="DEGREE" value="5"/>
+    <graphics type="CIRCLE" x="446.3560144023388" y="235.37427695841376"/>
+  </node>
+  <node label="H2AC6" id="27">
+    <att type="string" name="canonicalName" value="H2AC6"/>
+    <att type="string" name="Gene" value="8334"/>
+    <att type="string" name="Symbol" value="H2AC6"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="10"/>
+    <graphics type="CIRCLE" x="419.96361022832565" y="405.39489364950066"/>
+  </node>
+  <node label="H3C4" id="28">
+    <att type="string" name="canonicalName" value="H3C4"/>
+    <att type="string" name="Gene" value="8351"/>
+    <att type="string" name="Symbol" value="H3C4"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="7"/>
+    <graphics type="CIRCLE" x="393.1654531554234" y="412.51283832185214"/>
+  </node>
+  <node label="H4C8" id="29">
+    <att type="string" name="canonicalName" value="H4C8"/>
+    <att type="string" name="Gene" value="8365"/>
+    <att type="string" name="Symbol" value="H4C8"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="9"/>
+    <graphics type="CIRCLE" x="187.4641754082692" y="309.806683370127"/>
+  </node>
+  <node label="EIF3B" id="30">
+    <att type="string" name="canonicalName" value="EIF3B"/>
+    <att type="string" name="Gene" value="8662"/>
+    <att type="string" name="Symbol" value="EIF3B"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="4"/>
+    <graphics type="CIRCLE" x="274.56009482321315" y="278.81282011232406"/>
+  </node>
+  <node label="EIF3C" id="31">
+    <att type="string" name="canonicalName" value="EIF3C"/>
+    <att type="string" name="Gene" value="8663"/>
+    <att type="string" name="Symbol" value="EIF3C"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="5"/>
+    <graphics type="CIRCLE" x="295.60769865815985" y="361.8288304063651"/>
+  </node>
+  <node label="PSMD14" id="32">
+    <att type="string" name="canonicalName" value="PSMD14"/>
+    <att type="string" name="Gene" value="10213"/>
+    <att type="string" name="Symbol" value="PSMD14"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="5"/>
+    <graphics type="CIRCLE" x="432.5859901709786" y="294.53127658301923"/>
+  </node>
+  <node label="ORC3" id="33">
+    <att type="string" name="canonicalName" value="ORC3"/>
+    <att type="string" name="Gene" value="23595"/>
+    <att type="string" name="Symbol" value="ORC3"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="4"/>
+    <graphics type="CIRCLE" x="151.21702078606867" y="270.5095477845532"/>
+  </node>
+  <node label="UBL7" id="34">
+    <att type="string" name="canonicalName" value="UBL7"/>
+    <att type="string" name="Gene" value="84993"/>
+    <att type="string" name="Symbol" value="UBL7"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="4"/>
+    <graphics type="CIRCLE" x="416.7918471499926" y="221.30897929011962"/>
+  </node>
+  <node label="H2AZ2" id="35">
+    <att type="string" name="canonicalName" value="H2AZ2"/>
+    <att type="string" name="Gene" value="94239"/>
+    <att type="string" name="Symbol" value="H2AZ2"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="2"/>
+    <att type="real" name="MCODE_SCORE" value="2.9375"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="8"/>
+    <graphics type="CIRCLE" x="424.6556967131162" y="407.32011959587777"/>
+  </node>
+  <node label="NDUFS4" id="36">
+    <att type="string" name="canonicalName" value="NDUFS4"/>
+    <att type="string" name="Gene" value="4724"/>
+    <att type="string" name="Symbol" value="NDUFS4"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="3"/>
+    <att type="real" name="MCODE_SCORE" value="2.0"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="4"/>
+    <graphics type="CIRCLE" x="238.43076405478678" y="267.9778370905855"/>
+  </node>
+  <node label="NDUFV2" id="37">
+    <att type="string" name="canonicalName" value="NDUFV2"/>
+    <att type="string" name="Gene" value="4729"/>
+    <att type="string" name="Symbol" value="NDUFV2"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="3"/>
+    <att type="real" name="MCODE_SCORE" value="2.0"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="4"/>
+    <graphics type="CIRCLE" x="257.51254667962587" y="262.64204195538014"/>
+  </node>
+  <node label="NDUFAF3" id="38">
+    <att type="string" name="canonicalName" value="NDUFAF3"/>
+    <att type="string" name="Gene" value="25915"/>
+    <att type="string" name="Symbol" value="NDUFAF3"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="3"/>
+    <att type="real" name="MCODE_SCORE" value="2.0"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="4"/>
+    <graphics type="CIRCLE" x="338.4324860205626" y="293.6597098901716"/>
+  </node>
+  <node label="NDUFAF5" id="39">
+    <att type="string" name="canonicalName" value="NDUFAF5"/>
+    <att type="string" name="Gene" value="79133"/>
+    <att type="string" name="Symbol" value="NDUFAF5"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="3"/>
+    <att type="real" name="MCODE_SCORE" value="2.0"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="4"/>
+    <graphics type="CIRCLE" x="241.8063741104033" y="163.91038252028218"/>
+  </node>
+  <node label="NDUFAF2" id="40">
+    <att type="string" name="canonicalName" value="NDUFAF2"/>
+    <att type="string" name="Gene" value="91942"/>
+    <att type="string" name="Symbol" value="NDUFAF2"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="3"/>
+    <att type="real" name="MCODE_SCORE" value="2.0"/>
+    <att type="string" name="MCODE_TYPE" value="Seed"/>
+    <att type="integer" name="DEGREE" value="4"/>
+    <graphics type="CIRCLE" x="252.82774182445957" y="364.44429714016275"/>
+  </node>
+  <node label="CACNB3" id="41">
+    <att type="string" name="canonicalName" value="CACNB3"/>
+    <att type="string" name="Gene" value="784"/>
+    <att type="string" name="Symbol" value="CACNB3"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="5"/>
+    <att type="real" name="MCODE_SCORE" value="1.5"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="3"/>
+    <graphics type="CIRCLE" x="237.4887094209556" y="233.04982352122468"/>
+  </node>
+  <node label="PDE4D" id="42">
+    <att type="string" name="canonicalName" value="PDE4D"/>
+    <att type="string" name="Gene" value="5144"/>
+    <att type="string" name="Symbol" value="PDE4D"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="5"/>
+    <att type="real" name="MCODE_SCORE" value="1.5"/>
+    <att type="string" name="MCODE_TYPE" value="Seed"/>
+    <att type="integer" name="DEGREE" value="3"/>
+    <graphics type="CIRCLE" x="339.84243997669364" y="416.1125497696479"/>
+  </node>
+  <node label="CACNA1H" id="43">
+    <att type="string" name="canonicalName" value="CACNA1H"/>
+    <att type="string" name="Gene" value="8912"/>
+    <att type="string" name="Symbol" value="CACNA1H"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="5"/>
+    <att type="real" name="MCODE_SCORE" value="1.5"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="3"/>
+    <graphics type="CIRCLE" x="165.20396412668558" y="159.79885269331788"/>
+  </node>
+  <node label="CACNA2D2" id="44">
+    <att type="string" name="canonicalName" value="CACNA2D2"/>
+    <att type="string" name="Gene" value="9254"/>
+    <att type="string" name="Symbol" value="CACNA2D2"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="5"/>
+    <att type="real" name="MCODE_SCORE" value="1.5"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="3"/>
+    <graphics type="CIRCLE" x="283.42759529145303" y="177.95957068594387"/>
+  </node>
+  <node label="PRKAB1" id="45">
+    <att type="string" name="canonicalName" value="PRKAB1"/>
+    <att type="string" name="Gene" value="5564"/>
+    <att type="string" name="Symbol" value="PRKAB1"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="4"/>
+    <att type="real" name="MCODE_SCORE" value="1.2"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="2"/>
+    <graphics type="CIRCLE" x="318.1429274399807" y="356.4794112883668"/>
+  </node>
+  <node label="PRKAG1" id="46">
+    <att type="string" name="canonicalName" value="PRKAG1"/>
+    <att type="string" name="Gene" value="5571"/>
+    <att type="string" name="Symbol" value="PRKAG1"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="4"/>
+    <att type="real" name="MCODE_SCORE" value="1.2"/>
+    <att type="string" name="MCODE_TYPE" value="Seed"/>
+    <att type="integer" name="DEGREE" value="2"/>
+    <graphics type="CIRCLE" x="203.02726068320032" y="379.3497503107847"/>
+  </node>
+  <node label="DYNLL1" id="47">
+    <att type="string" name="canonicalName" value="DYNLL1"/>
+    <att type="string" name="Gene" value="8655"/>
+    <att type="string" name="Symbol" value="DYNLL1"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="4"/>
+    <att type="real" name="MCODE_SCORE" value="1.2"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="4"/>
+    <graphics type="CIRCLE" x="275.4990562472712" y="286.38513630540115"/>
+  </node>
+  <node label="TUBA1B" id="48">
+    <att type="string" name="canonicalName" value="TUBA1B"/>
+    <att type="string" name="Gene" value="10376"/>
+    <att type="string" name="Symbol" value="TUBA1B"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="4"/>
+    <att type="real" name="MCODE_SCORE" value="1.2"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="2"/>
+    <graphics type="CIRCLE" x="348.2171102546978" y="269.87379969527416"/>
+  </node>
+  <node label="TUBA1C" id="49">
+    <att type="string" name="canonicalName" value="TUBA1C"/>
+    <att type="string" name="Gene" value="84790"/>
+    <att type="string" name="Symbol" value="TUBA1C"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="4"/>
+    <att type="real" name="MCODE_SCORE" value="1.2"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="2"/>
+    <graphics type="CIRCLE" x="239.32545044014466" y="388.51622045286956"/>
+  </node>
+  <node label="MED27" id="50">
+    <att type="string" name="canonicalName" value="MED27"/>
+    <att type="string" name="Gene" value="9442"/>
+    <att type="string" name="Symbol" value="MED27"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="6"/>
+    <att type="real" name="MCODE_SCORE" value="1.0"/>
+    <att type="string" name="MCODE_TYPE" value="Seed"/>
+    <att type="integer" name="DEGREE" value="2"/>
+    <graphics type="CIRCLE" x="181.95937742499447" y="256.0374224318764"/>
+  </node>
+  <node label="MED8" id="51">
+    <att type="string" name="canonicalName" value="MED8"/>
+    <att type="string" name="Gene" value="112950"/>
+    <att type="string" name="Symbol" value="MED8"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="6"/>
+    <att type="real" name="MCODE_SCORE" value="1.0"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="2"/>
+    <graphics type="CIRCLE" x="212.72802381153917" y="377.43470025007355"/>
+  </node>
+  <node label="MED19" id="52">
+    <att type="string" name="canonicalName" value="MED19"/>
+    <att type="string" name="Gene" value="219541"/>
+    <att type="string" name="Symbol" value="MED19"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="6"/>
+    <att type="real" name="MCODE_SCORE" value="1.0"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="2"/>
+    <graphics type="CIRCLE" x="368.90616923698605" y="418.5806215963693"/>
+  </node>
+  <node label="ADRA2C" id="53">
+    <att type="string" name="canonicalName" value="ADRA2C"/>
+    <att type="string" name="Gene" value="152"/>
+    <att type="string" name="Symbol" value="ADRA2C"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="7"/>
+    <att type="real" name="MCODE_SCORE" value="1.0"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="2"/>
+    <graphics type="CIRCLE" x="353.79548903076955" y="164.53344116778115"/>
+  </node>
+  <node label="CISH" id="54">
+    <att type="string" name="canonicalName" value="CISH"/>
+    <att type="string" name="Gene" value="1154"/>
+    <att type="string" name="Symbol" value="CISH"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="7"/>
+    <att type="real" name="MCODE_SCORE" value="1.0"/>
+    <att type="string" name="MCODE_TYPE" value="Seed"/>
+    <att type="integer" name="DEGREE" value="2"/>
+    <graphics type="CIRCLE" x="449.8682609701244" y="322.21630410905976"/>
+  </node>
+  <node label="NMUR2" id="55">
+    <att type="string" name="canonicalName" value="NMUR2"/>
+    <att type="string" name="Gene" value="56923"/>
+    <att type="string" name="Symbol" value="NMUR2"/>
+    <att type="integer" name="MCODE_CLUSTER_ID" value="7"/>
+    <att type="real" name="MCODE_SCORE" value="1.0"/>
+    <att type="string" name="MCODE_TYPE" value="Clustered"/>
+    <att type="integer" name="DEGREE" value="2"/>
+    <graphics type="CIRCLE" x="200.71246914981225" y="235.9883281584714"/>
+  </node>
+  <edge label="10213 (pp) 5576" source="32" target="23">
+    <att type="string" name="canonicalName" value="10213 (pp) 5576"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="10213 (pp) 5886" source="32" target="24">
+    <att type="string" name="canonicalName" value="10213 (pp) 5886"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="615"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.599,textmining:0.574,coexpression:0.176&quot;, &quot;InWeb_IM&quot;: &quot;experimental&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;35530310,19013454&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 615, &quot;String_Score_Combined&quot;: 865}"/>
+  </edge>
+  <edge label="10213 (pp) 84993" source="32" target="34">
+    <att type="string" name="canonicalName" value="10213 (pp) 84993"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="205"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.171,textmining:0.076,coexpression:0.071&quot;, &quot;String_Score_Physical&quot;: 205, &quot;String_Score_Combined&quot;: 317}"/>
+  </edge>
+  <edge label="10213 (pp) 8662" source="32" target="30">
+    <att type="string" name="canonicalName" value="10213 (pp) 8662"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="311"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;coexpression:0.332,experiments:0.283,textmining:0.220&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;String_Score_Physical&quot;: 311, &quot;String_Score_Combined&quot;: 641}"/>
+  </edge>
+  <edge label="10213 (pp) 8663" source="32" target="31">
+    <att type="string" name="canonicalName" value="10213 (pp) 8663"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="309"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.281,textmining:0.200,coexpression:0.158&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;String_Score_Physical&quot;: 309, &quot;String_Score_Combined&quot;: 535}"/>
+  </edge>
+  <edge label="10376 (pp) 84790" source="48" target="49">
+    <att type="string" name="canonicalName" value="10376 (pp) 84790"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="865"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.776,coexpression:0.760,textmining:0.526,database:0.374,cooccurrence:0.006&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;41387687,36652389,36479438,34349018,33961781,28514442,26496610,22939629&quot;, &quot;BioGrid_Type&quot;: &quot;Cross-Linking-MS (XL-MS),Co-fractionation,Affinity Capture-MS&quot;, &quot;BioGrid_Score&quot;: &quot;0.996115761,0.785,0.998598755&quot;, &quot;String_Score_Physical&quot;: 865, &quot;String_Score_Combined&quot;: 984}"/>
+  </edge>
+  <edge label="10376 (pp) 8655" source="48" target="47">
+    <att type="string" name="canonicalName" value="10376 (pp) 8655"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="294"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.264,coexpression:0.211,textmining:0.124&quot;, &quot;String_Score_Physical&quot;: 294, &quot;String_Score_Combined&quot;: 511}"/>
+  </edge>
+  <edge label="10473 (pp) 51319" source="13" target="15">
+    <att type="string" name="canonicalName" value="10473 (pp) 51319"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="509"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.488,coexpression:0.363,textmining:0.131,neighborhood:0.017&quot;, &quot;String_Score_Physical&quot;: 509, &quot;String_Score_Combined&quot;: 732}"/>
+  </edge>
+  <edge label="10473 (pp) 5478" source="13" target="4">
+    <att type="string" name="canonicalName" value="10473 (pp) 5478"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="189"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.154,coexpression:0.088,textmining:0.009&quot;, &quot;String_Score_Physical&quot;: 189, &quot;String_Score_Combined&quot;: 267}"/>
+  </edge>
+  <edge label="10473 (pp) 55272" source="13" target="16">
+    <att type="string" name="canonicalName" value="10473 (pp) 55272"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="497"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;coexpression:0.593,experiments:0.475,textmining:0.160,neighborhood:0.043&quot;, &quot;String_Score_Physical&quot;: 497, &quot;String_Score_Combined&quot;: 835}"/>
+  </edge>
+  <edge label="10473 (pp) 6137" source="13" target="6">
+    <att type="string" name="canonicalName" value="10473 (pp) 6137"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="688"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.675,coexpression:0.583,textmining:0.130&quot;, &quot;String_Score_Physical&quot;: 688, &quot;String_Score_Combined&quot;: 886}"/>
+  </edge>
+  <edge label="10473 (pp) 85476" source="13" target="19">
+    <att type="string" name="canonicalName" value="10473 (pp) 85476"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="418"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;coexpression:0.401,experiments:0.394,textmining:0.125,neighborhood:0.021&quot;, &quot;String_Score_Physical&quot;: 418, &quot;String_Score_Combined&quot;: 701}"/>
+  </edge>
+  <edge label="10473 (pp) 8638" source="13" target="10">
+    <att type="string" name="canonicalName" value="10473 (pp) 8638"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="297"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.267,coexpression:0.079,textmining:0.013&quot;, &quot;String_Score_Physical&quot;: 297, &quot;String_Score_Combined&quot;: 360}"/>
+  </edge>
+  <edge label="10473 (pp) 9343" source="13" target="12">
+    <att type="string" name="canonicalName" value="10473 (pp) 9343"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="418"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;coexpression:0.412,experiments:0.394,textmining:0.125,neighborhood:0.021&quot;, &quot;String_Score_Physical&quot;: 418, &quot;String_Score_Combined&quot;: 707}"/>
+  </edge>
+  <edge label="10734 (pp) 3013" source="14" target="1">
+    <att type="string" name="canonicalName" value="10734 (pp) 3013"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="518"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479,experiments:0.038,textmining:0.007,coexpression:0.001&quot;, &quot;String_Score_Physical&quot;: 518, &quot;String_Score_Combined&quot;: 522}"/>
+  </edge>
+  <edge label="10734 (pp) 85236" source="14" target="18">
+    <att type="string" name="canonicalName" value="10734 (pp) 85236"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="529"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479,experiments:0.059,coexpression:0.003&quot;, &quot;String_Score_Physical&quot;: 529, &quot;String_Score_Combined&quot;: 531}"/>
+  </edge>
+  <edge label="10734 (pp) 8970" source="14" target="11">
+    <att type="string" name="canonicalName" value="10734 (pp) 8970"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="529"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479,experiments:0.059,coexpression:0.001&quot;, &quot;String_Score_Physical&quot;: 529, &quot;String_Score_Combined&quot;: 530}"/>
+  </edge>
+  <edge label="112950 (pp) 219541" source="51" target="52">
+    <att type="string" name="canonicalName" value="112950 (pp) 219541"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="996"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.982,textmining:0.820,database:0.791,coexpression:0.183&quot;, &quot;InWeb_IM&quot;: &quot;experimental&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;35271311,33961781,28514442,26344197,26186194,24981860,24882805,21729782,15175163,14638676,14576168&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-Western,Affinity Capture-MS,Co-fractionation&quot;, &quot;BioGrid_Score&quot;: &quot;0.99999798,0.999995918,1.0,137.9537639,0.999997395&quot;, &quot;String_Score_Physical&quot;: 996, &quot;String_Score_Combined&quot;: 999}"/>
+  </edge>
+  <edge label="112950 (pp) 9442" source="51" target="50">
+    <att type="string" name="canonicalName" value="112950 (pp) 9442"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="992"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.963,database:0.791,textmining:0.763,coexpression:0.046&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;35271311,26344197,24981860,24882805&quot;, &quot;BioGrid_Type&quot;: &quot;Co-fractionation,Affinity Capture-MS,Affinity Capture-Western&quot;, &quot;BioGrid_Score&quot;: &quot;155.2053257,1.0&quot;, &quot;String_Score_Physical&quot;: 992, &quot;String_Score_Combined&quot;: 998}"/>
+  </edge>
+  <edge label="1154 (pp) 152" source="54" target="53">
+    <att type="string" name="canonicalName" value="1154 (pp) 152"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="400"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.374,textmining:0.030&quot;, &quot;String_Score_Physical&quot;: 400, &quot;String_Score_Combined&quot;: 418}"/>
+  </edge>
+  <edge label="1154 (pp) 56923" source="54" target="55">
+    <att type="string" name="canonicalName" value="1154 (pp) 56923"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="400"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.374&quot;, &quot;String_Score_Physical&quot;: 400, &quot;String_Score_Combined&quot;: 400}"/>
+  </edge>
+  <edge label="152 (pp) 56923" source="53" target="55">
+    <att type="string" name="canonicalName" value="152 (pp) 56923"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="219541 (pp) 9442" source="52" target="50">
+    <att type="string" name="canonicalName" value="219541 (pp) 9442"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="996"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.982,textmining:0.946,database:0.791,coexpression:0.045&quot;, &quot;InWeb_IM&quot;: &quot;experimental&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;35271311,33961781,28514442,26344197,26186194,24981860,21729782,15175163,12584197&quot;, &quot;BioGrid_Type&quot;: &quot;Reconstituted Complex,Affinity Capture-MS,Co-fractionation&quot;, &quot;BioGrid_Score&quot;: &quot;0.999999819,1.0,142.5161879,0.999999878,0.999999775&quot;, &quot;String_Score_Physical&quot;: 996, &quot;String_Score_Combined&quot;: 999}"/>
+  </edge>
+  <edge label="23595 (pp) 3017" source="33" target="21">
+    <att type="string" name="canonicalName" value="23595 (pp) 3017"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="513"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479,experiments:0.026,textmining:0.025&quot;, &quot;String_Score_Physical&quot;: 513, &quot;String_Score_Combined&quot;: 525}"/>
+  </edge>
+  <edge label="23595 (pp) 4176" source="33" target="22">
+    <att type="string" name="canonicalName" value="23595 (pp) 4176"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="974"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.928,database:0.635,textmining:0.605,coexpression:0.137&quot;, &quot;InWeb_IM&quot;: &quot;experimental&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;15232106,12614612&quot;, &quot;BioGrid_Type&quot;: &quot;Two-hybrid,Reconstituted Complex&quot;, &quot;String_Score_Physical&quot;: 974, &quot;String_Score_Combined&quot;: 991}"/>
+  </edge>
+  <edge label="23595 (pp) 8334" source="33" target="27">
+    <att type="string" name="canonicalName" value="23595 (pp) 8334"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="511"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479,experiments:0.023,coexpression:0.016,textmining:0.014&quot;, &quot;String_Score_Physical&quot;: 511, &quot;String_Score_Combined&quot;: 525}"/>
+  </edge>
+  <edge label="23595 (pp) 94239" source="33" target="35">
+    <att type="string" name="canonicalName" value="23595 (pp) 94239"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="530"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479,experiments:0.062,textmining:0.049,coexpression:0.024&quot;, &quot;String_Score_Physical&quot;: 530, &quot;String_Score_Combined&quot;: 564}"/>
+  </edge>
+  <edge label="25915 (pp) 4724" source="38" target="36">
+    <att type="string" name="canonicalName" value="25915 (pp) 4724"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="868"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.831,textmining:0.585,experiments:0.188,coexpression:0.035&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;22939629&quot;, &quot;BioGrid_Type&quot;: &quot;Co-fractionation&quot;, &quot;BioGrid_Score&quot;: &quot;0.828&quot;, &quot;String_Score_Physical&quot;: 868, &quot;String_Score_Combined&quot;: 947}"/>
+  </edge>
+  <edge label="25915 (pp) 4729" source="38" target="37">
+    <att type="string" name="canonicalName" value="25915 (pp) 4729"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="838"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.831,textmining:0.600,coexpression:0.117&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;String_Score_Physical&quot;: 838, &quot;String_Score_Combined&quot;: 942}"/>
+  </edge>
+  <edge label="25915 (pp) 79133" source="38" target="39">
+    <att type="string" name="canonicalName" value="25915 (pp) 79133"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="996"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.994,textmining:0.795,database:0.479,coexpression:0.058&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;24344204&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 996, &quot;String_Score_Combined&quot;: 999}"/>
+  </edge>
+  <edge label="25915 (pp) 91942" source="38" target="40">
+    <att type="string" name="canonicalName" value="25915 (pp) 91942"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="838"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.831,textmining:0.776,coexpression:0.036&quot;, &quot;String_Score_Physical&quot;: 838, &quot;String_Score_Combined&quot;: 965}"/>
+  </edge>
+  <edge label="3013 (pp) 4191" source="1" target="2">
+    <att type="string" name="canonicalName" value="3013 (pp) 4191"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="3013 (pp) 4905" source="1" target="3">
+    <att type="string" name="canonicalName" value="3013 (pp) 4905"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="3013 (pp) 5478" source="1" target="4">
+    <att type="string" name="canonicalName" value="3013 (pp) 5478"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="650"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.635,coexpression:0.011&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;String_Score_Physical&quot;: 650, &quot;String_Score_Combined&quot;: 654}"/>
+  </edge>
+  <edge label="3013 (pp) 55272" source="1" target="16">
+    <att type="string" name="canonicalName" value="3013 (pp) 55272"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="3013 (pp) 56257" source="1" target="17">
+    <att type="string" name="canonicalName" value="3013 (pp) 56257"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="292"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.262&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;29845934&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 292, &quot;String_Score_Combined&quot;: 292}"/>
+  </edge>
+  <edge label="3013 (pp) 7867" source="1" target="8">
+    <att type="string" name="canonicalName" value="3013 (pp) 7867"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="499"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479&quot;, &quot;String_Score_Physical&quot;: 499, &quot;String_Score_Combined&quot;: 499}"/>
+  </edge>
+  <edge label="3013 (pp) 8347" source="1" target="9">
+    <att type="string" name="canonicalName" value="3013 (pp) 8347"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;34535262,34349018,25253489&quot;, &quot;BioGrid_Type&quot;: &quot;Cross-Linking-MS (XL-MS)&quot;}"/>
+  </edge>
+  <edge label="3013 (pp) 85236" source="1" target="18">
+    <att type="string" name="canonicalName" value="3013 (pp) 85236"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="485"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;coexpression:0.384,database:0.374,experiments:0.143,textmining:0.102&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;40593561,36479438,35575683,34349018,25253489&quot;, &quot;BioGrid_Type&quot;: &quot;Cross-Linking-MS (XL-MS)&quot;, &quot;String_Score_Physical&quot;: 485, &quot;String_Score_Combined&quot;: 715}"/>
+  </edge>
+  <edge label="3013 (pp) 8970" source="1" target="11">
+    <att type="string" name="canonicalName" value="3013 (pp) 8970"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="485"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;coexpression:0.427,database:0.374,textmining:0.191,experiments:0.143&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;40593561,36479438,35575683,34349018&quot;, &quot;BioGrid_Type&quot;: &quot;Cross-Linking-MS (XL-MS)&quot;, &quot;String_Score_Physical&quot;: 485, &quot;String_Score_Combined&quot;: 761}"/>
+  </edge>
+  <edge label="3017 (pp) 4176" source="21" target="22">
+    <att type="string" name="canonicalName" value="3017 (pp) 4176"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;functional&quot;, &quot;StringEvidence&quot;: &quot;textmining:0.113,coexpression:0.002&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;String_Score_Combined&quot;: 150, &quot;String_Score_Physical&quot;: 187}"/>
+  </edge>
+  <edge label="3017 (pp) 5576" source="21" target="23">
+    <att type="string" name="canonicalName" value="3017 (pp) 5576"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="3017 (pp) 580" source="21" target="20">
+    <att type="string" name="canonicalName" value="3017 (pp) 580"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="529"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479,textmining:0.080,experiments:0.058,coexpression:0.024&quot;, &quot;String_Score_Physical&quot;: 529, &quot;String_Score_Combined&quot;: 577}"/>
+  </edge>
+  <edge label="3017 (pp) 7001" source="21" target="25">
+    <att type="string" name="canonicalName" value="3017 (pp) 7001"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;functional&quot;, &quot;StringEvidence&quot;: &quot;textmining:0.098,coexpression:0.064&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;String_Score_Combined&quot;: 189, &quot;String_Score_Physical&quot;: 187}"/>
+  </edge>
+  <edge label="3017 (pp) 8085" source="21" target="26">
+    <att type="string" name="canonicalName" value="3017 (pp) 8085"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="593"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479,experiments:0.187,textmining:0.103,coexpression:0.015&quot;, &quot;String_Score_Physical&quot;: 593, &quot;String_Score_Combined&quot;: 640}"/>
+  </edge>
+  <edge label="3017 (pp) 8334" source="21" target="27">
+    <att type="string" name="canonicalName" value="3017 (pp) 8334"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="979"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.966,coexpression:0.815,textmining:0.578,database:0.374&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;40593561,38334954,36479438,35575683&quot;, &quot;BioGrid_Type&quot;: &quot;Cross-Linking-MS (XL-MS)&quot;, &quot;String_Score_Physical&quot;: 979, &quot;String_Score_Combined&quot;: 998}"/>
+  </edge>
+  <edge label="3017 (pp) 8351" source="21" target="28">
+    <att type="string" name="canonicalName" value="3017 (pp) 8351"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="183"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;coexpression:0.664,textmining:0.590,experiments:0.148,fusion:0.088&quot;, &quot;String_Score_Physical&quot;: 183, &quot;String_Score_Combined&quot;: 897}"/>
+  </edge>
+  <edge label="3017 (pp) 8365" source="21" target="29">
+    <att type="string" name="canonicalName" value="3017 (pp) 8365"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="831"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.824,coexpression:0.689,textmining:0.325,fusion:0.020&quot;, &quot;String_Score_Physical&quot;: 831, &quot;String_Score_Combined&quot;: 965}"/>
+  </edge>
+  <edge label="3017 (pp) 94239" source="21" target="35">
+    <att type="string" name="canonicalName" value="3017 (pp) 94239"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="639"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479,experiments:0.278,textmining:0.149,coexpression:0.023&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;34349018&quot;, &quot;BioGrid_Type&quot;: &quot;Cross-Linking-MS (XL-MS)&quot;, &quot;String_Score_Physical&quot;: 639, &quot;String_Score_Combined&quot;: 700}"/>
+  </edge>
+  <edge label="4176 (pp) 8334" source="22" target="27">
+    <att type="string" name="canonicalName" value="4176 (pp) 8334"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="4176 (pp) 8365" source="22" target="29">
+    <att type="string" name="canonicalName" value="4176 (pp) 8365"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;functional&quot;, &quot;StringEvidence&quot;: &quot;textmining:0.116,coexpression:0.004&quot;, &quot;InWeb_IM&quot;: &quot;experimental&quot;, &quot;String_Score_Combined&quot;: 156, &quot;String_Score_Physical&quot;: 187}"/>
+  </edge>
+  <edge label="4176 (pp) 94239" source="22" target="35">
+    <att type="string" name="canonicalName" value="4176 (pp) 94239"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;functional&quot;, &quot;StringEvidence&quot;: &quot;coexpression:0.351,textmining:0.212&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;String_Score_Combined&quot;: 509, &quot;String_Score_Physical&quot;: 187}"/>
+  </edge>
+  <edge label="4191 (pp) 56257" source="2" target="17">
+    <att type="string" name="canonicalName" value="4191 (pp) 56257"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="292"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.262,coexpression:0.041&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;29845934&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 292, &quot;String_Score_Combined&quot;: 320}"/>
+  </edge>
+  <edge label="4191 (pp) 8347" source="2" target="9">
+    <att type="string" name="canonicalName" value="4191 (pp) 8347"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="4191 (pp) 85236" source="2" target="18">
+    <att type="string" name="canonicalName" value="4191 (pp) 85236"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="4191 (pp) 8970" source="2" target="11">
+    <att type="string" name="canonicalName" value="4191 (pp) 8970"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="4724 (pp) 4729" source="36" target="37">
+    <att type="string" name="canonicalName" value="4724 (pp) 4729"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="999"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.999,coexpression:0.977,textmining:0.974,database:0.966&quot;, &quot;InWeb_IM&quot;: &quot;experimental&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;40437099,33961781,24344204&quot;, &quot;BioGrid_Type&quot;: &quot;Co-fractionation,Affinity Capture-MS&quot;, &quot;BioGrid_Score&quot;: &quot;0.999999118&quot;, &quot;String_Score_Physical&quot;: 999, &quot;String_Score_Combined&quot;: 999}"/>
+  </edge>
+  <edge label="4724 (pp) 79133" source="36" target="39">
+    <att type="string" name="canonicalName" value="4724 (pp) 79133"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="499"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;textmining:0.806,database:0.479,coexpression:0.121&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;String_Score_Physical&quot;: 499, &quot;String_Score_Combined&quot;: 914}"/>
+  </edge>
+  <edge label="4724 (pp) 91942" source="36" target="40">
+    <att type="string" name="canonicalName" value="4724 (pp) 91942"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="966"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.933,textmining:0.857,experiments:0.486,coexpression:0.265&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;String_Score_Physical&quot;: 966, &quot;String_Score_Combined&quot;: 996}"/>
+  </edge>
+  <edge label="4729 (pp) 79133" source="37" target="39">
+    <att type="string" name="canonicalName" value="4729 (pp) 79133"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="499"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;textmining:0.719,database:0.479,coexpression:0.127&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;String_Score_Physical&quot;: 499, &quot;String_Score_Combined&quot;: 877}"/>
+  </edge>
+  <edge label="4729 (pp) 91942" source="37" target="40">
+    <att type="string" name="canonicalName" value="4729 (pp) 91942"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="954"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.831,textmining:0.816,experiments:0.717,coexpression:0.135&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;33961781&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;BioGrid_Score&quot;: &quot;0.995501826&quot;, &quot;String_Score_Physical&quot;: 954, &quot;String_Score_Combined&quot;: 992}"/>
+  </edge>
+  <edge label="4905 (pp) 8347" source="3" target="9">
+    <att type="string" name="canonicalName" value="4905 (pp) 8347"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="4905 (pp) 85236" source="3" target="18">
+    <att type="string" name="canonicalName" value="4905 (pp) 85236"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="4905 (pp) 8970" source="3" target="11">
+    <att type="string" name="canonicalName" value="4905 (pp) 8970"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="51319 (pp) 55272" source="15" target="16">
+    <att type="string" name="canonicalName" value="51319 (pp) 55272"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="461"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.438,coexpression:0.375,textmining:0.059,neighborhood:0.030&quot;, &quot;String_Score_Physical&quot;: 461, &quot;String_Score_Combined&quot;: 692}"/>
+  </edge>
+  <edge label="51319 (pp) 6137" source="15" target="6">
+    <att type="string" name="canonicalName" value="51319 (pp) 6137"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="839"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.832,coexpression:0.815,textmining:0.200&quot;, &quot;String_Score_Physical&quot;: 839, &quot;String_Score_Combined&quot;: 976}"/>
+  </edge>
+  <edge label="51319 (pp) 7866" source="15" target="7">
+    <att type="string" name="canonicalName" value="51319 (pp) 7866"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="477"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.455,coexpression:0.007&quot;, &quot;String_Score_Physical&quot;: 477, &quot;String_Score_Combined&quot;: 480}"/>
+  </edge>
+  <edge label="51319 (pp) 85476" source="15" target="19">
+    <att type="string" name="canonicalName" value="51319 (pp) 85476"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="398"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;coexpression:0.387,experiments:0.373,textmining:0.084,neighborhood:0.018&quot;, &quot;String_Score_Physical&quot;: 398, &quot;String_Score_Combined&quot;: 668}"/>
+  </edge>
+  <edge label="51319 (pp) 8638" source="15" target="10">
+    <att type="string" name="canonicalName" value="51319 (pp) 8638"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="416"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.391,coexpression:0.105,textmining:0.026&quot;, &quot;String_Score_Physical&quot;: 416, &quot;String_Score_Combined&quot;: 491}"/>
+  </edge>
+  <edge label="51319 (pp) 9343" source="15" target="12">
+    <att type="string" name="canonicalName" value="51319 (pp) 9343"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="398"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.373,coexpression:0.367,textmining:0.084,neighborhood:0.018&quot;, &quot;String_Score_Physical&quot;: 398, &quot;String_Score_Combined&quot;: 658}"/>
+  </edge>
+  <edge label="5144 (pp) 784" source="42" target="41">
+    <att type="string" name="canonicalName" value="5144 (pp) 784"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="540"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.520,textmining:0.040&quot;, &quot;String_Score_Physical&quot;: 540, &quot;String_Score_Combined&quot;: 558}"/>
+  </edge>
+  <edge label="5144 (pp) 8912" source="42" target="43">
+    <att type="string" name="canonicalName" value="5144 (pp) 8912"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="540"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.520,textmining:0.029,coexpression:0.003&quot;, &quot;String_Score_Physical&quot;: 540, &quot;String_Score_Combined&quot;: 554}"/>
+  </edge>
+  <edge label="5144 (pp) 9254" source="42" target="44">
+    <att type="string" name="canonicalName" value="5144 (pp) 9254"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="540"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.520,textmining:0.064,coexpression:0.024&quot;, &quot;String_Score_Physical&quot;: 540, &quot;String_Score_Combined&quot;: 579}"/>
+  </edge>
+  <edge label="5478 (pp) 56257" source="4" target="17">
+    <att type="string" name="canonicalName" value="5478 (pp) 56257"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="410"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.386,textmining:0.087,coexpression:0.008&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;29845934&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 410, &quot;String_Score_Combined&quot;: 466}"/>
+  </edge>
+  <edge label="5478 (pp) 6047" source="4" target="5">
+    <att type="string" name="canonicalName" value="5478 (pp) 6047"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="292"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.262,coexpression:0.016&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;29180619&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 292, &quot;String_Score_Combined&quot;: 303}"/>
+  </edge>
+  <edge label="5478 (pp) 85236" source="4" target="18">
+    <att type="string" name="canonicalName" value="5478 (pp) 85236"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;41387687&quot;, &quot;BioGrid_Type&quot;: &quot;Cross-Linking-MS (XL-MS)&quot;}"/>
+  </edge>
+  <edge label="5478 (pp) 8970" source="4" target="11">
+    <att type="string" name="canonicalName" value="5478 (pp) 8970"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;41387687&quot;, &quot;BioGrid_Type&quot;: &quot;Cross-Linking-MS (XL-MS)&quot;}"/>
+  </edge>
+  <edge label="5478 (pp) 9343" source="4" target="12">
+    <att type="string" name="canonicalName" value="5478 (pp) 9343"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="970"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.896,database:0.708,textmining:0.227,coexpression:0.191&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;28515276&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 970, &quot;String_Score_Combined&quot;: 981}"/>
+  </edge>
+  <edge label="55272 (pp) 6137" source="16" target="6">
+    <att type="string" name="canonicalName" value="55272 (pp) 6137"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="849"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.843,coexpression:0.830,textmining:0.151&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;33961781&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;BioGrid_Score&quot;: &quot;0.998624472&quot;, &quot;String_Score_Physical&quot;: 849, &quot;String_Score_Combined&quot;: 978}"/>
+  </edge>
+  <edge label="55272 (pp) 7866" source="16" target="7">
+    <att type="string" name="canonicalName" value="55272 (pp) 7866"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="465"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.442,coexpression:0.075&quot;, &quot;String_Score_Physical&quot;: 465, &quot;String_Score_Combined&quot;: 505}"/>
+  </edge>
+  <edge label="55272 (pp) 85476" source="16" target="19">
+    <att type="string" name="canonicalName" value="55272 (pp) 85476"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="516"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;coexpression:0.600,experiments:0.495,textmining:0.173,neighborhood:0.056&quot;, &quot;String_Score_Physical&quot;: 516, &quot;String_Score_Combined&quot;: 848}"/>
+  </edge>
+  <edge label="55272 (pp) 8638" source="16" target="10">
+    <att type="string" name="canonicalName" value="55272 (pp) 8638"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="311"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.283,coexpression:0.154,textmining:0.035&quot;, &quot;String_Score_Physical&quot;: 311, &quot;String_Score_Combined&quot;: 438}"/>
+  </edge>
+  <edge label="55272 (pp) 9343" source="16" target="12">
+    <att type="string" name="canonicalName" value="55272 (pp) 9343"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="516"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;coexpression:0.602,experiments:0.495,textmining:0.173,neighborhood:0.056&quot;, &quot;String_Score_Physical&quot;: 516, &quot;String_Score_Combined&quot;: 849}"/>
+  </edge>
+  <edge label="5564 (pp) 5571" source="45" target="46">
+    <att type="string" name="canonicalName" value="5564 (pp) 5571"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="999"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;textmining:0.998,experiments:0.995,database:0.896,coexpression:0.394&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;8663446,8621713,33961781,32296183,31900314,28514442,26186194,21988832,20562859,18480843,10698692&quot;, &quot;BioGrid_Type&quot;: &quot;Two-hybrid,Affinity Capture-Western,Affinity Capture-MS,Reconstituted Complex&quot;, &quot;BioGrid_Score&quot;: &quot;1.0,0.999999995,0.999999959&quot;, &quot;String_Score_Physical&quot;: 999, &quot;String_Score_Combined&quot;: 999}"/>
+  </edge>
+  <edge label="5564 (pp) 8655" source="45" target="47">
+    <att type="string" name="canonicalName" value="5564 (pp) 8655"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="499"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479,coexpression:0.013,textmining:0.011&quot;, &quot;String_Score_Physical&quot;: 499, &quot;String_Score_Combined&quot;: 511}"/>
+  </edge>
+  <edge label="5571 (pp) 8655" source="46" target="47">
+    <att type="string" name="canonicalName" value="5571 (pp) 8655"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="513"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479,experiments:0.027,coexpression:0.020,textmining:0.017&quot;, &quot;String_Score_Physical&quot;: 513, &quot;String_Score_Combined&quot;: 531}"/>
+  </edge>
+  <edge label="5576 (pp) 8334" source="23" target="27">
+    <att type="string" name="canonicalName" value="5576 (pp) 8334"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="5576 (pp) 8351" source="23" target="28">
+    <att type="string" name="canonicalName" value="5576 (pp) 8351"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="5576 (pp) 8365" source="23" target="29">
+    <att type="string" name="canonicalName" value="5576 (pp) 8365"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="56257 (pp) 6047" source="17" target="5">
+    <att type="string" name="canonicalName" value="56257 (pp) 6047"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="292"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.262,textmining:0.029,coexpression:0.009&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;29180619&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 292, &quot;String_Score_Combined&quot;: 318}"/>
+  </edge>
+  <edge label="56257 (pp) 6137" source="17" target="6">
+    <att type="string" name="canonicalName" value="56257 (pp) 6137"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="292"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.262,coexpression:0.019&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;29845934&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 292, &quot;String_Score_Combined&quot;: 305}"/>
+  </edge>
+  <edge label="56257 (pp) 85236" source="17" target="18">
+    <att type="string" name="canonicalName" value="56257 (pp) 85236"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="292"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.262,textmining:0.052,coexpression:0.008&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;29845934&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 292, &quot;String_Score_Combined&quot;: 334}"/>
+  </edge>
+  <edge label="56257 (pp) 8970" source="17" target="11">
+    <att type="string" name="canonicalName" value="56257 (pp) 8970"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="292"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.262,textmining:0.052,coexpression:0.003&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;29845934&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 292, &quot;String_Score_Combined&quot;: 331}"/>
+  </edge>
+  <edge label="56257 (pp) 9343" source="17" target="12">
+    <att type="string" name="canonicalName" value="56257 (pp) 9343"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="420"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.396,textmining:0.076,coexpression:0.018&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;29845934,17643375&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;BioGrid_Score&quot;: &quot;0.999967&quot;, &quot;String_Score_Physical&quot;: 420, &quot;String_Score_Combined&quot;: 474}"/>
+  </edge>
+  <edge label="580 (pp) 8334" source="20" target="27">
+    <att type="string" name="canonicalName" value="580 (pp) 8334"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="949"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.899,database:0.479,textmining:0.032&quot;, &quot;String_Score_Physical&quot;: 949, &quot;String_Score_Combined&quot;: 951}"/>
+  </edge>
+  <edge label="580 (pp) 8351" source="20" target="28">
+    <att type="string" name="canonicalName" value="580 (pp) 8351"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="905"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.902,textmining:0.058,coexpression:0.008&quot;, &quot;String_Score_Physical&quot;: 905, &quot;String_Score_Combined&quot;: 911}"/>
+  </edge>
+  <edge label="580 (pp) 8365" source="20" target="29">
+    <att type="string" name="canonicalName" value="580 (pp) 8365"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="905"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.901,textmining:0.024&quot;, &quot;String_Score_Physical&quot;: 905, &quot;String_Score_Combined&quot;: 907}"/>
+  </edge>
+  <edge label="5886 (pp) 84993" source="24" target="34">
+    <att type="string" name="canonicalName" value="5886 (pp) 84993"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="323"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;textmining:0.370,experiments:0.295,coexpression:0.077&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;16189514&quot;, &quot;BioGrid_Type&quot;: &quot;Two-hybrid&quot;, &quot;String_Score_Physical&quot;: 323, &quot;String_Score_Combined&quot;: 606}"/>
+  </edge>
+  <edge label="5886 (pp) 8662" source="24" target="30">
+    <att type="string" name="canonicalName" value="5886 (pp) 8662"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="298"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.268,coexpression:0.111,textmining:0.033&quot;, &quot;String_Score_Physical&quot;: 298, &quot;String_Score_Combined&quot;: 396}"/>
+  </edge>
+  <edge label="5886 (pp) 8663" source="24" target="31">
+    <att type="string" name="canonicalName" value="5886 (pp) 8663"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="306"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.276,coexpression:0.089,textmining:0.016&quot;, &quot;String_Score_Physical&quot;: 306, &quot;String_Score_Combined&quot;: 377}"/>
+  </edge>
+  <edge label="6047 (pp) 6137" source="5" target="6">
+    <att type="string" name="canonicalName" value="6047 (pp) 6137"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="292"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.262,coexpression:0.008&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;29180619&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 292, &quot;String_Score_Combined&quot;: 297}"/>
+  </edge>
+  <edge label="6047 (pp) 85236" source="5" target="18">
+    <att type="string" name="canonicalName" value="6047 (pp) 85236"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="411"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.374,textmining:0.115,experiments:0.020,coexpression:0.001&quot;, &quot;String_Score_Physical&quot;: 411, &quot;String_Score_Combined&quot;: 479}"/>
+  </edge>
+  <edge label="6047 (pp) 8970" source="5" target="11">
+    <att type="string" name="canonicalName" value="6047 (pp) 8970"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="411"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.374,textmining:0.118,experiments:0.020&quot;, &quot;String_Score_Physical&quot;: 411, &quot;String_Score_Combined&quot;: 481}"/>
+  </edge>
+  <edge label="6047 (pp) 9343" source="5" target="12">
+    <att type="string" name="canonicalName" value="6047 (pp) 9343"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="292"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.262,coexpression:0.072&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;29180619&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 292, &quot;String_Score_Combined&quot;: 342}"/>
+  </edge>
+  <edge label="6137 (pp) 7866" source="6" target="7">
+    <att type="string" name="canonicalName" value="6137 (pp) 7866"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="750"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.739,coexpression:0.044&quot;, &quot;String_Score_Physical&quot;: 750, &quot;String_Score_Combined&quot;: 760}"/>
+  </edge>
+  <edge label="6137 (pp) 85476" source="6" target="19">
+    <att type="string" name="canonicalName" value="6137 (pp) 85476"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="749"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.738,coexpression:0.161,textmining:0.009&quot;, &quot;String_Score_Physical&quot;: 749, &quot;String_Score_Combined&quot;: 791}"/>
+  </edge>
+  <edge label="6137 (pp) 8638" source="6" target="10">
+    <att type="string" name="canonicalName" value="6137 (pp) 8638"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="536"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.516,coexpression:0.191,textmining:0.077&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;33961781&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;BioGrid_Score&quot;: &quot;0.999381591&quot;, &quot;String_Score_Physical&quot;: 536, &quot;String_Score_Combined&quot;: 653}"/>
+  </edge>
+  <edge label="6137 (pp) 9343" source="6" target="12">
+    <att type="string" name="canonicalName" value="6137 (pp) 9343"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="767"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.758,coexpression:0.192,textmining:0.009&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;28515276&quot;, &quot;BioGrid_Type&quot;: &quot;Affinity Capture-MS&quot;, &quot;String_Score_Physical&quot;: 767, &quot;String_Score_Combined&quot;: 814}"/>
+  </edge>
+  <edge label="7001 (pp) 8334" source="25" target="27">
+    <att type="string" name="canonicalName" value="7001 (pp) 8334"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="7001 (pp) 8365" source="25" target="29">
+    <att type="string" name="canonicalName" value="7001 (pp) 8365"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="7001 (pp) 8663" source="25" target="31">
+    <att type="string" name="canonicalName" value="7001 (pp) 8663"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="7001 (pp) 94239" source="25" target="35">
+    <att type="string" name="canonicalName" value="7001 (pp) 94239"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;}"/>
+  </edge>
+  <edge label="784 (pp) 8912" source="41" target="43">
+    <att type="string" name="canonicalName" value="784 (pp) 8912"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="720"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.708,textmining:0.606,coexpression:0.020&quot;, &quot;String_Score_Physical&quot;: 720, &quot;String_Score_Combined&quot;: 891}"/>
+  </edge>
+  <edge label="784 (pp) 9254" source="41" target="44">
+    <att type="string" name="canonicalName" value="784 (pp) 9254"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="712"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;textmining:0.534,database:0.520,experiments:0.375,coexpression:0.023&quot;, &quot;String_Score_Physical&quot;: 712, &quot;String_Score_Combined&quot;: 869}"/>
+  </edge>
+  <edge label="7866 (pp) 8638" source="7" target="10">
+    <att type="string" name="canonicalName" value="7866 (pp) 8638"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="237"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.204,textmining:0.010&quot;, &quot;String_Score_Physical&quot;: 237, &quot;String_Score_Combined&quot;: 244}"/>
+  </edge>
+  <edge label="7867 (pp) 85236" source="8" target="18">
+    <att type="string" name="canonicalName" value="7867 (pp) 85236"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="499"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479&quot;, &quot;String_Score_Physical&quot;: 499, &quot;String_Score_Combined&quot;: 499}"/>
+  </edge>
+  <edge label="7867 (pp) 8970" source="8" target="11">
+    <att type="string" name="canonicalName" value="7867 (pp) 8970"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="499"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479&quot;, &quot;String_Score_Physical&quot;: 499, &quot;String_Score_Combined&quot;: 499}"/>
+  </edge>
+  <edge label="79133 (pp) 91942" source="39" target="40">
+    <att type="string" name="canonicalName" value="79133 (pp) 91942"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="499"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;textmining:0.884,database:0.479,coexpression:0.096&quot;, &quot;String_Score_Physical&quot;: 499, &quot;String_Score_Combined&quot;: 947}"/>
+  </edge>
+  <edge label="8085 (pp) 8334" source="26" target="27">
+    <att type="string" name="canonicalName" value="8085 (pp) 8334"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="602"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479,textmining:0.267,experiments:0.205,coexpression:0.008&quot;, &quot;String_Score_Physical&quot;: 602, &quot;String_Score_Combined&quot;: 711}"/>
+  </edge>
+  <edge label="8085 (pp) 8351" source="26" target="28">
+    <att type="string" name="canonicalName" value="8085 (pp) 8351"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="268"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.237,textmining:0.030,coexpression:0.015&quot;, &quot;OmniPath&quot;: &quot;omnipath,pathwayextra&quot;, &quot;OmniPath_Reference&quot;: &quot;SPIKE;SPIKE_LC&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;String_Score_Physical&quot;: 268, &quot;String_Score_Combined&quot;: 300}"/>
+  </edge>
+  <edge label="8085 (pp) 8365" source="26" target="29">
+    <att type="string" name="canonicalName" value="8085 (pp) 8365"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="290"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.261,textmining:0.024&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;String_Score_Physical&quot;: 290, &quot;String_Score_Combined&quot;: 308}"/>
+  </edge>
+  <edge label="8085 (pp) 94239" source="26" target="35">
+    <att type="string" name="canonicalName" value="8085 (pp) 94239"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="515"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.479,textmining:0.034,experiments:0.031,coexpression:0.008&quot;, &quot;String_Score_Physical&quot;: 515, &quot;String_Score_Combined&quot;: 536}"/>
+  </edge>
+  <edge label="8334 (pp) 8351" source="27" target="28">
+    <att type="string" name="canonicalName" value="8334 (pp) 8351"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="914"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.911,coexpression:0.424,textmining:0.297&quot;, &quot;String_Score_Physical&quot;: 914, &quot;String_Score_Combined&quot;: 965}"/>
+  </edge>
+  <edge label="8334 (pp) 8365" source="27" target="29">
+    <att type="string" name="canonicalName" value="8334 (pp) 8365"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="938"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.936,coexpression:0.762,textmining:0.400&quot;, &quot;String_Score_Physical&quot;: 938, &quot;String_Score_Combined&quot;: 991}"/>
+  </edge>
+  <edge label="8334 (pp) 94239" source="27" target="35">
+    <att type="string" name="canonicalName" value="8334 (pp) 94239"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="562"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;database:0.374,experiments:0.270,coexpression:0.115,textmining:0.049,cooccurrence:0.015&quot;, &quot;String_Score_Physical&quot;: 562, &quot;String_Score_Combined&quot;: 636}"/>
+  </edge>
+  <edge label="8347 (pp) 85236" source="9" target="18">
+    <att type="string" name="canonicalName" value="8347 (pp) 85236"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;35235311,34349018&quot;, &quot;BioGrid_Type&quot;: &quot;Cross-Linking-MS (XL-MS)&quot;}"/>
+  </edge>
+  <edge label="8347 (pp) 8970" source="9" target="11">
+    <att type="string" name="canonicalName" value="8347 (pp) 8970"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="187"/>
+    <att type="string" name="support" value="{&quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;35235311,34349018&quot;, &quot;BioGrid_Type&quot;: &quot;Cross-Linking-MS (XL-MS)&quot;}"/>
+  </edge>
+  <edge label="8351 (pp) 8365" source="28" target="29">
+    <att type="string" name="canonicalName" value="8351 (pp) 8365"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="915"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.912,textmining:0.772,coexpression:0.653,fusion:0.029&quot;, &quot;String_Score_Physical&quot;: 915, &quot;String_Score_Combined&quot;: 993}"/>
+  </edge>
+  <edge label="8351 (pp) 94239" source="28" target="35">
+    <att type="string" name="canonicalName" value="8351 (pp) 94239"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="927"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.925,textmining:0.240,coexpression:0.106&quot;, &quot;String_Score_Physical&quot;: 927, &quot;String_Score_Combined&quot;: 951}"/>
+  </edge>
+  <edge label="8365 (pp) 94239" source="29" target="35">
+    <att type="string" name="canonicalName" value="8365 (pp) 94239"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="933"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.931,textmining:0.229,coexpression:0.034&quot;, &quot;String_Score_Physical&quot;: 933, &quot;String_Score_Combined&quot;: 950}"/>
+  </edge>
+  <edge label="84790 (pp) 8655" source="49" target="47">
+    <att type="string" name="canonicalName" value="84790 (pp) 8655"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="294"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.264,textmining:0.117,coexpression:0.100&quot;, &quot;String_Score_Physical&quot;: 294, &quot;String_Score_Combined&quot;: 438}"/>
+  </edge>
+  <edge label="84993 (pp) 8662" source="34" target="30">
+    <att type="string" name="canonicalName" value="84993 (pp) 8662"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="298"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.268,coexpression:0.039,textmining:0.009&quot;, &quot;String_Score_Physical&quot;: 298, &quot;String_Score_Combined&quot;: 331}"/>
+  </edge>
+  <edge label="84993 (pp) 8663" source="34" target="31">
+    <att type="string" name="canonicalName" value="84993 (pp) 8663"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="306"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.276,coexpression:0.071&quot;, &quot;String_Score_Physical&quot;: 306, &quot;String_Score_Combined&quot;: 355}"/>
+  </edge>
+  <edge label="85236 (pp) 8970" source="18" target="11">
+    <att type="string" name="canonicalName" value="85236 (pp) 8970"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="940"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.902,database:0.374,textmining:0.350,coexpression:0.311,cooccurrence:0.007&quot;, &quot;InWeb_IM&quot;: &quot;inference&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;40593561,36479438,35575683,34349018&quot;, &quot;BioGrid_Type&quot;: &quot;Cross-Linking-MS (XL-MS)&quot;, &quot;String_Score_Physical&quot;: 940, &quot;String_Score_Combined&quot;: 973}"/>
+  </edge>
+  <edge label="85476 (pp) 8638" source="19" target="10">
+    <att type="string" name="canonicalName" value="85476 (pp) 8638"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="294"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.264,textmining:0.064,coexpression:0.018&quot;, &quot;String_Score_Physical&quot;: 294, &quot;String_Score_Combined&quot;: 350}"/>
+  </edge>
+  <edge label="8638 (pp) 9343" source="10" target="12">
+    <att type="string" name="canonicalName" value="8638 (pp) 9343"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="294"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;experiments:0.264,textmining:0.063,coexpression:0.018&quot;, &quot;String_Score_Physical&quot;: 294, &quot;String_Score_Combined&quot;: 349}"/>
+  </edge>
+  <edge label="8662 (pp) 8663" source="30" target="31">
+    <att type="string" name="canonicalName" value="8662 (pp) 8663"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="999"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;textmining:0.999,experiments:0.996,database:0.896,coexpression:0.800&quot;, &quot;BioGrid&quot;: &quot;physical&quot;, &quot;BioGrid_PubMed&quot;: &quot;40437099,35831314,35271311,33961781,26344197,24981860,22939629,19245811,18628297,15946946&quot;, &quot;BioGrid_Type&quot;: &quot;Co-purification,Affinity Capture-MS,Affinity Capture-Western,Co-fractionation&quot;, &quot;BioGrid_Score&quot;: &quot;1.0,0.997,23.51004788,0.999018833&quot;, &quot;String_Score_Physical&quot;: 999, &quot;String_Score_Combined&quot;: 999}"/>
+  </edge>
+  <edge label="8912 (pp) 9254" source="43" target="44">
+    <att type="string" name="canonicalName" value="8912 (pp) 9254"/>
+    <att type="string" name="interaction" value="pp"/>
+    <att type="int" name="SCORE" value="540"/>
+    <att type="string" name="support" value="{&quot;StringDB&quot;: &quot;physical&quot;, &quot;StringEvidence&quot;: &quot;textmining:0.565,database:0.520,coexpression:0.101&quot;, &quot;String_Score_Physical&quot;: 540, &quot;String_Score_Combined&quot;: 820}"/>
+  </edge>
+</graph>

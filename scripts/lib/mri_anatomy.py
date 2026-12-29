@@ -148,6 +148,6 @@ for i,(e,name) in enumerate(labels.items()):
         cb.outline.set_visible(False);cb.ax.tick_params(labelsize=7,pad=1,length=0)
     box(.056,y,.93,.113,'none','#828A90')
 text(.5,.027,'Primary models   |   MRI SD per predictor SD or degree vs no degree   |   Coloured regions: domain BH q < 0.05   |   Scales vary by row',fontsize=9)
-text(.5,.013,'Difference = liking without sugar minus liking with sugar. Cortical parcels and tracts are shown on reference anatomy.',fontsize=8)
+text(.5,.013,'Difference = liking with sugar minus liking without sugar. Cortical parcels and tracts are shown on reference anatomy.',fontsize=8)
 for ext in ['pdf','png']: fig.savefig(out/('mri_anatomy.'+ext),dpi=260)
 plt.close(fig)

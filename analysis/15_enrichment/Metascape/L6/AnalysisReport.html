@@ -1,0 +1,1231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+  </head>
+<body ng-app="app">
+<div class="container">
+        <h2>Metascape Gene List Analysis Report</h2><p/>  <a href="http://metascape.org">metascape.org</a><sup>1</sup><p/>
+
+              <h3>Bar Graph Summary</h3>
+              <div class="panel panel-info">
+                <div class="panel-heading">Figure 1. Bar graph of enriched terms across input gene lists, colored by p-values.</div>
+                <div class="panel-body">
+
+                <table>
+                    <tr>
+                        <td>
+                            <img src="./Enrichment_heatmap/HeatmapSelectedGO.png" style="width:1000px;">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align='center'>
+                            
+                <a href='./Enrichment_heatmap/HeatmapSelectedGO.pdf' title='download PDF file'>
+                <img class='link' src='icon/PDF48.png' >
+                </a>
+                
+                        </td>
+                    </tr>
+                    
+                <tr><td>The top-level Gene Ontology biological processes can be viewed here.<br>
+                <a href="./Enrichment_heatmap/HeatmapSelectedGOParent.png"><img src="./Enrichment_heatmap/HeatmapSelectedGOParent.png" style="height:auto; width:auto; max-height:100px;"></a>
+                <a href='./Enrichment_heatmap/HeatmapSelectedGOParent.pdf' title='download PDF file'>
+                <img class='link' src='icon/PDF48.png' >
+                </a></td></tr>
+                
+                </table>
+                </div>
+              </div><p/>
+      <h3>Gene Lists</h3>
+      User-provided gene identifiers are first converted into their corresponding H. sapiens Entrez gene IDs using the latest version of the database (last updated on 2027-01-01).  If multiple identifiers correspond to the same Entrez gene ID, they will be considered as a single Entrez gene ID in downstream analyses.   The gene lists are summarized in Table 1.<p/>
+          <div class="panel panel-info">
+            <div class="panel-heading">Table 1. Statistics of input gene lists.</div>
+            <div class="panel-body"><TABLE class="table">
+  <THEAD>
+    <TR>
+      <TH class="info">Name</TH>
+      <TH class="info">Total</TH>
+      <TH class="info">Unique</TH>
+    </TR>
+  </THEAD>
+  <TBODY>
+    <TR>
+      <TD>hits</TD>
+      <TD>170</TD>
+      <TD>148</TD>
+    </TR>
+  </TBODY>
+</TABLE></div>
+          </div>
+
+
+              <h3>Gene Annotation</h3>
+              The following are the list of annotations retrieved from the latest version of the database (last updated on 2027-01-01) (Table 2).<p/>
+              <div class="panel panel-info">
+                <div class="panel-heading">Table 2. Gene annotations extracted</div>
+                <div class="panel-body"><TABLE class="table">
+  <THEAD>
+    <TR>
+      <TH class="info">Name</TH>
+      <TH class="info">Type</TH>
+      <TH class="info">Description</TH>
+    </TR>
+  </THEAD>
+  <TBODY>
+    <TR>
+      <TD>Gene Symbol</TD>
+      <TD>Description</TD>
+      <TD>Primary HUGO gene symbol.</TD>
+    </TR>
+    <TR>
+      <TD>Description</TD>
+      <TD>Description</TD>
+      <TD>Short description.</TD>
+    </TR>
+    <TR>
+      <TD>Biological Process (GO)</TD>
+      <TD>Function/Location</TD>
+      <TD>Descriptions summarized based on gene ontology database, where up to three most informative GO terms are kept.</TD>
+    </TR>
+    <TR>
+      <TD>Kinase Class (UniProt)</TD>
+      <TD>Function/Location</TD>
+      <TD>Detailed kinase classes.</TD>
+    </TR>
+    <TR>
+      <TD>Protein Function (Protein Atlas)</TD>
+      <TD>Function/Location</TD>
+      <TD>Protein Function (Protein Atlas)</TD>
+    </TR>
+    <TR>
+      <TD>Subcellular Location (Protein Atlas)</TD>
+      <TD>Function/Location</TD>
+      <TD>Subcellular Location (Protein Atlas)</TD>
+    </TR>
+    <TR>
+      <TD>Drug (DrugBank)</TD>
+      <TD>Genotype/Phenotype/Disease</TD>
+      <TD>Drug information for the given gene as target.</TD>
+    </TR>
+    <TR>
+      <TD>Protein Functions (ChatGPT)</TD>
+      <TD>Description</TD>
+      <TD>Uncurated gene functions described by ChatGPT.</TD>
+    </TR>
+    <TR>
+      <TD>Disease & Drugs (ChatGPT)</TD>
+      <TD>Genotype/Phenotype/Disease</TD>
+      <TD>Uncurated disease and drug associations described by ChatGPT.</TD>
+    </TR>
+    <TR>
+      <TD>Canonical Pathways
+</TD>
+      <TD>Ontology</TD>
+      <TD>Canonical Pathways
+</TD>
+    </TR>
+    <TR>
+      <TD>Hallmark Gene Sets
+</TD>
+      <TD>Ontology</TD>
+      <TD>Hallmark Gene Sets
+</TD>
+    </TR>
+  </TBODY>
+</TABLE></div>
+              </div><p/>
+
+
+              <h3>Pathway and Process Enrichment Analysis</h3>
+              For each given gene list, pathway and process enrichment analysis have been carried out with the following ontology sources: KEGG Pathway, GO Biological Processes, Reactome Gene Sets, Canonical Pathways, CORUM, WikiPathways, and PANTHER Pathway.  All genes in the genome have been used as the enrichment background. Terms with a p-value &lt; 0.01, a minimum count of 3, and an enrichment factor &gt; 1.5 (the enrichment factor is the ratio between the observed counts and the counts expected by chance) are collected and grouped into clusters based on their membership similarities.  More specifically, p-values are calculated based on the cumulative hypergeometric distribution<sup>2</sup>, and q-values are calculated using the Benjamini-Hochberg procedure to account for multiple testings<sup>3</sup>.  Kappa scores<sup>4</sup> are used as the similarity metric when performing hierarchical clustering on the enriched terms, and sub-trees with a similarity of > 0.3 are considered a cluster.  The most statistically significant term within a cluster is chosen to represent the cluster.<p/>
+          <div class="panel panel-info">
+          <div class="panel-heading">Table 3. Top 20 clusters with their representative enriched terms (one per cluster).  "Count" is the number of genes in the user-provided lists with membership in the given ontology term. "%" is the percentage of all of the user-provided genes that are found in the given ontology term (only input genes with at least one ontology term annotation are included in the calculation).  "Log10(P)" is the p-value in log base 10.  "Log10(q)" is the multi-test adjusted p-value in log base 10.</div>
+                <div class="panel-body"><TABLE class="table">
+  <THEAD>
+    <TR>
+      <TH class="info">GO</TH>
+      <TH class="info">Category</TH>
+      <TH class="info">Description</TH>
+      <TH class="info">Count</TH>
+      <TH class="info">%</TH>
+      <TH class="info">Log10(P)</TH>
+      <TH class="info">Log10(q)</TH>
+    </TR>
+  </THEAD>
+  <TBODY>
+    <TR>
+      <TD>R-HSA-9710421</TD>
+      <TD>Reactome Gene Sets</TD>
+      <TD>Defective pyroptosis</TD>
+      <TD>9</TD>
+      <TD>6.08</TD>
+      <TD>-10.13</TD>
+      <TD>-5.81</TD>
+    </TR>
+    <TR>
+      <TD>R-HSA-8851680</TD>
+      <TD>Reactome Gene Sets</TD>
+      <TD>Butyrophilin (BTN) family interactions</TD>
+      <TD>5</TD>
+      <TD>3.38</TD>
+      <TD>-8.72</TD>
+      <TD>-5.58</TD>
+    </TR>
+    <TR>
+      <TD>GO:0006334</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>nucleosome assembly</TD>
+      <TD>8</TD>
+      <TD>5.41</TD>
+      <TD>-7.21</TD>
+      <TD>-4.70</TD>
+    </TR>
+    <TR>
+      <TD>GO:0051276</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>chromosome organization</TD>
+      <TD>11</TD>
+      <TD>7.43</TD>
+      <TD>-5.12</TD>
+      <TD>-2.84</TD>
+    </TR>
+    <TR>
+      <TD>GO:0072330</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>monocarboxylic acid biosynthetic process</TD>
+      <TD>7</TD>
+      <TD>4.73</TD>
+      <TD>-4.89</TD>
+      <TD>-2.63</TD>
+    </TR>
+    <TR>
+      <TD>GO:0048002</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>antigen processing and presentation of peptide antigen</TD>
+      <TD>5</TD>
+      <TD>3.38</TD>
+      <TD>-4.83</TD>
+      <TD>-2.59</TD>
+    </TR>
+    <TR>
+      <TD>GO:0006144</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>purine nucleobase metabolic process</TD>
+      <TD>3</TD>
+      <TD>2.03</TD>
+      <TD>-4.23</TD>
+      <TD>-2.04</TD>
+    </TR>
+    <TR>
+      <TD>GO:0098754</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>detoxification</TD>
+      <TD>6</TD>
+      <TD>4.05</TD>
+      <TD>-3.94</TD>
+      <TD>-1.78</TD>
+    </TR>
+    <TR>
+      <TD>GO:0097479</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>synaptic vesicle localization</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-3.90</TD>
+      <TD>-1.75</TD>
+    </TR>
+    <TR>
+      <TD>GO:0031623</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>receptor internalization</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-3.60</TD>
+      <TD>-1.47</TD>
+    </TR>
+    <TR>
+      <TD>GO:0070169</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>positive regulation of biomineral tissue development</TD>
+      <TD>3</TD>
+      <TD>2.03</TD>
+      <TD>-2.74</TD>
+      <TD>-0.70</TD>
+    </TR>
+    <TR>
+      <TD>hsa04979</TD>
+      <TD>KEGG Pathway</TD>
+      <TD>Cholesterol metabolism</TD>
+      <TD>3</TD>
+      <TD>2.03</TD>
+      <TD>-2.69</TD>
+      <TD>-0.66</TD>
+    </TR>
+    <TR>
+      <TD>R-HSA-450294</TD>
+      <TD>Reactome Gene Sets</TD>
+      <TD>MAP kinase activation</TD>
+      <TD>3</TD>
+      <TD>2.03</TD>
+      <TD>-2.45</TD>
+      <TD>-0.46</TD>
+    </TR>
+    <TR>
+      <TD>GO:2000106</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>regulation of leukocyte apoptotic process</TD>
+      <TD>3</TD>
+      <TD>2.03</TD>
+      <TD>-2.36</TD>
+      <TD>-0.37</TD>
+    </TR>
+    <TR>
+      <TD>GO:0006354</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>DNA-templated transcription elongation</TD>
+      <TD>3</TD>
+      <TD>2.03</TD>
+      <TD>-2.24</TD>
+      <TD>-0.27</TD>
+    </TR>
+    <TR>
+      <TD>GO:0015698</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>inorganic anion transport</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-2.23</TD>
+      <TD>-0.26</TD>
+    </TR>
+    <TR>
+      <TD>R-HSA-611105</TD>
+      <TD>Reactome Gene Sets</TD>
+      <TD>Respiratory electron transport</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-2.13</TD>
+      <TD>-0.17</TD>
+    </TR>
+    <TR>
+      <TD>GO:0008277</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>regulation of G protein-coupled receptor signaling pathway</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-2.12</TD>
+      <TD>-0.17</TD>
+    </TR>
+    <TR>
+      <TD>GO:1901888</TD>
+      <TD>GO Biological Processes</TD>
+      <TD>regulation of cell junction assembly</TD>
+      <TD>5</TD>
+      <TD>3.38</TD>
+      <TD>-2.06</TD>
+      <TD>-0.12</TD>
+    </TR>
+    <TR>
+      <TD>hsa04217</TD>
+      <TD>KEGG Pathway</TD>
+      <TD>Necroptosis</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-2.04</TD>
+      <TD>-0.10</TD>
+    </TR>
+  </TBODY>
+</TABLE></div>
+              </div><p/>
+                  To further capture the relationships between the terms, a subset of enriched terms has been selected and rendered as a network plot, where terms with a similarity &gt; 0.3 are connected by edges.  We select the terms with the best p-values from each of the 20 clusters, with the constraint that there are no more than 15 terms per cluster and no more than 250 terms in total.  The network is visualized using <a href="http://www.cytoscape.org">Cytoscape</a><sup>5</sup>, where each node represents an enriched term and is colored first by its cluster ID (Figure 2.a) and then by its p-value (Figure 2.b).  These networks can be interactively viewed in Cytoscape through the .cys files (contained in the Zip package, which also contains a publication-quality version as a PDF) or within a browser by clicking on the web icon.  For clarity, term labels are only shown for one term per cluster, so it is recommended to use Cytoscape or a browser to visualize the network in order to inspect all node labels.  We can also export the network into a PDF file within Cytoscape, and then edit the labels using Adobe Illustrator for publication purposes.  To switch off all labels, delete the "Label" mapping under the "Style" tab within Cytoscape, and then export the network view.<p/>
+                  <div class="panel panel-info">
+                    <div class="panel-heading">Figure 2. Network of enriched terms: (a) colored by cluster ID, where nodes that share the same cluster ID are typically close to each other; (b) colored by p-value, where terms containing more genes tend to have a more significant p-value.</div>
+                    <div class="panel-body">
+                    <table>
+                        <tr>
+                            <td>
+                                <img src="./Enrichment_GO/ColorByCluster.png" style="width:500px;">
+                            </td>
+                            <td>
+                                <img src="./Enrichment_GO/ColorByPValue.png" style="width:500px;">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align='center'>
+                                <a href='./Enrichment_GO/ColorByCluster.pdf' title='download PDF file'>
+                        <img class='link' src='icon/PDF48.png' >
+                        </a>
+                     
+                        <a href='./Enrichment_GO/GONetwork.cys' title='download CYS file'>
+                        <img class='link' src='icon/CYS48.png' >
+                        </a>
+                    
+                        
+                    
+                        
+                        <a href='Enrichment_GO/GONetwork.html?Network=GONetwork&Style=ColorByCluster' title='interactive cytoscape' target='_blank'>
+                        <img class='link' src='icon/WEB_CYS48.png' >
+                        </a>
+                        
+                    
+                            </td>
+                            <td align='center'>
+                                <a href='./Enrichment_GO/ColorByPValue.pdf' title='download PDF file'>
+                        <img class='link' src='icon/PDF48.png' >
+                        </a>
+                     
+                        <a href='./Enrichment_GO/GONetwork.cys' title='download CYS file'>
+                        <img class='link' src='icon/CYS48.png' >
+                        </a>
+                    
+                        
+                    
+                        
+                        <a href='Enrichment_GO/GONetwork.html?Network=GONetwork&Style=ColorByPValue' title='interactive cytoscape' target='_blank'>
+                        <img class='link' src='icon/WEB_CYS48.png' >
+                        </a>
+                        
+                    
+                            </td>
+                        </tr>
+                    </table>
+                    </div>
+
+                  </div><p/>
+<h3>Protein-protein Interaction Enrichment Analysis</h3>
+For each given gene list, protein-protein interaction enrichment analysis has been carried out with the following databases: STRING<sup>6</sup>, BioGrid<sup>7</sup>, OmniPath<sup>8</sup>, InWeb_IM<sup>9</sup>.Only physical interactions in STRING (physical score &gt 0.132) and BioGrid are used (<a href="http://metascape.org/blog/?p=219">details</a>).  The resultant network contains the subset of proteins that form physical interactions with at least one other member in the list.  If the network contains between 3 and 500 proteins, the Molecular Complex Detection (MCODE) algorithm<sup>10</sup> has been applied to identify densely connected network components.  The MCODE networks identified for individual gene lists have been gathered and are shown in Figure 3.<p/>
+
+                    Pathway and process enrichment analysis has been applied to each MCODE component independently, and the three best-scoring terms by p-value have been retained as the functional description of the corresponding components, shown in the tables underneath corresponding network plots within Figure 3.<p/>
+
+      <div class="panel panel-info">
+        <div class="panel-heading">Figure 3. Protein-protein interaction network and MCODE components identified in the gene lists.</div>
+        <div class="panel-body">
+        
+                <table border-collapse='collapse'>
+                <tr><td><img src="./Enrichment_PPI/hits_PPIColorByCluster.png" style="width:500px;"></td><td width="10px"></td><td><img src="./Enrichment_PPI/hits_MCODE_ALL_PPIColorByCluster.png" style="width:500px;"></td></tr>
+                <tr><td align="center"><a href='./Enrichment_PPI/hits_PPIColorByCluster.pdf' title='download PDF file'>
+                        <img class='link' src='icon/PDF48.png' >
+                        </a>
+                     
+                        <a href='./Enrichment_PPI/MCODE_PPI.cys' title='download CYS file'>
+                        <img class='link' src='icon/CYS48.png' >
+                        </a>
+                    
+                        
+                    
+                        
+                        <a href='Enrichment_PPI/PPINetwork.html?Network=hits_PPIColorByCluster&Style=PPIColorByClusterNoLabel&isPPI=True' title='interactive cytoscape' target='_blank'>
+                        <img class='link' src='icon/WEB_CYS48.png' >
+                        </a>
+                        
+                    </td><td width="10px"></td><td align="center"><a href='./Enrichment_PPI/hits_MCODE_ALL_PPIColorByCluster.pdf' title='download PDF file'>
+                        <img class='link' src='icon/PDF48.png' >
+                        </a>
+                     
+                        <a href='./Enrichment_PPI/MCODE_PPI.cys' title='download CYS file'>
+                        <img class='link' src='icon/CYS48.png' >
+                        </a>
+                    
+                        
+                    
+                        
+                        <a href='Enrichment_PPI/PPINetwork.html?Network=hits_MCODE_ALL_PPIColorByCluster&Style=PPIColorByCluster&isPPI=True' title='interactive cytoscape' target='_blank'>
+                        <img class='link' src='icon/WEB_CYS48.png' >
+                        </a>
+                        
+                    </td></tr>
+                <tr><td align="center" valign="top"><TABLE class="table">
+  <THEAD>
+    <TR>
+      <TH class="info">GO</TH>
+      <TH class="info">Description</TH>
+      <TH class="info">Log10(P)</TH>
+    </TR>
+  </THEAD>
+  <TBODY>
+    <TR>
+      <TD>R-HSA-9859713</TD>
+      <TD>Regulation of the circadian clock</TD>
+      <TD>-12.7</TD>
+    </TR>
+    <TR>
+      <TD>R-HSA-9940465</TD>
+      <TD>ChAHP complex assembly</TD>
+      <TD>-12.0</TD>
+    </TR>
+    <TR>
+      <TD>R-HSA-73728</TD>
+      <TD>RNA Polymerase I Promoter Opening</TD>
+      <TD>-11.9</TD>
+    </TR>
+  </TBODY>
+</TABLE></td><td width="10px"></td><td align="center" valign="top"><TABLE class="table">
+  <THEAD>
+    <TR>
+      <TH class="info">Color</TH>
+      <TH class="info">MCODE</TH>
+      <TH class="info">GO</TH>
+      <TH class="info">Description</TH>
+      <TH class="info">Log10(P)</TH>
+    </TR>
+  </THEAD>
+  <TBODY>
+    <TR>
+      <TD><div style="background-color:#E41A1C !important;width:40px;height:20px;"></div></TD>
+      <TD>MCODE_1</TD>
+      <TD>R-HSA-9940465</TD>
+      <TD>ChAHP complex assembly</TD>
+      <TD>-17.5</TD>
+    </TR>
+    <TR>
+      <TD><div style="background-color:#E41A1C !important;width:40px;height:20px;"></div></TD>
+      <TD>MCODE_1</TD>
+      <TD>R-HSA-73728</TD>
+      <TD>RNA Polymerase I Promoter Opening</TD>
+      <TD>-17.4</TD>
+    </TR>
+    <TR>
+      <TD><div style="background-color:#E41A1C !important;width:40px;height:20px;"></div></TD>
+      <TD>MCODE_1</TD>
+      <TD>R-HSA-5334118</TD>
+      <TD>DNA methylation</TD>
+      <TD>-17.4</TD>
+    </TR>
+    <TR>
+      <TD><div style="background-color:#377EB8 !important;width:40px;height:20px;"></div></TD>
+      <TD>MCODE_2</TD>
+      <TD>R-HSA-375276</TD>
+      <TD>Peptide ligand-binding receptors</TD>
+      <TD>-8.7</TD>
+    </TR>
+    <TR>
+      <TD><div style="background-color:#377EB8 !important;width:40px;height:20px;"></div></TD>
+      <TD>MCODE_2</TD>
+      <TD>GO:0042119</TD>
+      <TD>neutrophil activation</TD>
+      <TD>-8.7</TD>
+    </TR>
+    <TR>
+      <TD><div style="background-color:#377EB8 !important;width:40px;height:20px;"></div></TD>
+      <TD>MCODE_2</TD>
+      <TD>GO:0036230</TD>
+      <TD>granulocyte activation</TD>
+      <TD>-8.4</TD>
+    </TR>
+    <TR>
+      <TD><div style="background-color:#4DAF4A !important;width:40px;height:20px;"></div></TD>
+      <TD>MCODE_3</TD>
+      <TD>GO:0006334</TD>
+      <TD>nucleosome assembly</TD>
+      <TD>-7.4</TD>
+    </TR>
+    <TR>
+      <TD><div style="background-color:#4DAF4A !important;width:40px;height:20px;"></div></TD>
+      <TD>MCODE_3</TD>
+      <TD>GO:0034728</TD>
+      <TD>nucleosome organization</TD>
+      <TD>-7.2</TD>
+    </TR>
+    <TR>
+      <TD><div style="background-color:#4DAF4A !important;width:40px;height:20px;"></div></TD>
+      <TD>MCODE_3</TD>
+      <TD>GO:0065004</TD>
+      <TD>protein-DNA complex assembly</TD>
+      <TD>-6.6</TD>
+    </TR>
+  </TBODY>
+</TABLE></td></tr>
+                </table>
+        </div>
+      </div><p/>
+
+<h3>Quality Control and Association Analysis</h3>
+
+<p>Gene list enrichments are identified in the following ontology categories: Cell_Type_Signatures, DisGeNET, PaGenBase, Transcription_Factor_Targets. All genes in the genome have been used as the enrichment background. Terms with a p-value &lt; 0.01, a minimum count of 3, and an enrichment factor &gt; 1.5 (the enrichment factor is the ratio between the observed counts and the counts expected by chance) are collected and grouped into clusters based on their membership similarities.  The top few enriched clusters (one term per cluster) are shown in the Figure 4-7.  The algorithm used here is the same as that is used for pathway and process enrichment analysis.<p/>
+
+              <div class="panel panel-info">
+                <div class="panel-heading">Figure 4. Summary of enrichment analysis in Cell Type Signatures<sup>11</sup>.</div>
+                <div class="panel-body">
+
+                <table>
+                    <tr>
+                        <td>
+                            <img src="./Enrichment_QC/HeatmapSelectedGO_Cell_Type_Signatures.png" style="width:1000px;">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align='center'>
+                            
+                <a href='./Enrichment_QC/HeatmapSelectedGO_Cell_Type_Signatures.pdf' title='download PDF file'>
+                <img class='link' src='icon/PDF48.png' >
+                </a>
+                
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <br><br><TABLE class="table">
+  <THEAD>
+    <TR>
+      <TH class="info">GO</TH>
+      <TH class="info">Description</TH>
+      <TH class="info">Count</TH>
+      <TH class="info">%</TH>
+      <TH class="info">Log10(P)</TH>
+      <TH class="info">Log10(q)</TH>
+    </TR>
+  </THEAD>
+  <TBODY>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M39290" target="_TERM">M39290</a></TD>
+      <TD>DURANTE ADULT OLFACTORY NEUROEPITHELIUM OLFACTORY ENSHEATHING GLIA</TD>
+      <TD>6</TD>
+      <TD>4.10</TD>
+      <TD>-4.70</TD>
+      <TD>-1.40</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M39214" target="_TERM">M39214</a></TD>
+      <TD>ZHENG CORD BLOOD C5 SIMILAR TO HSC C6 PUTATIVE ALTERED METABOLIC STATE</TD>
+      <TD>5</TD>
+      <TD>3.40</TD>
+      <TD>-4.00</TD>
+      <TD>-0.94</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M40191" target="_TERM">M40191</a></TD>
+      <TD>DESCARTES FETAL HEART MEGAKARYOCYTES</TD>
+      <TD>5</TD>
+      <TD>3.40</TD>
+      <TD>-3.70</TD>
+      <TD>-0.72</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M40166" target="_TERM">M40166</a></TD>
+      <TD>DESCARTES FETAL CEREBRUM MEGAKARYOCYTES</TD>
+      <TD>8</TD>
+      <TD>5.40</TD>
+      <TD>-3.00</TD>
+      <TD>-0.27</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M39189" target="_TERM">M39189</a></TD>
+      <TD>HAY BONE MARROW CD34 POS PRE B</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-2.90</TD>
+      <TD>-0.22</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M39234" target="_TERM">M39234</a></TD>
+      <TD>LAKE ADULT KIDNEY C15 CONNECTING TUBULE</TD>
+      <TD>5</TD>
+      <TD>3.40</TD>
+      <TD>-2.80</TD>
+      <TD>-0.21</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M41746" target="_TERM">M41746</a></TD>
+      <TD>RUBENSTEIN SKELETAL MUSCLE SMOOTH MUSCLE CELLS</TD>
+      <TD>8</TD>
+      <TD>5.40</TD>
+      <TD>-2.80</TD>
+      <TD>-0.21</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M39245" target="_TERM">M39245</a></TD>
+      <TD>LAKE ADULT KIDNEY C26 MESANGIAL CELLS</TD>
+      <TD>5</TD>
+      <TD>3.40</TD>
+      <TD>-2.80</TD>
+      <TD>-0.19</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M39271" target="_TERM">M39271</a></TD>
+      <TD>HU FETAL RETINA RPE</TD>
+      <TD>6</TD>
+      <TD>4.10</TD>
+      <TD>-2.50</TD>
+      <TD>-0.07</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M40138" target="_TERM">M40138</a></TD>
+      <TD>DESCARTES MAIN FETAL PARIETAL AND CHIEF CELLS</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-2.50</TD>
+      <TD>-0.05</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M39168" target="_TERM">M39168</a></TD>
+      <TD>MURARO PANCREAS ALPHA CELL</TD>
+      <TD>8</TD>
+      <TD>5.40</TD>
+      <TD>-2.20</TD>
+      <TD>0.00</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M40177" target="_TERM">M40177</a></TD>
+      <TD>DESCARTES FETAL EYE RETINAL PIGMENT CELLS</TD>
+      <TD>3</TD>
+      <TD>2.00</TD>
+      <TD>-2.20</TD>
+      <TD>0.00</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M40273" target="_TERM">M40273</a></TD>
+      <TD>DESCARTES FETAL PANCREAS MESOTHELIAL CELLS</TD>
+      <TD>3</TD>
+      <TD>2.00</TD>
+      <TD>-2.20</TD>
+      <TD>0.00</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M39246" target="_TERM">M39246</a></TD>
+      <TD>LAKE ADULT KIDNEY C27 VASCULAR SMOOTH MUSCLE CELLS AND PERICYTES</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-2.20</TD>
+      <TD>0.00</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M41680" target="_TERM">M41680</a></TD>
+      <TD>TRAVAGLINI LUNG B CELL</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-2.20</TD>
+      <TD>0.00</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M41714" target="_TERM">M41714</a></TD>
+      <TD>FAN OVARY CL12 T LYMPHOCYTE NK CELL 2</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-2.10</TD>
+      <TD>0.00</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M40014" target="_TERM">M40014</a></TD>
+      <TD>BUSSLINGER GASTRIC PARIETAL CELLS</TD>
+      <TD>5</TD>
+      <TD>3.40</TD>
+      <TD>-2.10</TD>
+      <TD>0.00</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M41688" target="_TERM">M41688</a></TD>
+      <TD>TRAVAGLINI LUNG NEUTROPHIL CELL</TD>
+      <TD>6</TD>
+      <TD>4.10</TD>
+      <TD>-2.00</TD>
+      <TD>0.00</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M41691" target="_TERM">M41691</a></TD>
+      <TD>TRAVAGLINI LUNG PLATELET MEGAKARYOCYTE CELL</TD>
+      <TD>8</TD>
+      <TD>5.40</TD>
+      <TD>-2.00</TD>
+      <TD>0.00</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M39104" target="_TERM">M39104</a></TD>
+      <TD>ZHONG PFC C3 MICROGLIA</TD>
+      <TD>7</TD>
+      <TD>4.70</TD>
+      <TD>-2.00</TD>
+      <TD>0.00</TD>
+    </TR>
+  </TBODY>
+</TABLE>
+                        </td>
+                    </tr>
+                </table>
+
+                </div>
+              </div>
+
+              <div class="panel panel-info">
+                <div class="panel-heading">Figure 5. Summary of enrichment analysis in DisGeNET<sup>12</sup>.</div>
+                <div class="panel-body">
+
+                <table>
+                    <tr>
+                        <td>
+                            <img src="./Enrichment_QC/HeatmapSelectedGO_DisGeNET.png" style="width:1000px;">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align='center'>
+                            
+                <a href='./Enrichment_QC/HeatmapSelectedGO_DisGeNET.pdf' title='download PDF file'>
+                <img class='link' src='icon/PDF48.png' >
+                </a>
+                
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <br><br><TABLE class="table">
+  <THEAD>
+    <TR>
+      <TH class="info">GO</TH>
+      <TH class="info">Description</TH>
+      <TH class="info">Count</TH>
+      <TH class="info">%</TH>
+      <TH class="info">Log10(P)</TH>
+      <TH class="info">Log10(q)</TH>
+    </TR>
+  </THEAD>
+  <TBODY>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C0021704/" target="_TERM">C0021704</a></TD>
+      <TD>Intelligence</TD>
+      <TD>27</TD>
+      <TD>18.00</TD>
+      <TD>-17.00</TD>
+      <TD>-13.00</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C0202177/" target="_TERM">C0202177</a></TD>
+      <TD>Phospholipid measurement</TD>
+      <TD>9</TD>
+      <TD>6.10</TD>
+      <TD>-11.00</TD>
+      <TD>-7.00</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C2316832/" target="_TERM">C2316832</a></TD>
+      <TD>Arachidonic acid measurement</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-9.30</TD>
+      <TD>-5.40</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C0008074/" target="_TERM">C0008074</a></TD>
+      <TD>Child Development Disorders, Pervasive</TD>
+      <TD>10</TD>
+      <TD>6.80</TD>
+      <TD>-8.00</TD>
+      <TD>-4.30</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C0424574/" target="_TERM">C0424574</a></TD>
+      <TD>Duration of sleep</TD>
+      <TD>8</TD>
+      <TD>5.40</TD>
+      <TD>-7.40</TD>
+      <TD>-3.70</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C0523829/" target="_TERM">C0523829</a></TD>
+      <TD>Phosphatidylcholine measurement</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-7.20</TD>
+      <TD>-3.60</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C1281901/" target="_TERM">C1281901</a></TD>
+      <TD>Fatty acid measurement</TD>
+      <TD>6</TD>
+      <TD>4.10</TD>
+      <TD>-6.80</TD>
+      <TD>-3.30</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C0523465/" target="_TERM">C0523465</a></TD>
+      <TD>Serum albumin measurement</TD>
+      <TD>13</TD>
+      <TD>8.80</TD>
+      <TD>-6.70</TD>
+      <TD>-3.20</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C4528257/" target="_TERM">C4528257</a></TD>
+      <TD>Corpuscular Hemoglobin Concentration Mean</TD>
+      <TD>11</TD>
+      <TD>7.40</TD>
+      <TD>-5.40</TD>
+      <TD>-1.90</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C2677123/" target="_TERM">C2677123</a></TD>
+      <TD>COLORECTAL CANCER, SUSCEPTIBILITY TO, 3</TD>
+      <TD>7</TD>
+      <TD>4.70</TD>
+      <TD>-4.80</TD>
+      <TD>-1.50</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C1837315/" target="_TERM">C1837315</a></TD>
+      <TD>COLORECTAL CANCER, SUSCEPTIBILITY TO, 1</TD>
+      <TD>7</TD>
+      <TD>4.70</TD>
+      <TD>-4.80</TD>
+      <TD>-1.50</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C2675481/" target="_TERM">C2675481</a></TD>
+      <TD>COLORECTAL CANCER, SUSCEPTIBILITY TO, 10</TD>
+      <TD>7</TD>
+      <TD>4.70</TD>
+      <TD>-4.80</TD>
+      <TD>-1.50</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C3554460/" target="_TERM">C3554460</a></TD>
+      <TD>COLORECTAL CANCER, SUSCEPTIBILITY TO, 12</TD>
+      <TD>7</TD>
+      <TD>4.70</TD>
+      <TD>-4.80</TD>
+      <TD>-1.50</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C0346629/" target="_TERM">C0346629</a></TD>
+      <TD>Malignant neoplasm of large intestine</TD>
+      <TD>7</TD>
+      <TD>4.70</TD>
+      <TD>-4.70</TD>
+      <TD>-1.40</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C0018810/" target="_TERM">C0018810</a></TD>
+      <TD>heart rate</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-4.60</TD>
+      <TD>-1.40</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C1821417/" target="_TERM">C1821417</a></TD>
+      <TD>RESTING HEART RATE</TD>
+      <TD>5</TD>
+      <TD>3.40</TD>
+      <TD>-4.40</TD>
+      <TD>-1.20</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C0014772/" target="_TERM">C0014772</a></TD>
+      <TD>Red Blood Cell Count measurement</TD>
+      <TD>13</TD>
+      <TD>8.80</TD>
+      <TD>-4.30</TD>
+      <TD>-1.20</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C1853959/" target="_TERM">C1853959</a></TD>
+      <TD>Birdshot chorioretinopathy</TD>
+      <TD>3</TD>
+      <TD>2.00</TD>
+      <TD>-4.30</TD>
+      <TD>-1.20</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C3662483/" target="_TERM">C3662483</a></TD>
+      <TD>Allergic sensitization</TD>
+      <TD>5</TD>
+      <TD>3.40</TD>
+      <TD>-4.20</TD>
+      <TD>-1.10</TD>
+    </TR>
+    <TR>
+      <TD><a href="http://www.disgenet.org/browser/0/1/2/C0013421/" target="_TERM">C0013421</a></TD>
+      <TD>Dystonia</TD>
+      <TD>10</TD>
+      <TD>6.80</TD>
+      <TD>-4.10</TD>
+      <TD>-1.10</TD>
+    </TR>
+  </TBODY>
+</TABLE>
+                        </td>
+                    </tr>
+                </table>
+
+                </div>
+              </div>
+
+              <div class="panel panel-info">
+                <div class="panel-heading">Figure 6. Summary of enrichment analysis in PaGenBase<sup>13</sup>.</div>
+                <div class="panel-body">
+
+                <table>
+                    <tr>
+                        <td>
+                            <img src="./Enrichment_QC/HeatmapSelectedGO_PaGenBase.png" style="width:1000px;">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align='center'>
+                            
+                <a href='./Enrichment_QC/HeatmapSelectedGO_PaGenBase.pdf' title='download PDF file'>
+                <img class='link' src='icon/PDF48.png' >
+                </a>
+                
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <br><br><TABLE class="table">
+  <THEAD>
+    <TR>
+      <TH class="info">GO</TH>
+      <TH class="info">Description</TH>
+      <TH class="info">Count</TH>
+      <TH class="info">%</TH>
+      <TH class="info">Log10(P)</TH>
+      <TH class="info">Log10(q)</TH>
+    </TR>
+  </THEAD>
+  <TBODY>
+    <TR>
+      <TD>PGB:00086</TD>
+      <TD>Cell-specific: Macrophage cell</TD>
+      <TD>3</TD>
+      <TD>2</TD>
+      <TD>-3.20</TD>
+      <TD>-0.46</TD>
+    </TR>
+    <TR>
+      <TD>PGB:00021</TD>
+      <TD>Tissue-specific: cortex</TD>
+      <TD>3</TD>
+      <TD>2</TD>
+      <TD>-2.60</TD>
+      <TD>-0.12</TD>
+    </TR>
+  </TBODY>
+</TABLE>
+                        </td>
+                    </tr>
+                </table>
+
+                </div>
+              </div>
+
+              <div class="panel panel-info">
+                <div class="panel-heading">Figure 7. Summary of enrichment analysis in Transcription Factor Targets.</div>
+                <div class="panel-body">
+
+                <table>
+                    <tr>
+                        <td>
+                            <img src="./Enrichment_QC/HeatmapSelectedGO_Transcription_Factor_Targets.png" style="width:1000px;">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align='center'>
+                            
+                <a href='./Enrichment_QC/HeatmapSelectedGO_Transcription_Factor_Targets.pdf' title='download PDF file'>
+                <img class='link' src='icon/PDF48.png' >
+                </a>
+                
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <br><br><TABLE class="table">
+  <THEAD>
+    <TR>
+      <TH class="info">GO</TH>
+      <TH class="info">Description</TH>
+      <TH class="info">Count</TH>
+      <TH class="info">%</TH>
+      <TH class="info">Log10(P)</TH>
+      <TH class="info">Log10(q)</TH>
+    </TR>
+  </THEAD>
+  <TBODY>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M9024" target="_TERM">M9024</a></TD>
+      <TD>KRCTCNNNNMANAGC UNKNOWN</TD>
+      <TD>10</TD>
+      <TD>6.80</TD>
+      <TD>-12.00</TD>
+      <TD>-7.90</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M15966" target="_TERM">M15966</a></TD>
+      <TD>TTTNNANAGCYR UNKNOWN</TD>
+      <TD>10</TD>
+      <TD>6.80</TD>
+      <TD>-9.00</TD>
+      <TD>-5.20</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M30096" target="_TERM">M30096</a></TD>
+      <TD>NPAT TARGET GENES</TD>
+      <TD>9</TD>
+      <TD>6.10</TD>
+      <TD>-5.10</TD>
+      <TD>-1.60</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M30191" target="_TERM">M30191</a></TD>
+      <TD>TASOR TARGET GENES</TD>
+      <TD>9</TD>
+      <TD>6.10</TD>
+      <TD>-4.90</TD>
+      <TD>-1.50</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M30131" target="_TERM">M30131</a></TD>
+      <TD>PSMB5 TARGET GENES</TD>
+      <TD>9</TD>
+      <TD>6.10</TD>
+      <TD>-4.70</TD>
+      <TD>-1.50</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M1630" target="_TERM">M1630</a></TD>
+      <TD>TGACCTTG SF1 Q6</TD>
+      <TD>8</TD>
+      <TD>5.40</TD>
+      <TD>-4.50</TD>
+      <TD>-1.30</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M30080" target="_TERM">M30080</a></TD>
+      <TD>NCOA2 TARGET GENES</TD>
+      <TD>11</TD>
+      <TD>7.40</TD>
+      <TD>-4.20</TD>
+      <TD>-1.10</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M40788" target="_TERM">M40788</a></TD>
+      <TD>NFXL1 TARGET GENES</TD>
+      <TD>9</TD>
+      <TD>6.10</TD>
+      <TD>-4.10</TD>
+      <TD>-1.00</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M30173" target="_TERM">M30173</a></TD>
+      <TD>SOX10 TARGET GENES</TD>
+      <TD>8</TD>
+      <TD>5.40</TD>
+      <TD>-3.90</TD>
+      <TD>-0.94</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M29984" target="_TERM">M29984</a></TD>
+      <TD>GTF2E2 TARGET GENES</TD>
+      <TD>9</TD>
+      <TD>6.10</TD>
+      <TD>-3.70</TD>
+      <TD>-0.76</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M4815" target="_TERM">M4815</a></TD>
+      <TD>WTTGKCTG UNKNOWN</TD>
+      <TD>10</TD>
+      <TD>6.80</TD>
+      <TD>-3.60</TD>
+      <TD>-0.70</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M40689" target="_TERM">M40689</a></TD>
+      <TD>ZBTB5 TARGET GENES</TD>
+      <TD>6</TD>
+      <TD>4.10</TD>
+      <TD>-3.60</TD>
+      <TD>-0.66</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M14960" target="_TERM">M14960</a></TD>
+      <TD>POU3F2 02</TD>
+      <TD>7</TD>
+      <TD>4.70</TD>
+      <TD>-3.50</TD>
+      <TD>-0.61</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M2211" target="_TERM">M2211</a></TD>
+      <TD>OCT Q6</TD>
+      <TD>7</TD>
+      <TD>4.70</TD>
+      <TD>-3.50</TD>
+      <TD>-0.60</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M19642" target="_TERM">M19642</a></TD>
+      <TD>CDPCR1 01</TD>
+      <TD>5</TD>
+      <TD>3.40</TD>
+      <TD>-3.40</TD>
+      <TD>-0.52</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M10627" target="_TERM">M10627</a></TD>
+      <TD>GAANYNYGACNY UNKNOWN</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-3.30</TD>
+      <TD>-0.49</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M30121" target="_TERM">M30121</a></TD>
+      <TD>PIAS4 TARGET GENES</TD>
+      <TD>4</TD>
+      <TD>2.70</TD>
+      <TD>-3.20</TD>
+      <TD>-0.47</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M30047" target="_TERM">M30047</a></TD>
+      <TD>LHX3 TARGET GENES</TD>
+      <TD>3</TD>
+      <TD>2.00</TD>
+      <TD>-3.10</TD>
+      <TD>-0.38</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M13977" target="_TERM">M13977</a></TD>
+      <TD>CYTAGCAAY UNKNOWN</TD>
+      <TD>5</TD>
+      <TD>3.40</TD>
+      <TD>-3.10</TD>
+      <TD>-0.35</TD>
+    </TR>
+    <TR>
+      <TD><a href="https://www.gsea-msigdb.org/gsea/msigdb/geneset_page.jsp?systematicName=M5768" target="_TERM">M5768</a></TD>
+      <TD>E2F1DP1RB 01</TD>
+      <TD>6</TD>
+      <TD>4.10</TD>
+      <TD>-3.00</TD>
+      <TD>-0.30</TD>
+    </TR>
+  </TBODY>
+</TABLE>
+                        </td>
+                    </tr>
+                </table>
+
+                </div>
+              </div>
+    <h3>Reference</h3></p>
+    <ol style="list-style: decimal inside;">
+      <li>Zhou et al., Metascape provides a biologist-oriented resource for the analysis of systems-level datasets. Nature Communications (2019) 10(1):1523.</li>
+      <li>Zar, J.H. Biostatistical Analysis 1999 4th edn., NJ Prentice Hall, pp. 523</li>
+      <li>Hochberg Y., Benjamini Y. More powerful procedures for multiple significance testing. Statistics in Medicine (1990) 9:811-818.</li>
+      <li>Cohen, J. A coefficient of agreement for nominal scales. Educ. Psychol. Meas. (1960) 20:27-46.</li>
+      <li>Shannon P. et al., Cytoscape: a software environment for integrated models of biomolecular interaction networks. Genome Res (2003) 11:2498-2504.</li>
+      <li>Szklarczyk D. et al. STRING v11: protein-protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets. Nucleic Acids Res. (2019) 47:D607-613.</li>
+      <li>Stark C. et al. BioGRID: a general repository for interaction datasets. Nucleic Acids Res. (2006) 34:D535-539.</li>
+      <li>Turei D. et al. A scored human protein-protein interaction network to catalyze genomic interpretation. Nat. Methods. (2016) 13:966-967.</li>
+      <li>Li T. et al. A scored human protein-protein interaction network to catalyze genomic interpretation. Nat. Methods. (2017) 14:61-64.</li>
+      <li>Bader, G.D. et al. An automated method for finding molecular complexes in large protein interaction networks. BMC bioinformatics (2003) 4:2.</li>
+      <li>Subramanian A, et al. Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. Proc Natl Acad Sci U S A 102, 15545-15550 (2005).</li>
+      <li>Pinero J, et al. DisGeNET: a comprehensive platform integrating information on human disease-associated genes and variants. Nucleic acids research 45, D833-D839 (2017).</li>
+      <li>Pan JB, et al. PaGenBase: a pattern gene database for the global and dynamic understanding of gene function. PLoS One 8, e80747 (2013).</li>
+</ol>
+</div>
+
+</body></html>

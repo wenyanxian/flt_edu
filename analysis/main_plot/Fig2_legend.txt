@@ -1,4 +1,0 @@
-Figure 2. Genetic correlations and partial correlations for beverage preferences.
-a. HDL and LDSC estimates with nominal P values. Difference denotes unsweetened minus sweetened liking.
-b. Joint LDSC contrasts with pointwise 95% confidence intervals. Squares show estimates and horizontal lines show 95% confidence intervals. Diamond tips mark the 95% confidence limits for the contrast based on the combined relative preference phenotype. Holm adjustment follows the original ratings10 and direct24 families separately.
-c. Genetic correlations of EA with each rating and contrast, unadjusted or adjusted separately for CogEA or NonCogEA. Intervals are pointwise 95% CIs. Changes in partial correlations do not estimate mediation proportions.

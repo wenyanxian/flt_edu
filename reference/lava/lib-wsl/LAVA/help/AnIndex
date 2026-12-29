@@ -1,0 +1,14 @@
+meta.analyse.locus	meta.analyse.locus
+process.eqtl.input	process.eqtl.input
+process.eqtl.input.preprocessed	process.eqtl.input.preprocessed
+process.eqtl.locus	process.eqtl.locus
+process.input	process.input
+process.locus	process.locus
+read.loci	read.loci
+run.bivar	run.bivar
+run.multireg	run.multireg
+run.pcor	run.pcor
+run.univ	run.univ
+run.univ.bivar	run.univ.bivar
+set.chromosomes	set.chromosomes
+set.tissue	set.tissue

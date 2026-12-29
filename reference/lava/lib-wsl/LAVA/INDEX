@@ -1,0 +1,18 @@
+meta.analyse.locus      Re-process locus to meta-analyse of selected
+                        phenotypes
+process.eqtl.input      Process eQTL input from text input files
+process.eqtl.input.preprocessed
+                        Load eQTL input from preprocessed input files
+process.eqtl.locus      Process eQTL locus info
+process.input           Process input
+process.locus           Process locus info
+read.loci               Read in locus file
+run.bivar               Bivariate local genetic correlation analysis
+run.multireg            Local genetic multiple regression analysis
+run.pcor                Local partial genetic correlation analysis
+run.univ                Run univariate analysis
+run.univ.bivar          Perform both univariate and bivariate tests,
+                        with filtering based on univariate signal
+set.chromosomes         Load gene annotation for eQTL input object
+set.tissue              Initialize specific tissue for eQTL input
+                        object

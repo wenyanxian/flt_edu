@@ -1,0 +1,4 @@
+Figure 3. Local genetic correlations and shared loci for unsweetened coffee and tea.
+a. LAVA for six pairs. Each point represents one tested region. Both BH and Bonferroni corrections span all six pairs. Dashed lines denote the Bonferroni threshold.
+b. PLACO+ tracks and PheWAS categories for unsweetened drinks. FUMA lead selection used P < 1e-5. The orange line marks P = 5e-8. Background SNPs are thinned. Lead SNVs are shown in red. IndSig SNVs in gold exclude leads. Labels indicate the ten smallest PLACO+ P values across these two classes per pair, including suggestive associations where applicable.
+OpenGWAS + GWAS Catalog associations at P < 1e-5 include linked independent SNPs when necessary. Counts refer to distinct FUMA loci across all eligible leads, including suggestive loci. Word sizes and colour quantiles are relative to each pair. Input traits are excluded.
